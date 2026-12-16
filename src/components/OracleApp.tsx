@@ -1,0 +1,319 @@
+"use client";
+
+import { AnimatePresence, motion } from "framer-motion";
+import { useMemo, useState } from "react";
+import type { GamePick, ModeId } from "@/lib/engines";
+import type { ViewData, ViewSlot, ViewTeam } from "@/lib/view";
+import GameDrawer from "./GameDrawer";
+import { ModeIcon, TrophyIcon } from "./icons";
+import { MODES, vivid } from "./theme";
+
+const LEFT = { r1: ["R1A", "R1C"], qf: ["PEACH", "ROSE"], sf: ["ORANGE"] };
+const RIGHT = { r1: ["R1B", "R1D"], qf: ["COTTON", "FIESTA"], sf: ["SUGAR"] };
+const ROUND_DELAY: Record<string, number> = { R1: 0, QF: 0.55, SF: 1.1, F: 1.65 };
+const SESSION_URL = "https://app.devin.ai/sessions/d44c1c18c23e47cc8b00bbbec6431a8a";
+
+const pct = (p: number) => `${Math.round(p * 100)}%`;
+const timeAgo = (iso: string | null) => {
+  if (!iso) return "never";
+  const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (m < 1) return "just now";
+  if (m < 60) return `${m} min ago`;
+  const h = Math.round(m / 60);
+  return h < 48 ? `${h} hr ago` : `${Math.round(h / 24)} days ago`;
+};
+const kickoffLabel = (iso: string) =>
+  new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET";
+
+export default function OracleApp({ data }: { data: ViewData }) {
+  const [mode, setMode] = useState<ModeId>("crowd");
+  const [openSlot, setOpenSlot] = useState<string | null>(null);
+  const [runId, setRunId] = useState(0);
+  const result = data.results[mode];
+  const meta = MODES[mode];
+  const slotById = useMemo(() => Object.fromEntries(data.slots.map((s) => [s.id, s])), [data.slots]);
+
+  const choose = (m: ModeId) => {
+    setMode(m);
+    setRunId((x) => x + 1);
+  };
+
+  const champ = data.teams[result.champion];
+  const final = result.games.FINAL;
+  const ranked = Object.values(data.teams).sort((a, b) => result.odds[b.id].Champ - result.odds[a.id].Champ);
+  const maxChamp = result.odds[ranked[0].id].Champ || 1;
+
+  const card = (id: string, side: "left" | "right" | "center") => (
+    <GameCard
+      key={`${runId}-${id}`}
+      slot={slotById[id]}
+      game={result.games[id]}
+      teams={data.teams}
+      side={side}
+      accent={meta.accent}
+      onOpen={() => setOpenSlot(id)}
+    />
+  );
+
+  return (
+    <main className="shell" style={{ ["--mode" as string]: meta.accent }}>
+      <div className="backdrop" aria-hidden />
+      <header className="hero">
+        <div className="eyebrow">2026–27 College Football Playoff · 12 teams · 11 games</div>
+        <h1 className="title">
+          The <span>Oracle</span>
+        </h1>
+        <p className="subtitle">The bracket is set. Pick a lens and watch it fill itself out.</p>
+      </header>
+
+      <section className="modes" aria-label="Prediction modes">
+        {(Object.keys(MODES) as ModeId[]).map((m) => {
+          const mm = MODES[m];
+          const c = data.teams[data.results[m].champion];
+          const active = m === mode;
+          return (
+            <button key={m} className={`mode ${active ? "active" : ""}`} style={{ ["--accent" as string]: mm.accent }} onClick={() => choose(m)} aria-pressed={active}>
+              <div className="mode-top">
+                <span className="mode-icon">
+                  <ModeIcon mode={m} />
+                </span>
+                <span className="mode-kicker">{mm.kicker}</span>
+              </div>
+              <div className="mode-name">{mm.name}</div>
+              <p className="mode-desc">{mm.desc}</p>
+              <div className="mode-pick">
+                <span>Champion</span>
+                <img src={c.logo} alt="" width={22} height={22} />
+                <strong>{c.school}</strong>
+                <em>{pct(data.results[m].odds[c.id].Champ)}</em>
+              </div>
+            </button>
+          );
+        })}
+      </section>
+
+      <section className="bracket-wrap">
+        <div className="bracket-head">
+          <div>
+            <div className="bracket-mode" style={{ color: meta.accent }}>
+              {meta.name}
+            </div>
+            <div className="bracket-sub">{meta.method}</div>
+          </div>
+          <button className="replay" onClick={() => setRunId((x) => x + 1)}>
+            ↻ Replay picks
+          </button>
+        </div>
+        <div className="bracket-scroll">
+          <div className="bracket">
+            <div className="col r1 left">
+              <div className="col-label">First round</div>
+              {LEFT.r1.map((id) => card(id, "left"))}
+            </div>
+            <div className="col qf left">
+              <div className="col-label">Quarterfinals</div>
+              {LEFT.qf.map((id) => card(id, "left"))}
+            </div>
+            <div className="col sf left">
+              <div className="col-label">Semifinal</div>
+              {LEFT.sf.map((id) => card(id, "left"))}
+            </div>
+            <div className="col final">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={`${runId}-champ`}
+                  className="champion"
+                  style={{ ["--team" as string]: vivid(champ.color, champ.alt) }}
+                  initial={{ opacity: 0, scale: 0.85, y: 20 }}
+                  animate={{ opacity: 1, scale: 1, y: 0 }}
+                  transition={{ delay: ROUND_DELAY.F + 0.45, duration: 0.6, ease: [0.2, 0.8, 0.2, 1] }}
+                >
+                  <div className="champ-glow" />
+                  <TrophyIcon />
+                  <div className="champ-label">National champion</div>
+                  <img className="champ-logo" src={champ.logo} alt={champ.school} width={96} height={96} />
+                  <div className="champ-name">{champ.school}</div>
+                  <div className="champ-meta">
+                    #{champ.seed} seed · {pct(result.odds[champ.id].Champ)} title odds
+                  </div>
+                </motion.div>
+              </AnimatePresence>
+              {card("FINAL", "center")}
+              <div className="final-score">
+                Projected: {data.teams[final.a].abbr} {final.scoreA} – {final.scoreB} {data.teams[final.b].abbr}
+              </div>
+            </div>
+            <div className="col sf right">
+              <div className="col-label">Semifinal</div>
+              {RIGHT.sf.map((id) => card(id, "right"))}
+            </div>
+            <div className="col qf right">
+              <div className="col-label">Quarterfinals</div>
+              {RIGHT.qf.map((id) => card(id, "right"))}
+            </div>
+            <div className="col r1 right">
+              <div className="col-label">First round</div>
+              {RIGHT.r1.map((id) => card(id, "right"))}
+            </div>
+          </div>
+        </div>
+        <p className="hint">Tap any game for the full breakdown.</p>
+      </section>
+
+      <section className="panels">
+        <div className="panel odds">
+          <div className="panel-title">Title odds · {meta.name}</div>
+          <div className="odds-head">
+            <span />
+            <span>QF</span>
+            <span>Semis</span>
+            <span>Final</span>
+            <span>Title</span>
+          </div>
+          {ranked.map((t, i) => {
+            const o = result.odds[t.id];
+            return (
+              <motion.div
+                key={`${mode}-${t.id}`}
+                className="odds-row"
+                initial={{ opacity: 0, x: -12 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.03 * i }}
+              >
+                <div className="odds-team">
+                  <span className="seed">{t.seed}</span>
+                  <img src={t.logo} alt="" width={22} height={22} />
+                  <span>{t.school}</span>
+                </div>
+                <span className="num">{pct(o.QF)}</span>
+                <span className="num">{pct(o.SF)}</span>
+                <span className="num">{pct(o.F)}</span>
+                <span className="title-bar">
+                  <span className="bar" style={{ width: `${(o.Champ / maxChamp) * 100}%`, background: vivid(t.color, t.alt) }} />
+                  <span className="num strong">{(o.Champ * 100).toFixed(1)}%</span>
+                </span>
+              </motion.div>
+            );
+          })}
+        </div>
+
+        <div className="panel side">
+          <div className="panel-title">Where the oracles disagree</div>
+          <div className="disagree">
+            {(Object.keys(MODES) as ModeId[]).map((m) => {
+              const r = data.results[m];
+              const c = data.teams[r.champion];
+              const upsets = Object.values(r.games).filter((g) => data.teams[g.winner].seed > Math.min(data.teams[g.a].seed, data.teams[g.b].seed)).length;
+              return (
+                <button key={m} className={`dis-row ${m === mode ? "on" : ""}`} onClick={() => choose(m)} style={{ ["--accent" as string]: MODES[m].accent }}>
+                  <span className="dis-mode">{MODES[m].name}</span>
+                  <img src={c.logo} alt="" width={28} height={28} />
+                  <span className="dis-champ">{c.school}</span>
+                  <span className="dis-upsets">
+                    {upsets} upset{upsets === 1 ? "" : "s"}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <div className="panel-title spaced">Game-day conditions</div>
+          <div className="conditions">
+            {data.slots.map((s) => (
+              <div key={s.id} className="cond-row">
+                <span className="cond-game">{s.round === "R1" ? s.city.split(",")[0] : s.round === "F" ? "Title game" : s.label.replace(" Bowl", "")}</span>
+                  <span className="cond-when">{kickoffLabel(s.kickoff)}</span>
+                  <span className={`cond-wx ${s.weather?.source ?? ""}`}>{s.weather?.summary ?? "—"}</span>
+                </div>
+              ))}
+          </div>
+        </div>
+      </section>
+
+      <footer className="foot">
+        <div>
+          Data: ESPN (stats, schedules, DraftKings lines via ESPN) · Open-Meteo (forecasts and climate) ·{" "}
+          {data.sentiment?.source === "reddit-live" ? "Reddit API (r/CFB, last 7 days)" : data.sentiment?.source === "reddit-mirror" ? "r/CFB posts and comments, last 7 days (Arctic Shift mirror)" : "r/CFB comment archive"}
+          {data.sentiment?.windowEnd ? ` through ${new Date(data.sentiment.windowEnd).toLocaleDateString("en-US", { month: "short", day: "numeric" })}` : ""}.
+        </div>
+        <div>
+          Lines and weather refreshed {timeAgo(data.updatedAt)} · sentiment {timeAgo(data.sentiment?.updatedAt ?? null)} ·{" "}
+          <a href={SESSION_URL} target="_blank" rel="noreferrer">
+            Request changes
+          </a>
+        </div>
+      </footer>
+
+      <AnimatePresence>
+        {openSlot && (
+          <GameDrawer
+            key={openSlot}
+            slot={slotById[openSlot]}
+            game={result.games[openSlot]}
+            teams={data.teams}
+            mode={mode}
+            quotes={data.quotes}
+            sentiment={data.sentiment}
+            onClose={() => setOpenSlot(null)}
+          />
+        )}
+      </AnimatePresence>
+    </main>
+  );
+}
+
+function GameCard({
+  slot, game, teams, side, accent, onOpen,
+}: { slot: ViewSlot; game: GamePick; teams: Record<string, ViewTeam>; side: "left" | "right" | "center"; accent: string; onOpen: () => void }) {
+  const delay = ROUND_DELAY[slot.round];
+  const rows: [string, number][] = [
+    [game.a, game.pA],
+    [game.b, 1 - game.pA],
+  ];
+  return (
+    <motion.button
+      className={`game ${side} round-${slot.round}`}
+      onClick={onOpen}
+      initial={{ opacity: 0, y: 14, filter: "blur(6px)" }}
+      animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+      transition={{ delay, duration: 0.45, ease: [0.2, 0.8, 0.2, 1] }}
+      whileHover={{ y: -2 }}
+      style={{ ["--accent" as string]: accent }}
+    >
+      <div className="game-label">
+        <span>{slot.label}</span>
+        <span className="game-venue">{slot.city.split(",")[0]}</span>
+      </div>
+      {rows.map(([id, p], i) => {
+        const t = teams[id];
+        const win = game.winner === id;
+        return (
+          <motion.div
+            key={id}
+            className={`team-row ${win ? "win" : "lose"}`}
+            style={{ ["--team" as string]: vivid(t.color, t.alt) }}
+            initial={{ opacity: 0, x: side === "right" ? 10 : -10 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ delay: delay + 0.08 * i, duration: 0.35 }}
+          >
+            <motion.span
+              className="win-fill"
+              initial={{ scaleX: 0 }}
+              animate={{ scaleX: win ? 1 : 0 }}
+              transition={{ delay: delay + 0.35, duration: 0.5, ease: "easeOut" }}
+            />
+            <span className="seed">{t.seed}</span>
+            <img src={t.logo} alt="" width={24} height={24} />
+            <span className="school">
+              <span className="full">{t.school}</span>
+              <span className="short">{t.abbr}</span>
+            </span>
+            <span className="score" title={`${pct(p)} win probability`}>
+              {i === 0 ? game.scoreA : game.scoreB}
+            </span>
+            <motion.span className="prob-bar" initial={{ width: 0 }} animate={{ width: pct(p) }} transition={{ delay: delay + 0.3, duration: 0.6 }} />
+          </motion.div>
+        );
+      })}
+    </motion.button>
+  );
+}
