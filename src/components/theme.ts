@@ -1,12 +1,67 @@
 import type { ModeId } from "@/lib/engines";
 
-export const MODES: Record<ModeId, { name: string; kicker: string; desc: string; method: string; accent: string }> = {
+export type ModeMeta = { name: string; kicker: string; desc: string; method: string; accent: string; group: "signal" | "vibe"; record: string; recordNote: string };
+
+export const MODES: Record<ModeId, ModeMeta> = {
+  smart: {
+    name: "Smart Money",
+    kicker: "Follow the sharps",
+    desc: "Big-money bettors vs. the public, reverse line moves, and Kalshi and Polymarket prices.",
+    method: "Vegas or market-implied line + sharp money split + reverse line moves + Kalshi vs. sportsbooks + futures drift",
+    accent: "#34d399",
+    group: "signal",
+    record: "57.5% ATS",
+    recordNote: "Siding with line moves of 1.5+ pts beat the opening line in 50 of 87 bowl and playoff games",
+  },
+  luck: {
+    name: "Luck Regression",
+    kicker: "Fade the fortunate",
+    desc: "Wins vs. points-based expected wins, one-score records and fumble bounces. Lucky teams come back to earth.",
+    method: "Line − 1.5 per lucky win − 0.5 per net one-score win − fumble-recovery luck",
+    accent: "#a78bfa",
+    group: "signal",
+    record: "62.8% SU",
+    recordNote: "Ties the closing line on 487 bowl and playoff games; its 41 flips went 20-21",
+  },
+  rest: {
+    name: "Rest vs. Rust",
+    kicker: "Rhythm beats rest",
+    desc: "Days off, bye-week rust and first-round rhythm. Bye teams are 1-7 in 12-team-era quarterfinals.",
+    method: "Line − 0.16 per extra day off − 3 for a quarterfinal bye − 2.2 for 24+ idle days vs. a team in rhythm",
+    accent: "#fb923c",
+    group: "signal",
+    record: "63.8% SU",
+    recordNote: "+1.0 pt over the closing line on 487 bowl and playoff games; its 7 flips went 6-1",
+  },
+  dejavu: {
+    name: "Déjà Vu",
+    kicker: "History rhymes",
+    desc: "Finds the 40 most similar bowl and playoff matchups since 2014 and replays how they ended.",
+    method: "Weighted nearest neighbors on line, margin, scoring, yards per play, turnovers, pass rate, rest and Pythagorean record",
+    accent: "#f472b6",
+    group: "signal",
+    record: "64.7% SU",
+    recordNote: "Leave-one-season-out on 487 bowl and playoff games, vs. 62.8% for the closing line",
+  },
+  distraction: {
+    name: "Distraction Index",
+    kicker: "Chaos in the building",
+    desc: "Coaches leaving, eligibility fights, opt-outs, injuries and portal exits from the last 3 weeks of ESPN news.",
+    method: "Line − 0.6 × news distraction score (eligibility 3, coach exit 3, coordinator, opt-out, injury, QB portal 2, portal 1; 7-day half-life)",
+    accent: "#f87171",
+    group: "signal",
+    record: "Untested",
+    recordNote: "No historical news archive to backtest against yet",
+  },
   crowd: {
     name: "Crowd Sentiment",
     kicker: "Wisdom of the mob",
     desc: "r/CFB mood and buzz, plus which way the betting money is moving.",
     method: "Vegas line + line movement ×1.5 + r/CFB sentiment and volume",
     accent: "#e879f9",
+    group: "vibe",
+    record: "",
+    recordNote: "",
   },
   weather: {
     name: "Weather Wizard",
@@ -14,6 +69,9 @@ export const MODES: Record<ModeId, { name: string; kicker: string; desc: string;
     desc: "Kickoff forecasts, home-climate toughness, altitude, body clocks and travel.",
     method: "60% baseline strength + cold, heat, wind, rain, dome, altitude, body clock and road miles",
     accent: "#38bdf8",
+    group: "vibe",
+    record: "",
+    recordNote: "",
   },
   style: {
     name: "Style Clash",
@@ -21,6 +79,9 @@ export const MODES: Record<ModeId, { name: string; kicker: string; desc: string;
     desc: "Run game vs. run defense, passing vs. coverage, trenches and turnovers.",
     method: "Unit-vs-unit matchups from season stats, weighted by how often each team runs or passes",
     accent: "#fbbf24",
+    group: "vibe",
+    record: "",
+    recordNote: "",
   },
 };
 

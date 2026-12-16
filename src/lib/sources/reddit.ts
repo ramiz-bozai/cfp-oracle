@@ -111,7 +111,7 @@ const PATTERNS: Record<string, string> = {
   "2294": "Iowa(?! State)|Hawkeyes",
   "68": "Boise|Broncos",
 };
-const teamRe = (id: string) => new RegExp(`\\b(${PATTERNS[id]})\\b`);
+export const teamRe = (id: string) => new RegExp(`\\b(${PATTERNS[id]})\\b`);
 
 const AS = "https://arctic-shift.photon-reddit.com/api";
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));

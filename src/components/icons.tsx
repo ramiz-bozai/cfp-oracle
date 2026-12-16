@@ -2,6 +2,45 @@ import type { ModeId } from "@/lib/engines";
 
 export function ModeIcon({ mode }: { mode: ModeId }) {
   const p = { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+  if (mode === "smart")
+    return (
+      <svg {...p}>
+        <path d="M3 17l5-5 4 4 8-8" />
+        <path d="M15 8h5v5" />
+        <path d="M4 21h16" />
+      </svg>
+    );
+  if (mode === "luck")
+    return (
+      <svg {...p}>
+        <rect x="3.5" y="3.5" width="17" height="17" rx="4" />
+        <circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" />
+        <circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" />
+        <circle cx="12" cy="12" r="1.1" fill="currentColor" />
+      </svg>
+    );
+  if (mode === "rest")
+    return (
+      <svg {...p}>
+        <circle cx="12" cy="13" r="8" />
+        <path d="M12 9v4l2.5 2.5M9.5 2.5h5" />
+      </svg>
+    );
+  if (mode === "dejavu")
+    return (
+      <svg {...p}>
+        <path d="M3 12a9 9 0 1 0 3-6.7" />
+        <path d="M3 4v4h4" />
+        <path d="M12 8v4l3 2" />
+      </svg>
+    );
+  if (mode === "distraction")
+    return (
+      <svg {...p}>
+        <path d="M12 3l9.5 16.5h-19L12 3Z" />
+        <path d="M12 10v4M12 17.2v.3" />
+      </svg>
+    );
   if (mode === "crowd")
     return (
       <svg {...p}>

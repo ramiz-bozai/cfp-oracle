@@ -2,7 +2,8 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import { useMemo, useState } from "react";
-import type { GamePick, ModeId } from "@/lib/engines";
+import type { GamePick } from "@/lib/engines";
+import { MODE_IDS, type ModeId } from "@/lib/modes";
 import type { ViewData, ViewSlot, ViewTeam } from "@/lib/view";
 import GameDrawer from "./GameDrawer";
 import { ModeIcon, TrophyIcon } from "./icons";
@@ -26,7 +27,7 @@ const kickoffLabel = (iso: string) =>
   new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET";
 
 export default function OracleApp({ data }: { data: ViewData }) {
-  const [mode, setMode] = useState<ModeId>("crowd");
+  const [mode, setMode] = useState<ModeId>("smart");
   const [openSlot, setOpenSlot] = useState<string | null>(null);
   const [runId, setRunId] = useState(0);
   const result = data.results[mode];
@@ -67,29 +68,45 @@ export default function OracleApp({ data }: { data: ViewData }) {
       </header>
 
       <section className="modes" aria-label="Prediction modes">
-        {(Object.keys(MODES) as ModeId[]).map((m) => {
-          const mm = MODES[m];
-          const c = data.teams[data.results[m].champion];
-          const active = m === mode;
-          return (
-            <button key={m} className={`mode ${active ? "active" : ""}`} style={{ ["--accent" as string]: mm.accent }} onClick={() => choose(m)} aria-pressed={active}>
-              <div className="mode-top">
-                <span className="mode-icon">
-                  <ModeIcon mode={m} />
-                </span>
-                <span className="mode-kicker">{mm.kicker}</span>
-              </div>
-              <div className="mode-name">{mm.name}</div>
-              <p className="mode-desc">{mm.desc}</p>
-              <div className="mode-pick">
-                <span>Champion</span>
-                <img src={c.logo} alt="" width={22} height={22} />
-                <strong>{c.school}</strong>
-                <em>{pct(data.results[m].odds[c.id].Champ)}</em>
-              </div>
-            </button>
-          );
-        })}
+        {(["signal", "vibe"] as const).map((grp) => (
+          <div key={grp} className={`mode-group ${grp}`}>
+            <div className="group-label">
+              <span>{grp === "signal" ? "Signal lenses" : "Vibe lenses"}</span>
+              <em>{grp === "signal" ? "Real-world predictive signals, with track records from 487 bowl and playoff games since 2014" : "Fun, data-driven, not backtested"}</em>
+            </div>
+            <div className="mode-grid">
+              {MODE_IDS.filter((m) => MODES[m].group === grp).map((m) => {
+                const mm = MODES[m];
+                const c = data.teams[data.results[m].champion];
+                const active = m === mode;
+                return (
+                  <button key={m} className={`mode ${active ? "active" : ""}`} style={{ ["--accent" as string]: mm.accent }} onClick={() => choose(m)} aria-pressed={active}>
+                    <div className="mode-top">
+                      <span className="mode-icon">
+                        <ModeIcon mode={m} />
+                      </span>
+                      <span className="mode-kicker">{mm.kicker}</span>
+                    </div>
+                    <div className="mode-name">{mm.name}</div>
+                    <p className="mode-desc">{mm.desc}</p>
+                    {mm.record && (
+                      <div className={`mode-record ${mm.record === "Untested" ? "untested" : ""}`} title={mm.recordNote}>
+                        <span>Track record</span>
+                        <b>{mm.record}</b>
+                      </div>
+                    )}
+                    <div className="mode-pick">
+                      <span>Champion</span>
+                      <img src={c.logo} alt="" width={22} height={22} />
+                      <strong>{c.school}</strong>
+                      <em>{pct(data.results[m].odds[c.id].Champ)}</em>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ))}
       </section>
 
       <section className="bracket-wrap">
@@ -99,6 +116,11 @@ export default function OracleApp({ data }: { data: ViewData }) {
               {meta.name}
             </div>
             <div className="bracket-sub">{meta.method}</div>
+            {meta.recordNote && (
+              <div className="bracket-record">
+                <b>{meta.record}</b> {meta.recordNote}
+              </div>
+            )}
           </div>
           <button className="replay" onClick={() => setRunId((x) => x + 1)}>
             ↻ Replay picks
@@ -168,6 +190,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
             <span>QF</span>
             <span>Semis</span>
             <span>Final</span>
+            <span title="Kalshi + Polymarket title odds">Market</span>
             <span>Title</span>
           </div>
           {ranked.map((t, i) => {
@@ -188,6 +211,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
                 <span className="num">{pct(o.QF)}</span>
                 <span className="num">{pct(o.SF)}</span>
                 <span className="num">{pct(o.F)}</span>
+                <span className={`num mkt ${o.Champ - (data.marketTitle[t.id] ?? 0) > 0.03 ? "up" : (data.marketTitle[t.id] ?? 0) - o.Champ > 0.03 ? "down" : ""}`}>{((data.marketTitle[t.id] ?? 0) * 100).toFixed(1)}%</span>
                 <span className="title-bar">
                   <span className="bar" style={{ width: `${(o.Champ / maxChamp) * 100}%`, background: vivid(t.color, t.alt) }} />
                   <span className="num strong">{(o.Champ * 100).toFixed(1)}%</span>
@@ -200,7 +224,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
         <div className="panel side">
           <div className="panel-title">Where the oracles disagree</div>
           <div className="disagree">
-            {(Object.keys(MODES) as ModeId[]).map((m) => {
+            {MODE_IDS.map((m) => {
               const r = data.results[m];
               const c = data.teams[r.champion];
               const upsets = Object.values(r.games).filter((g) => data.teams[g.winner].seed > Math.min(data.teams[g.a].seed, data.teams[g.b].seed)).length;
@@ -231,7 +255,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
 
       <footer className="foot">
         <div>
-          Data: ESPN (stats, schedules, DraftKings lines via ESPN) · Open-Meteo (forecasts and climate) ·{" "}
+          Data: ESPN (stats, schedules, news, DraftKings lines, 487 historical bowl and playoff games) · Kalshi and Polymarket (prices) · Action Network (bet splits) · Open-Meteo (forecasts and climate) ·{" "}
           {data.sentiment?.source === "reddit-live" ? "Reddit API (r/CFB, last 7 days)" : data.sentiment?.source === "reddit-mirror" ? "r/CFB posts and comments, last 7 days (Arctic Shift mirror)" : "r/CFB comment archive"}
           {data.sentiment?.windowEnd ? ` through ${new Date(data.sentiment.windowEnd).toLocaleDateString("en-US", { month: "short", day: "numeric" })}` : ""}.
         </div>

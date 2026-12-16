@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T23:25:11.382Z",
+ "updatedAt": "2026-12-16T23:43:30.550Z",
  "sentimentUpdatedAt": "2026-12-16T23:30:23.360Z",
  "teams": {
   "61": {
@@ -3469,27 +3469,6 @@
     "251": 0.867
    }
   },
-  "R1B": {
-   "provider": "Draft Kings",
-   "details": "TENN -4.5",
-   "overUnder": 36.5,
-   "spreads": {
-    "2294": {
-     "open": 6,
-     "current": 4.5,
-     "moneyLine": 170
-    },
-    "2633": {
-     "open": -6,
-     "current": -4.5,
-     "moneyLine": -205
-    }
-   },
-   "predictor": {
-    "2294": 0.387,
-    "2633": 0.613
-   }
-  },
   "R1A": {
    "provider": "Draft Kings",
    "details": "IU -1.5",
@@ -3509,6 +3488,27 @@
    "predictor": {
     "84": 0.483,
     "252": 0.517
+   }
+  },
+  "R1B": {
+   "provider": "Draft Kings",
+   "details": "TENN -4.5",
+   "overUnder": 36.5,
+   "spreads": {
+    "2294": {
+     "open": 6,
+     "current": 4.5,
+     "moneyLine": 170
+    },
+    "2633": {
+     "open": -6,
+     "current": -4.5,
+     "moneyLine": -205
+    }
+   },
+   "predictor": {
+    "2294": 0.387,
+    "2633": 0.613
    }
   },
   "R1D": {
@@ -3581,48 +3581,39 @@
   },
   "R1C": {
    "source": "forecast",
-   "tempF": 62.6,
-   "feelsF": 56.5,
-   "windMph": 2.2,
+   "tempF": 62.5,
+   "feelsF": 55.7,
+   "windMph": 3.8,
    "precipProb": 0,
    "code": 0,
-   "summary": "Clear · 63°F · wind 2 mph"
+   "summary": "Clear · 63°F · wind 4 mph"
   },
   "R1B": {
    "source": "forecast",
-   "tempF": 44,
-   "feelsF": 39.1,
-   "windMph": 1.6,
+   "tempF": 43.3,
+   "feelsF": 37.6,
+   "windMph": 2.9,
    "precipProb": 0,
    "code": 0,
-   "summary": "Clear · 44°F · wind 2 mph"
+   "summary": "Clear · 43°F · wind 3 mph"
   },
   "R1A": {
    "source": "forecast",
-   "tempF": 37.8,
-   "feelsF": 31.2,
-   "windMph": 2.9,
+   "tempF": 38.6,
+   "feelsF": 31.8,
+   "windMph": 3.1,
    "precipProb": 0,
    "code": 3,
-   "summary": "Partly cloudy · 38°F · wind 3 mph"
+   "summary": "Partly cloudy · 39°F · wind 3 mph"
   },
   "R1D": {
    "source": "forecast",
-   "tempF": 67.1,
-   "feelsF": 60.2,
-   "windMph": 14.8,
+   "tempF": 64.3,
+   "feelsF": 56.4,
+   "windMph": 16.2,
    "precipProb": 0,
-   "code": 3,
-   "summary": "Partly cloudy · 67°F · wind 15 mph"
-  },
-  "ORANGE": {
-   "source": "climatology",
-   "tempF": 60.519999999999996,
-   "feelsF": 58.839999999999996,
-   "windMph": 6.68,
-   "precipProb": 0,
-   "code": null,
-   "summary": "Typical · 61°F · wind 7 mph"
+   "code": 0,
+   "summary": "Clear · 64°F · wind 16 mph"
   },
   "ROSE": {
    "source": "climatology",
@@ -3632,6 +3623,15 @@
    "precipProb": 0,
    "code": null,
    "summary": "Typical · 53°F · wind 4 mph"
+  },
+  "ORANGE": {
+   "source": "climatology",
+   "tempF": 60.519999999999996,
+   "feelsF": 58.839999999999996,
+   "windMph": 6.68,
+   "precipProb": 0,
+   "code": null,
+   "summary": "Typical · 61°F · wind 7 mph"
   }
  },
  "sentiment": {
@@ -3744,6 +3744,327 @@
      "neg": "I feel bad for TTU, Joey McGuire, the fans, and the players. But more than that, I revel in Cody Campbell not being able to buy what he truly wants…"
     }
    }
+  }
+ },
+ "markets": {
+  "games": {
+   "R1A": {
+    "kalshi": {
+     "84": {
+      "price": 0.52,
+      "weekAgo": 0.48,
+      "volume": 876399.2
+     },
+     "252": {
+      "price": 0.48,
+      "weekAgo": 0.54,
+      "volume": 243033.4
+     }
+    },
+    "splits": {
+     "84": {
+      "spread": -1.5,
+      "spreadTickets": 70,
+      "spreadMoney": 78,
+      "mlTickets": 68,
+      "mlMoney": 69
+     },
+     "252": {
+      "spread": 1.5,
+      "spreadTickets": 30,
+      "spreadMoney": 22,
+      "mlTickets": 32,
+      "mlMoney": 31
+     }
+    }
+   },
+   "R1B": {
+    "kalshi": {
+     "2294": {
+      "price": 0.36,
+      "weekAgo": 0.37,
+      "volume": 192035.28
+     },
+     "2633": {
+      "price": 0.66,
+      "weekAgo": 0.65,
+      "volume": 155030.1
+     }
+    },
+    "splits": {
+     "2294": {
+      "spread": 4.5,
+      "spreadTickets": 44,
+      "spreadMoney": 37,
+      "mlTickets": 16,
+      "mlMoney": 42
+     },
+     "2633": {
+      "spread": -4.5,
+      "spreadTickets": 56,
+      "spreadMoney": 63,
+      "mlTickets": 84,
+      "mlMoney": 58
+     }
+    }
+   },
+   "R1C": {
+    "kalshi": {
+     "68": {
+      "price": 0.11,
+      "weekAgo": 0.12,
+      "volume": 1322032.58
+     },
+     "251": {
+      "price": 0.9,
+      "weekAgo": 0.89,
+      "volume": 155315.9
+     }
+    },
+    "splits": {
+     "68": {
+      "spread": 19,
+      "spreadTickets": 65,
+      "spreadMoney": 52,
+      "mlTickets": 5,
+      "mlMoney": 14
+     },
+     "251": {
+      "spread": -19,
+      "spreadTickets": 35,
+      "spreadMoney": 48,
+      "mlTickets": 95,
+      "mlMoney": 86
+     }
+    }
+   },
+   "R1D": {
+    "kalshi": {
+     "2390": {
+      "price": 0.76,
+      "weekAgo": 0.7,
+      "volume": 233241.55
+     },
+     "2641": {
+      "price": 0.25,
+      "weekAgo": 0.31,
+      "volume": 417737.35
+     }
+    },
+    "splits": {
+     "2390": {
+      "spread": -8.5,
+      "spreadTickets": 38,
+      "spreadMoney": 35,
+      "mlTickets": 91,
+      "mlMoney": 77
+     },
+     "2641": {
+      "spread": 8.5,
+      "spreadTickets": 62,
+      "spreadMoney": 65,
+      "mlTickets": 9,
+      "mlMoney": 23
+     }
+    }
+   }
+  },
+  "champion": {
+   "61": {
+    "kalshi": 0.44,
+    "kalshiWeekAgo": 0.45,
+    "poly": 0.4475,
+    "polyWeekChange": 0.0035
+   },
+   "68": {
+    "kalshi": 0.01,
+    "kalshiWeekAgo": 0.01,
+    "poly": 0.0005,
+    "polyWeekChange": -0.002
+   },
+   "84": {
+    "kalshi": 0.03,
+    "kalshiWeekAgo": 0.03,
+    "poly": 0.0275,
+    "polyWeekChange": -0.005
+   },
+   "87": {
+    "kalshi": 0.21,
+    "kalshiWeekAgo": 0.21,
+    "poly": 0.205,
+    "polyWeekChange": null
+   },
+   "154": {
+    "kalshi": 0.05,
+    "kalshiWeekAgo": 0.07,
+    "poly": 0.0515,
+    "polyWeekChange": 0.009
+   },
+   "251": {
+    "kalshi": 0.11,
+    "kalshiWeekAgo": 0.1,
+    "poly": 0.095,
+    "polyWeekChange": -0.0005
+   },
+   "252": {
+    "kalshi": 0.02,
+    "kalshiWeekAgo": 0.02,
+    "poly": 0.0095,
+    "polyWeekChange": 0.0045
+   },
+   "254": {
+    "kalshi": 0.05,
+    "kalshiWeekAgo": 0.06,
+    "poly": 0.0505,
+    "polyWeekChange": -0.003
+   },
+   "2294": {
+    "kalshi": 0.02,
+    "kalshiWeekAgo": 0.02,
+    "poly": 0.014,
+    "polyWeekChange": 0.003
+   },
+   "2390": {
+    "kalshi": 0.08,
+    "kalshiWeekAgo": 0.08,
+    "poly": 0.0755,
+    "polyWeekChange": null
+   },
+   "2633": {
+    "kalshi": 0.04,
+    "kalshiWeekAgo": 0.04,
+    "poly": 0.0265,
+    "polyWeekChange": 0.0075
+   },
+   "2641": {
+    "kalshi": 0.02,
+    "kalshiWeekAgo": 0.02,
+    "poly": 0.013,
+    "polyWeekChange": -0.0035
+   }
+  }
+ },
+ "news": {
+  "61": {
+   "score": 0,
+   "items": []
+  },
+  "68": {
+   "score": 0,
+   "items": []
+  },
+  "84": {
+   "score": 0,
+   "items": []
+  },
+  "87": {
+   "score": 0,
+   "items": []
+  },
+  "154": {
+   "score": 1.6858072267127846,
+   "items": [
+    {
+     "title": "Jake Dickert accepts Michigan job; expected to stay at Wake for CFP, sources say",
+     "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
+     "published": "2026-12-11T04:01:44Z",
+     "category": "Coach leaving",
+     "weight": 1.6858072267127846
+    }
+   ]
+  },
+  "251": {
+   "score": 0,
+   "items": []
+  },
+  "252": {
+   "score": 0,
+   "items": []
+  },
+  "254": {
+   "score": 0,
+   "items": []
+  },
+  "2294": {
+   "score": 0,
+   "items": []
+  },
+  "2390": {
+   "score": 2.179667462787635,
+   "items": [
+    {
+     "title": "Sources: Miami OC Shannon Dawson verbally accepts FAU head coaching job",
+     "url": "https://www.espn.com/college-football/story/_/id/50736866/miami-offensive-coordinator-shannon-dawson-verbally-accepts-florida-atlantic-head-coach-job",
+     "published": "2026-12-10T01:56:42Z",
+     "category": "Coach leaving",
+     "weight": 1.5138039001453483
+    },
+    {
+     "title": "Sources: Miami OL Jackson Cantwell plans to enter transfer portal",
+     "url": "https://www.espn.com/college-football/story/_/id/50755922/miami-ol-jackson-cantwell-plans-enter-college-football-transfer-portal",
+     "published": "2026-12-12T21:09:32Z",
+     "category": "Portal exits",
+     "weight": 0.6658635626422866
+    }
+   ]
+  },
+  "2633": {
+   "score": 0,
+   "items": []
+  },
+  "2641": {
+   "score": 7.631292061515787,
+   "items": [
+    {
+     "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays",
+     "url": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+     "published": "2026-12-16T23:25:56Z",
+     "category": "Eligibility fight",
+     "weight": 2.996381497399531
+    },
+    {
+     "title": "Transfers, court orders and flashes of brilliance: Thomas Castellanos' timeline",
+     "url": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp",
+     "published": "2026-12-16T18:02:34Z",
+     "category": "Eligibility fight",
+     "weight": 2.9304887360739396
+    },
+    {
+     "title": "What happens if Texas Tech plays Castellanos in violation of court ruling?",
+     "url": "https://www.espn.com/video/clip/_/id/50798504/what-happens-texas-tech-plays-castellanos-violation-court-ruling",
+     "published": "2026-12-16T16:30:16Z",
+     "category": "Eligibility fight",
+     "weight": 2.911947905397694
+    },
+    {
+     "title": "Josh Pate exasperated with NCAA after Castellanos is ruled ineligible for CFP",
+     "url": "https://www.espn.com/video/clip/_/id/50791386/josh-pate-exasperated-ncaa-castellanos-ruled-ineligible-cfp",
+     "published": "2026-12-16T15:43:55Z",
+     "category": "Eligibility fight",
+     "weight": 2.902681605489729
+    },
+    {
+     "title": "Court ruling puts status of Texas Tech QB Castellanos in question",
+     "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+     "published": "2026-12-16T04:17:17Z",
+     "category": "Eligibility fight",
+     "weight": 2.768813624104574
+    },
+    {
+     "title": "What will happen in the latest Texas Tech-NCAA eligibility fight?",
+     "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff",
+     "published": "2026-12-16T04:02:57Z",
+     "category": "Eligibility fight",
+     "weight": 2.7660859539946814
+    },
+    {
+     "title": "Texas Tech QB Will Hammond to enter transfer portal, agent says",
+     "url": "https://www.espn.com/college-football/story/_/id/50783138/texas-tech-qb-hammond-enter-transfer-portal-agent-says",
+     "published": "2026-12-14T22:20:07Z",
+     "category": "QB to portal",
+     "weight": 1.6312920615157875
+    }
+   ]
   }
  }
 }

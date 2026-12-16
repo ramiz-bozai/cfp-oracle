@@ -106,6 +106,48 @@ export default function GameDrawer({ slot, game, teams, mode, quotes, sentiment,
           </div>
         </div>
 
+        {game.twins && (
+          <div className="d-section">
+            <div className="d-section-title">
+              <span>Historical twins</span>
+              <span className="d-legend">{game.record ? `${game.record.aWins}-${game.record.n - game.record.aWins} for the ${A.abbr} side` : ""}</span>
+            </div>
+            {game.twins.map((t, i) => (
+              <motion.div key={i} className={`twin ${t.aWon ? "a" : "b"}`} initial={{ opacity: 0, x: 12 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.3 + i * 0.08 }}>
+                <div className="twin-sim">{t.similarity}%</div>
+                <div>
+                  <div className="twin-title">{t.title}</div>
+                  <div className="twin-result">{t.result}</div>
+                  <div className="twin-role">
+                    {t.aSide} · <b>{t.aWon ? `${A.abbr} side won` : `${B.abbr} side won`}</b>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        )}
+
+        {game.notes && (
+          <div className="d-section">
+            <div className="d-section-title">
+              <span>In the news</span>
+              <span className="d-legend">ESPN · last 3 weeks</span>
+            </div>
+            {game.notes.length === 0 && <p className="none">No coaching, eligibility, injury or portal headlines for either team.</p>}
+            {game.notes.map((n, i) => {
+              const t = teams[n.team];
+              return (
+                <a key={i} className="note" href={n.url ?? undefined} target="_blank" rel="noreferrer" style={{ ["--team" as string]: vivid(t.color, t.alt) }}>
+                  <span className="note-cat">
+                    {t.abbr} · {n.category}
+                  </span>
+                  <span className="note-title">{n.title}</span>
+                </a>
+              );
+            })}
+          </div>
+        )}
+
         {slot.weather && (
           <div className="d-section">
             <div className="d-section-title">

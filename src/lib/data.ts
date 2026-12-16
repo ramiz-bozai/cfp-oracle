@@ -4,6 +4,8 @@ import path from "node:path";
 import { SLOTS, TEAMS } from "./bracket";
 import { fetchOdds, fetchSchedule, fetchTeamStats, type GameResult, type Odds, type TeamStats } from "./sources/espn";
 import { fetchSentiment, type SentimentData } from "./sources/reddit";
+import { fetchMarkets, type Markets } from "./sources/markets";
+import { fetchNews, type NewsData } from "./sources/news";
 import { fetchGameWeather, fetchWinterClimate, type Weather } from "./sources/weather";
 import seed from "../data/seed.json";
 
@@ -15,6 +17,8 @@ export type Snapshot = {
   odds: Record<string, Odds | null>;
   weather: Record<string, Weather>;
   sentiment: SentimentData | null;
+  markets: Markets | null;
+  news: NewsData | null;
 };
 
 const DATA_DIR = process.env.CFP_DATA_DIR || path.join(os.homedir(), ".cfp-oracle");
@@ -57,6 +61,10 @@ export async function refreshCore(prev: Snapshot | null): Promise<Snapshot> {
   );
   const odds: Snapshot["odds"] = {};
   const weather: Snapshot["weather"] = {};
+  const [markets, news] = await Promise.all([
+    settle(fetchMarkets(prev?.markets ?? null), prev?.markets ?? null, "markets"),
+    settle(fetchNews(prev?.news ?? null), prev?.news ?? null, "news"),
+  ]);
   await Promise.all(
     SLOTS.map(async (s) => {
       if (s.round === "R1") odds[s.id] = await settle(fetchOdds(s.espnId), prev?.odds[s.id] ?? null, `odds ${s.id}`);
@@ -71,6 +79,8 @@ export async function refreshCore(prev: Snapshot | null): Promise<Snapshot> {
     odds,
     weather,
     sentiment: prev?.sentiment ?? null,
+    markets,
+    news,
   };
 }
 

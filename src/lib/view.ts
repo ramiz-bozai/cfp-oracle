@@ -1,6 +1,6 @@
 import { SLOTS, TEAMS, teamLogo, type Round } from "./bracket";
 import type { Snapshot } from "./data";
-import { buildModel, runMode, type ModeId, type ModeResult } from "./engines";
+import { buildModel, MODE_IDS, runMode, type ModeId, type ModeResult } from "./engines";
 import type { Weather } from "./sources/weather";
 
 export type ViewTeam = { id: string; seed: number; school: string; mascot: string; abbr: string; conf: string; color: string; alt: string; logo: string; record: string };
@@ -12,6 +12,7 @@ export type ViewData = {
   sentiment: { source: string; windowStart: string | null; windowEnd: string | null; updatedAt: string | null } | null;
   quotes: Record<string, { pos?: string; neg?: string }>;
   updatedAt: string;
+  marketTitle: Record<string, number>;
 };
 
 export function buildView(snap: Snapshot): ViewData {
@@ -23,7 +24,8 @@ export function buildView(snap: Snapshot): ViewData {
   return {
     teams,
     slots: SLOTS.map((s) => ({ id: s.id, round: s.round, label: s.label, venue: s.venue.name, city: s.venue.city, kickoff: s.kickoff, indoor: s.venue.indoor, weather: snap.weather[s.id] ?? null })),
-    results: { crowd: runMode(snap, "crowd", model), weather: runMode(snap, "weather", model), style: runMode(snap, "style", model) },
+    results: Object.fromEntries(MODE_IDS.map((m) => [m, runMode(snap, m, model)])) as Record<ModeId, ModeResult>,
+    marketTitle: model.market.title,
     sentiment: snap.sentiment
       ? { source: snap.sentiment.source, windowStart: snap.sentiment.windowStart, windowEnd: snap.sentiment.windowEnd, updatedAt: snap.sentimentUpdatedAt }
       : null,

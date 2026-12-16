@@ -1,9 +1,14 @@
 import { SLOTS, TEAMS, type Slot } from "./bracket";
 import type { Snapshot } from "./data";
+import { buildLenses, type Note, type Twin } from "./lenses";
 
-export type ModeId = "crowd" | "weather" | "style";
+import { MODE_IDS, type ModeId } from "./modes";
+export { MODE_IDS, type ModeId };
 export type Factor = { label: string; detail: string; pts: number };
-export type Matchup = { a: string; b: string; pA: number; edge: number; scoreA: number; scoreB: number; headline: string; factors: Factor[] };
+export type Matchup = {
+  a: string; b: string; pA: number; edge: number; scoreA: number; scoreB: number; headline: string; factors: Factor[];
+  twins?: Twin[]; record?: { aWins: number; n: number }; notes?: Note[];
+};
 export type GamePick = Matchup & { slotId: string; winner: string };
 export type Advance = { QF: number; SF: number; F: number; Champ: number };
 export type ModeResult = { mode: ModeId; games: Record<string, GamePick>; champion: string; odds: Record<string, Advance> };
@@ -311,8 +316,17 @@ export function buildModel(snap: Snapshot) {
     return finish(a, b, factors, projectedTotal(a, b, slot), headline);
   }
 
-  const engines: Record<ModeId, (a: string, b: string, s: Slot) => Matchup> = { crowd, weather, style };
-  return { engines, profiles: P };
+  const margin = Object.fromEntries(Object.keys(P).map((id) => [id, P[id].margin]));
+  const { lenses, market } = buildLenses({ snap, margin, finish, projectedTotal });
+  const engines: Record<ModeId, (a: string, b: string, s: Slot) => Matchup> = {
+    crowd, weather, style,
+    luck: lenses.luck as (a: string, b: string, s: Slot) => Matchup,
+    rest: lenses.rest as (a: string, b: string, s: Slot) => Matchup,
+    smart: lenses.smart as (a: string, b: string, s: Slot) => Matchup,
+    dejavu: lenses.dejavu as (a: string, b: string, s: Slot) => Matchup,
+    distraction: lenses.distraction as (a: string, b: string, s: Slot) => Matchup,
+  };
+  return { engines, profiles: P, market };
 }
 
 export function runMode(snap: Snapshot, mode: ModeId, model = buildModel(snap)): ModeResult {
