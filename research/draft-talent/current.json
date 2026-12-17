@@ -1,0 +1,471 @@
+{
+  "season": 2026,
+  "generated_from": {
+    "projected_2027": "Tankathon 2027 NFL Draft Big Board (top 168 prospects, as of Dec 2026)",
+    "trailing_2024_2026": "nflverse draft_picks.csv (2024-2026 NFL Drafts)"
+  },
+  "feature_definition": "Sum of ln(265 / rank) over a team's top-168 Tankathon 2027 NFL Draft prospects (0 opt-outs assumed for CFP games); x = home - away.",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "conf": "SEC",
+      "draft_value_2027_projected": 13.2244,
+      "top168_prospects_2027": 7,
+      "top_prospects": [
+        {
+          "rank": 7,
+          "name": "Chris Cole",
+          "position": "LB"
+        },
+        {
+          "rank": 12,
+          "name": "Ellis Robinson IV",
+          "position": "CB"
+        },
+        {
+          "rank": 21,
+          "name": "KJ Bolden",
+          "position": "S"
+        },
+        {
+          "rank": 62,
+          "name": "Jordan Hall",
+          "position": "DL"
+        },
+        {
+          "rank": 92,
+          "name": "Earnest Greene III",
+          "position": "OT"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 39.2132,
+      "trailing_3yr_draft_picks_2024_2026": 29
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "conf": "Big 12",
+      "draft_value_2027_projected": 4.9004,
+      "top168_prospects_2027": 3,
+      "top_prospects": [
+        {
+          "rank": 16,
+          "name": "Zereoue Williams",
+          "position": "OT"
+        },
+        {
+          "rank": 78,
+          "name": "Wayshawn Parker",
+          "position": "RB"
+        },
+        {
+          "rank": 111,
+          "name": "Jackson Bennee",
+          "position": "S"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 9.7033,
+      "trailing_3yr_draft_picks_2024_2026": 9
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "conf": "Independent",
+      "draft_value_2027_projected": 19.7058,
+      "top168_prospects_2027": 10,
+      "top_prospects": [
+        {
+          "rank": 3,
+          "name": "Leonard Moore",
+          "position": "CB"
+        },
+        {
+          "rank": 10,
+          "name": "CJ Carr",
+          "position": "QB"
+        },
+        {
+          "rank": 18,
+          "name": "Boubacar Traore",
+          "position": "EDGE"
+        },
+        {
+          "rank": 30,
+          "name": "Kyngstonn Viliamu-Asa",
+          "position": "LB"
+        },
+        {
+          "rank": 41,
+          "name": "Tae Johnson",
+          "position": "S"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 23.221,
+      "trailing_3yr_draft_picks_2024_2026": 19
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "conf": "ACC",
+      "draft_value_2027_projected": 0,
+      "top168_prospects_2027": 0,
+      "top_prospects": [],
+      "trailing_3yr_draft_value_2024_2026": 2.0513,
+      "trailing_3yr_draft_picks_2024_2026": 5
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "conf": "SEC",
+      "draft_value_2027_projected": 15.5751,
+      "top168_prospects_2027": 9,
+      "top_prospects": [
+        {
+          "rank": 2,
+          "name": "Colin Simmons",
+          "position": "EDGE"
+        },
+        {
+          "rank": 34,
+          "name": "Jelani McDonald",
+          "position": "S"
+        },
+        {
+          "rank": 37,
+          "name": "Trevor Goosby",
+          "position": "OT"
+        },
+        {
+          "rank": 44,
+          "name": "Cam Coleman",
+          "position": "WR"
+        },
+        {
+          "rank": 66,
+          "name": "Ryan Wingo",
+          "position": "WR"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 32.8789,
+      "trailing_3yr_draft_picks_2024_2026": 29
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "conf": "SEC",
+      "draft_value_2027_projected": 6.2012,
+      "top168_prospects_2027": 5,
+      "top_prospects": [
+        {
+          "rank": 11,
+          "name": "Xavier Gilliam",
+          "position": "DL"
+        },
+        {
+          "rank": 117,
+          "name": "Mike Matthews",
+          "position": "WR"
+        },
+        {
+          "rank": 120,
+          "name": "Kayin Lee",
+          "position": "CB"
+        },
+        {
+          "rank": 128,
+          "name": "Jesse Perry",
+          "position": "OT/IOL"
+        },
+        {
+          "rank": 134,
+          "name": "DeSean Bishop",
+          "position": "RB"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 11.5971,
+      "trailing_3yr_draft_picks_2024_2026": 12
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "conf": "ACC",
+      "draft_value_2027_projected": 10.0715,
+      "top168_prospects_2027": 9,
+      "top_prospects": [
+        {
+          "rank": 14,
+          "name": "Darian Mensah",
+          "position": "QB"
+        },
+        {
+          "rank": 61,
+          "name": "Ahmad Moten Sr.",
+          "position": "DL"
+        },
+        {
+          "rank": 67,
+          "name": "Justin Scott",
+          "position": "DL"
+        },
+        {
+          "rank": 106,
+          "name": "Samson Okunlola",
+          "position": "OT"
+        },
+        {
+          "rank": 123,
+          "name": "Damon Wilson II",
+          "position": "EDGE"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 24.4564,
+      "trailing_3yr_draft_picks_2024_2026": 20
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "conf": "Big 12",
+      "draft_value_2027_projected": 0.9258,
+      "top168_prospects_2027": 1,
+      "top_prospects": [
+        {
+          "rank": 105,
+          "name": "LJ Martin",
+          "position": "RB"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 1.8199,
+      "trailing_3yr_draft_picks_2024_2026": 3
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "conf": "Big Ten",
+      "draft_value_2027_projected": 9.4839,
+      "top168_prospects_2027": 5,
+      "top_prospects": [
+        {
+          "rank": 5,
+          "name": "Charlie Becker",
+          "position": "WR"
+        },
+        {
+          "rank": 19,
+          "name": "Nick Marsh",
+          "position": "WR"
+        },
+        {
+          "rank": 60,
+          "name": "Carter Smith",
+          "position": "OT"
+        },
+        {
+          "rank": 109,
+          "name": "Jamari Sharpe",
+          "position": "CB"
+        },
+        {
+          "rank": 160,
+          "name": "Amare Ferrell",
+          "position": "S"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 13.1962,
+      "trailing_3yr_draft_picks_2024_2026": 10
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "conf": "Big 12",
+      "draft_value_2027_projected": 5.8094,
+      "top168_prospects_2027": 6,
+      "top_prospects": [
+        {
+          "rank": 33,
+          "name": "A.J. Holmes Jr.",
+          "position": "DL"
+        },
+        {
+          "rank": 108,
+          "name": "Brice Pollock",
+          "position": "CB"
+        },
+        {
+          "rank": 118,
+          "name": "Terrance Carter Jr.",
+          "position": "TE"
+        },
+        {
+          "rank": 127,
+          "name": "Brendan Sorsby",
+          "position": "QB"
+        },
+        {
+          "rank": 136,
+          "name": "Mateen Ibirogba",
+          "position": "DL"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 14.4301,
+      "trailing_3yr_draft_picks_2024_2026": 13
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "conf": "Big Ten",
+      "draft_value_2027_projected": 6.9234,
+      "top168_prospects_2027": 4,
+      "top_prospects": [
+        {
+          "rank": 17,
+          "name": "Trevor Lauck",
+          "position": "OT"
+        },
+        {
+          "rank": 24,
+          "name": "Kade Pieper",
+          "position": "IOL"
+        },
+        {
+          "rank": 100,
+          "name": "Zach Lutmer",
+          "position": "S/CB"
+        },
+        {
+          "rank": 119,
+          "name": "DJ Vonnahme",
+          "position": "TE"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 10.3521,
+      "trailing_3yr_draft_picks_2024_2026": 16
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "conf": "Pac-12",
+      "draft_value_2027_projected": 0.7757,
+      "top168_prospects_2027": 1,
+      "top_prospects": [
+        {
+          "rank": 122,
+          "name": "Dylan Riley",
+          "position": "RB"
+        }
+      ],
+      "trailing_3yr_draft_value_2024_2026": 4.9598,
+      "trailing_3yr_draft_picks_2024_2026": 3
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "matchup": "BYU vs Indiana",
+      "home": {
+        "id": "252",
+        "name": "BYU",
+        "value": 0.9258,
+        "prospects": 1
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana",
+        "value": 9.4839,
+        "prospects": 5
+      },
+      "x": -8.5581,
+      "favors": "Indiana",
+      "trailing_3yr_x": -11.3763,
+      "trailing_3yr_favors": "Indiana"
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "matchup": "Tennessee vs Iowa",
+      "home": {
+        "id": "2633",
+        "name": "Tennessee",
+        "value": 6.2012,
+        "prospects": 5
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa",
+        "value": 6.9234,
+        "prospects": 4
+      },
+      "x": -0.7222,
+      "favors": "Iowa",
+      "trailing_3yr_x": 1.245,
+      "trailing_3yr_favors": "Tennessee"
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "matchup": "Texas vs Boise State",
+      "home": {
+        "id": "251",
+        "name": "Texas",
+        "value": 15.5751,
+        "prospects": 9
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State",
+        "value": 0.7757,
+        "prospects": 1
+      },
+      "x": 14.7994,
+      "favors": "Texas",
+      "trailing_3yr_x": 27.9191,
+      "trailing_3yr_favors": "Texas"
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "matchup": "Miami vs Texas Tech",
+      "home": {
+        "id": "2390",
+        "name": "Miami",
+        "value": 10.0715,
+        "prospects": 9
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech",
+        "value": 5.8094,
+        "prospects": 6
+      },
+      "x": 4.2621,
+      "favors": "Miami",
+      "trailing_3yr_x": 10.0263,
+      "trailing_3yr_favors": "Miami"
+    }
+  ]
+}
