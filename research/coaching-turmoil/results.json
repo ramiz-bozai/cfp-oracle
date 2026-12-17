@@ -1,0 +1,21 @@
+{
+  "n_games": 487,
+  "coverage": 1.0,
+  "corr_with_ats_residual": 0.0926,
+  "perm_p": 0.048,
+  "ats_n": 481,
+  "ats_acc": 0.5364,
+  "ats_p": 0.0605,
+  "top_tercile_n": 160,
+  "top_tercile_ats_acc": 0.575,
+  "top_tercile_p": 0.0343,
+  "su_acc_model": 0.6324,
+  "su_acc_spread_only": 0.6263,
+  "su_acc_vegas_favorite": 0.6263,
+  "logloss_model": 0.6387,
+  "logloss_spread_only": 0.64005,
+  "flips": 11,
+  "flip_win_rate": 0.6364,
+  "logloss_gain": 0.00135,
+  "verdict": "edge"
+}

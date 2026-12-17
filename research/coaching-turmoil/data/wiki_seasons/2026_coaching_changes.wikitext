@@ -1,0 +1,294 @@
+==Coaching changes==
+
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2026, and will include any changes announced after a team's last regularly scheduled game before its bowl game. For coaching changes that occurred earlier in 2026, see [[2025 NCAA Division I FBS football season#End of season|2025 NCAA Division I FBS end-of-season coaching coaches]].
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Contract buyout{{efn|group=coachingchange|This is the full reported buyout, but schools are not necessarily required to pay the full amount. Most coaching contracts include a [[Mitigation (law)|mitigation]] clause that applies any salary earned by a dismissed coach in a new position during the term of the existing contract, usually but not always, in college or professional football, toward the buyout amount.}} 
+! Replacement
+! Source
+|-
+|[[2026 Maryland Terrapins football team|Maryland]]
+|[[Mike Locksley]]
+|October 21, 2026
+| Fired
+|$9.7-$9.75 million
+|[[Aazaar Abdul-Rahim]] (interim)
+|<ref>{{cite web |title=Maryland Athletics, Michael Locksley Mutually Agree To Part Ways |url=https://umterps.com/news/2026/10/21/football-maryland-athletics-michael-locksley-mutually-agree-to-part-ways |access-date=October 21, 2026 |archive-url=https://web.archive.org/web/20261022013831/https://umterps.com/news/2026/10/21/football-maryland-athletics-michael-locksley-mutually-agree-to-part-ways |archive-date=October 22, 2026 |url-status=live}}</ref>
+|-
+|[[2026 NC State Wolfpack football team|NC State]]
+|[[Dave Doeren]]
+|October 24, 2026
+| Fired
+| $10.3 million
+| [[Todd Goebbel]] (interim)
+|<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/50270498/nc-state-fires-dave-doeren-amid-3-4-start-14th-season|title=NC State fires Dave Doeren amid 3-4 start in 14th season|first=David|last=Hale|date=October 24, 2026|website=espn.com}}</ref>
+|-
+| [[2026 Baylor Bears football team|Baylor]]
+| [[Dave Aranda]]
+| October 25, 2026
+| Fired
+| $12 million
+| [[Joe Klanderman]] (interim)
+| <ref>{{cite web|url=https://www.on3.com/news/dave-aranda-fired-as-baylor-head-coach/|title=Dave Aranda fired as Baylor head coach|first=Nick|last=Kosko|date=October 25, 2026|website=On3.com}}</ref>
+|-
+| [[2026 Sam Houston Bearkats football team|Sam Houston]]
+| [[Phil Longo]]
+| October 28, 2026
+| Fired
+| $1.53 million
+| [[Eric Raisbeck]]<br> [[Freddie Aughtry-Lindsay]] (interim co-head coaches)
+| <ref>{{Cite web |date=October 28, 2026 |title=Sam Houston Announces Change in Football Leadership |url=https://gobearkats.com/news/2026/10/28/sam-houston-announces-change-in-football-leadership |access-date=October 28, 2026 |website=Sam Houston |language=en}}</ref>
+|-
+| [[2026 Florida State Seminoles football team|Florida State]]
+| [[Mike Norvell]]
+| November 1, 2026
+| Fired
+| $50.3 million
+| [[Rick Stockstill]] (interim)
+| <ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/50350481/florida-state-fires-mike-norvell-amid-3-5-football-season|title=Florida State fires Mike Norvell amid 3-5 football season|first=Andrea|last=Adelson|date=November 1, 2026|accessdate=November 1, 2026|website=espn.com}}</ref>
+|-
+| [[2026 UTEP Miners football team|UTEP]]
+| [[Scotty Walden]]
+| November 16, 2026
+| Fired
+| $1-$1.5 million
+| [[Kyle Beyer]] (interim)
+| <ref>{{cite web|url=https://www.espn.com/college-football/story?id=50501672&_slug_=utep-1-9-season-fires-coach-walden-8th-straight-loss/|title=UTEP fires head coach Scotty Walden following 8th straight loss|first=Max|last=Olson|date=November 16, 2026|accessdate=November 16, 2026|website=ESPN.com}}</ref>
+|-
+| [[2026 Arkansas State Red Wolves football team|Arkansas State]]
+| [[Butch Jones]]
+| November 17, 2026
+| Fired
+| $600k-$1.5 million
+| [[Jalen Ortiz]] (interim)
+| <ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/50514281/arkansas-state-moves-butch-jones-nearly-6-seasons|title=Arkansas State fires Butch Jones, names Jalen Ortiz interim coach|date=November 17, 2026|accessdate=November 17, 2026|website=espn.com}}</ref>
+|-
+| [[2026 TCU Horned Frogs football team|TCU]]
+| [[Sonny Dykes]]
+| November 22, 2026
+| Fired
+| $20 million
+| [[Andy Avalos]] (interim)
+| <ref>{{Cite web |last=Nakos |first=Pete |date=November 22, 2026 |title=TCU fires Sonny Dykes after five seasons |url=https://www.on3.com/news/tcu-horned-frogs-football-fires-head-coach-sonny-dykes/ |access-date=November 22, 2026 |website=On3 |language=en}}</ref>
+|-
+| [[2026 Cincinnati Bearcats football team|Cincinnati]]
+| [[Scott Satterfield]]
+| November 29, 2026
+| Fired
+| $5.8 million
+| [[Nic Cardwell]] (interim, bowl)
+| <ref>{{cite press release|url=https://gobearcats.com/news/2026/11/29/cincinnati-athletics-announces-change-in-football-leadership|title=Cincinnati Athletics Announces Change in Football Leadership|date=November 29, 2026|accessdate=November 26, 2026|publisher=Cincinnati Bearcats}}</ref>
+|-
+| [[2026 UTSA Roadrunners football team|UTSA]]
+| [[Jeff Traylor]]
+| November 29, 2026
+| Hired by Baylor
+| NA
+| Jess Loepp (interim, bowl)
+|<ref name=Traylor>{{cite press release|url=https://baylorbears.com/news/2026/11/29/jeff-traylor-named-baylor-football-head-coach|title=Jeff Traylor Named Baylor Football Head Coach|date=November 29, 2026|accessdate=November 29, 2026|publisher=Baylor Bears}}</ref>
+|-
+| [[2026 New Mexico Lobos football team|New Mexico]]
+| [[Jason Eck]]
+| December 1, 2026
+| Hired by TCU
+| NA
+| [[Spence Nowinsky]] (interim, bowl)
+|<ref name=Eck>{{cite press release|url=https://gofrogs.com/news/2026/12/1/jason-eck-named-tcus-head-football-coach|title=Jason Eck Named TCU’s Head Football Coach|date=December 1, 2026|accessdate=December 1, 2026|publisher=TCU Horned Frogs}}</ref>
+|-
+| [[2026 Western Michigan Broncos football team|Western Michigan]]
+| [[Lance Taylor (American football)|Lance Taylor]]
+| December 2, 2026
+| Hired by Maryland
+| NA
+| [[Walt Bell]] (interim, bowl)
+|<ref name=Taylor>{{cite press release|url=https://umterps.com/news/2026/12/2/maryland-names-lance-taylor-head-football-coach|title=Maryland Names Lance Taylor Head Football Coach|publisher=Maryland Terrapins|date=December 2, 2026|access-date=December 2, 2026}}</ref>
+|-
+| [[2026 Florida Atlantic Owls football team|Florida Atlantic]]
+| [[Zach Kittley]]
+| December 6, 2026
+| Hired by UTSA
+| NA
+| Brett Dewhurst (interim, bowl)
+|<ref name=Kittley>{{cite press release|url=https://goutsa.com/news/2026/12/06/utsa-athletics-hires-zach-kittley-to-lead-football-program|title=UTSA Athletics hires Zach Kittley to lead football program|publisher=UTSA Roadrunners|date=December 6, 2026|access-date=December 6, 2026}}</ref>
+|-
+|[[Wake Forest Demon Deacons football|Wake Forest]]
+|[[Jake Dickert]]
+|December 11, 2026
+|Hired by Michigan
+|$20 million
+|[[Justin Kramer]] (interim, bowl)
+|<ref>{{Cite web |title=Jake Dickert won't coach Wake Forest in CFP |url=https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp|website=ESPN.com|first=Andrea|last=Adelson|date=December 11, 2026|access-date=December 11, 2026}}</ref>
+|-
+|[[2026 Louisiana Tech Bulldogs football team|Louisiana Tech]]
+| [[Sonny Cumbie]]
+| December 11, 2026
+| Hired by New Mexico
+| NA
+| [[Dan Sharp]] (interim, bowl)
+| <ref name="Cumbie">{{cite press release|url=https://golobos.com/news/2026/12/11/louisiana-techs-sonny-cumbie-named-unms-35th-lobo-football-head-coach|title=Louisiana Tech’s Sonny Cumbie Named UNM’s 35th Lobo Football Head Coach|date=December 11, 2026|accessdate=December 11, 2026|publisher=New Mexico Lobos}}</ref>
+|}
+
+===End of season===
+The list includes coaching changes announced during the season that will not take effect until the end of the season.
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+! Previous position
+|-
+| [[NC State Wolfpack football|NC State]]
+| [[Todd Goebbel]] (interim)
+| November 13, 2026
+| Permanent replacement
+| [[Philip Rivers]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/50456831/sources-philip-rivers-nc-state-deal-set-finalized|title=NC State officially hires Philip Rivers as football coach|first1=Mark|last1=Schlabach|first2=Pete|last2=Thamel|date=November 13, 2026|accessdate=November 13, 2026|website=espn.com}}</ref>
+| [[St. Michael Catholic High School (Alabama)|St. Michael Catholic HS (AL)]] head coach
+|-
+| [[Florida State Seminoles football|Florida State]]
+| [[Rick Stockstill]] (interim)
+| November 23, 2026
+| Permanent replacement
+| [[Glenn Schumann]]<ref>{{cite press release|url=https://seminoles.com/news/2026/11/23/football-glenn-schumann-named-florida-state-head-coach|title=Glenn Schumann Named Florida State Head Coach|date=November 23, 2026|accessdate=November 23, 2026|publisher=Florida State Seminoles}}</ref>
+| [[Georgia Bulldogs football|Georgia]] defensive coordinator
+|-
+| [[Eastern Michigan Eagles football|Eastern Michigan]]
+| [[Chris Creighton]]
+| November 25, 2026
+| Fired<ref>{{cite press release|url=https://emueagles.com/news/2026/11/25/eastern-michigan-announces-change-in-football-leadership|title=Eastern Michigan Announces Change in Football Leadership|date=November 25, 2026|accessdate=November 25, 2026|publisher=Eastern Michigan Eagles}}</ref>
+| [[Donte Williams]]<ref>{{cite press release|url=https://emueagles.com/feature/coachwilliams|title=Donte Williams Named EMU Head Coach|date=December 8, 2026|accessdate=December 8, 2026|publisher=Eastern Michigan Eagles}}</ref>
+| [[Georgia Bulldogs football|Georgia]] associate head coach/defensive backs coach
+|-
+| [[Akron Zips football|Akron]]
+| [[Joe Moorhead]]
+| November 27, 2026
+| Resigned<ref>{{cite web|url=https://www.usatoday.com/story/sports/ncaaf/2026/11/27/joe-moorhead-akron-football-coach-leaves-social-media/92981020007/|title=Joe Moorhead announces he’s leaving Akron football minutes after season-ending loss|first=Craig|last=Meyer|date=November 27, 2026|accessdate=November 27, 2026|website=usatoday.com}}</ref>
+| [[Tim Tyrrell]]<ref>{{cite press release|url=https://gozips.com/news/2026/11/30/championship-program-builder-tim-tyrrell-named-akron-football-head-coach|title=Championship Program Builder Tim Tyrrell Named Akron Football Head Coach|publisher=Akron Zips|date=November 30, 2026|access-date=November 30, 2026}}</ref>
+|[[Archbishop Hoban High School|Archbishop Hoban High School (OH)]] head coach
+|-
+| [[New Mexico State Aggies football|New Mexico State]]
+| [[Tony Sanchez (American football)|Tony Sanchez]]
+| November 29, 2026
+| Fired<ref>{{Cite web |date=November 29, 2026 |title=New Mexico State fires coach Tony Sanchez after 3 losing seasons |url=https://www.espn.com/college-football/story/_/id/50632749/sources-new-mexico-state-fires-tony-sanchez-coach |access-date=November 29, 2026 |website=ESPN.com |language=en}}</ref>
+| [[Philip Vigil]]<ref>{{cite press release|url=https://nmstatesports.com/news/2026/12/2/nm-state-names-philip-vigil-head-football-coach.aspx|title=NM State Names Philip Vigil Head Football Coach|publisher=New Mexico State Aggies|first=Michael|last=Navarrette|date=December 2, 2026|access-date=December 3, 2026}}</ref>
+|[[CSU Pueblo ThunderWolves football|CSU Pueblo]] head coach
+|-
+| [[Baylor Bears football|Baylor]]
+| [[Joe Klanderman]] (interim)
+| November 29, 2026
+| Permanent replacement
+| [[Jeff Traylor]]<ref name=Traylor/>
+| [[UTSA Roadrunners football|UTSA]] head coach
+|-
+| [[Northern Illinois Huskies football|Northern Illinois]]
+| [[Rob Harley (American football)|Rob Harley]] (interim)
+| November 30, 2026
+| Permanent replacement
+| [[Peter Rossomando]]<ref>{{cite press release|url=https://niuhuskies.com/news/2026/11/30/pete-rossomando-named-niu-football-head-coach.aspx|title=Pete Rossomando Named NIU Football Head Coach|date=November 30, 2026|accessdate=November 30, 2026|publisher=Northern Illinois Huskies}}</ref>
+| [[Lamar Cardinals football|Lamar]] head coach
+|-
+| [[California Golden Bears football|California]]
+| [[Tosh Lupoi]]
+| November 30, 2026
+| Fired<ref name=Rivera>{{cite press release|url=https://calbears.com/news/2026/11/30/cal-announces-football-leadership-changes|title=Cal Announces Football Leadership Changes|publisher=Cal Golden Bears|date=December 1, 2026|first=Robby|last=Kalland|access-date=December 1, 2026}}</ref>
+|[[Ron Rivera]]<ref name=Rivera/>
+|California general manager
+|-
+| [[Colorado State Rams football|Colorado State]]
+| [[Jim L. Mora]]
+| December 1, 2026
+| Fired<ref>{{Cite web |date=December 1, 2026 |title=Colorado State University terminates Head Football Coach Jim Mora |url=https://newsmediarelations.colostate.edu/2026/12/01/colorado-state-university-terminates-head-football-coach-jim-mora/ |access-date=2026-12-01 |website=Colorado State University}}</ref>
+| [[Brent Vigen]]<ref>{{Cite press release|date=December 13, 2026 |title=Rams Turn To Vigen To Lead Football Program |url=https://csurams.com/news/2026/12/13/rams-turn-to-vigen-to-lead-football-program |access-date=December 13, 2026|publisher=Colorado State Rams}}</ref>
+| [[Montana State Bobcats football|Montana State]] head coach
+|-
+| [[TCU Horned Frogs football|TCU]]
+| [[Andy Avalos]] (interim)
+| December 1, 2026
+| Permanent replacement
+| [[Jason Eck]]<ref name=Eck/>
+| [[New Mexico Lobos football|New Mexico]] head coach
+|-
+| [[Maryland Terrapins football|Maryland]]
+| [[Aazaar Abdul-Rahim]] (interim)
+| December 2, 2026
+| Permanent replacement
+| [[Lance Taylor (American football)|Lance Taylor]]<ref name=Taylor/>
+| [[Western Michigan Broncos football|Western Michigan]] head coach
+|-
+| [[Cincinnati Bearcats football|Cincinnati]]
+| [[Nic Cardwell]] (interim)
+| December 3, 2026 
+| Permanent replacement
+| [[Jay Hill (American football)|Jay Hill]]<ref>{{cite press release|url=https://gobearcats.com/news/2026/12/03/cincinnati-names-jay-hill-as-head-football-coach|title=Cincinnati Names Jay Hill as Head Football Coach|publisher=Cincinnati Bearcats|first=Eric|last=Szczepinski|date=December 3, 2026|access-date=December 3, 2026}}</ref>
+| [[Michigan Wolverines football|Michigan]] defensive coordinator
+|-
+| [[Arkansas State Red Wolves football|Arkansas State]]
+| [[Jalen Ortiz]] (interim)
+| December 3, 2026
+| Permanent replacement
+| [[Colby Carthel]]<ref>{{cite press release|url=https://astateredwolves.com/news/2026/12/3/a-state-names-carthel-head-football-coach.aspx|title=A-State Names Carthel Head Football Coach|publisher=Arkansas State Red Wolves|date=December 3, 2026|access-date=December 4, 2026}}</ref>
+| [[Stephen F. Austin Lumberjacks football|Stephen F. Austin]] head coach
+|-
+| [[Michigan Wolverines football|Michigan]]
+| [[Kyle Whittingham]]
+| December 6, 2026
+| Fired<ref>{{cite web|url=https://www.cbssports.com/college-football/news/michigan-fires-kyle-whittingham-wolverines-coach/|title=Michigan fires Kyle Whittingham: Wolverines oust coach as Ohio State blowout puts stamp on failed experiment|website=cbssports.com|first=Brad|last=Crawford|date=December 6, 2026|access-date=December 6, 2026}}</ref>
+| [[Jake Dickert]]
+| [[Wake Forest Demon Deacons football|Wake Forest]] head coach
+|-
+| [[UTSA Roadrunners football|UTSA]]
+| Jess Loepp (interim)
+| December 6, 2026
+| Permanent replacement 
+| [[Zach Kittley]]<ref name=Kittley />
+| [[Florida Atlantic Owls football|Florida Atlantic]] head coach
+|-
+| [[Louisiana–Monroe Warhawks football|Louisiana–Monroe]]
+| [[Bryant Vincent]]
+| December 7, 2026
+| Resigned<ref>{{cite press release |url=https://ulmwarhawks.com/news/2026/12/7/ulm-football-announces-program-update.aspx|title=ULM Football Announces Program Update|publisher=Louisiana–Monroe Warhawks|date=December 7, 2026|access-date=December 7, 2026}}</ref>
+| TBA
+|
+|-
+| [[UTEP Miners football|UTEP]]
+| [[Kyle Beyer]] (interim)
+| December 7, 2026
+| Permanent replacement
+| [[Bobby Petrino]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/50711312/sources-utep-targeting-bobby-petrino-next-coach|title=UTEP names North Carolina OC Bobby Petrino next coach|website=espn.com|first=Pete|last=Thamel|date=December 6, 2026|access-date=December 6, 2026}}</ref>
+| [[North Carolina Tar Heels football|North Carolina]] offensive coordinator
+|-
+| [[Sam Houston Bearkats football|Sam Houston]]
+| [[Eric Raisbeck]]<br> [[Freddie Aughtry-Lindsay]] (interim co-head coaches)
+| December 10, 2026
+| Permanent replacement
+| [[Matt Powledge]]<ref>{{cite web|url=https://gobearkats.com/news/2026/12/10/sam-houston-state-university-names-matt-powledge-head-football-coach|title=Sam Houston State University Names Matt Powledge Head Football Coach|date=December 10, 2026|accessdate=December 10, 2026|website=gobearkats.com}}</ref>
+| [[North Texas Mean Green football|North Texas]] defensive coordinator
+|-
+| [[Florida Atlantic Owls football|Florida Atlantic]]
+| Brett Dewhurst (interim)
+| December 10, 2026
+| Permanent replacement
+| [[Shannon Dawson]]<ref>{{cite web|url=https://fausports.com/news/2026/12/10/shannon-dawson-named-hagerty-family-head-football-coach|title=Shannon Dawson Named Hagerty Family Head Football Coach|date=December 10, 2026|accessdate=December 10, 2026|website=fausports.com}}</ref>
+| [[Miami Hurricanes football|Miami (FL)]] offensive coordinator
+|-
+| [[New Mexico Lobos football|New Mexico]]
+| [[Spence Nowinsky]] (interim)
+| December 11, 2026
+| Permanent replacement
+| [[Sonny Cumbie]]<ref name="Cumbie" />
+| [[Louisiana Tech Bulldogs football|Louisiana Tech]] head coach
+|-
+| [[Western Michigan Broncos football|Western Michigan]]
+| [[Walt Bell]] (interim)
+| December 12, 2026
+| Permanent replacement
+| [[Brian Kelly (American football coach)|Brian Kelly]]<ref>{{cite web|url=https://wmubroncos.com/news/2026/12/12/brian-kelly-named-western-michigan-head-football-coach.aspx|title=Brian Kelly Named Western Michigan Head Football Coach|date=December 12, 2026|accessdate=December 12, 2026|website=wmubroncos.com}}</ref>
+| [[College Football on CBS Sports|CBS Sports]] college football analyst
+|-
+|}

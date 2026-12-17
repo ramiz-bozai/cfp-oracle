@@ -1,0 +1,160 @@
+==Coaching changes==
+This is restricted to coaching changes taking place on or after May 1, 2014. For coaching changes that occurred earlier in 2014, see [[2013 NCAA Division I FBS football season#Coaching changes|2013 NCAA Division I FBS end-of-season coaching changes]].
+
+{|class="wikitable sortable"
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[Buffalo Bulls football|Buffalo]]
+| [[Jeff Quinn]]
+| October 12, 2014
+| Fired
+| [[Alex Wood (American football)|Alex Wood]] (interim)
+|-
+| [[Buffalo Bulls football|Buffalo]]
+| Alex Wood (interim)
+| November 30, 2014
+| Replaced <ref>{{cite news|url=https://www.si.com/college-football/2014/11/28/buffalo-bulls-hire-lance-leipold-head-coach|title=Buffalo hires Wisconsin-Whitewater's Lance Leipold as new head coach|first1=Thayer |last1=Evans |first2=Pete |last2=Thamel |author2-link=Pete Thamel |publisher=Sports Illustrated|date=November 30, 2014 |access-date=November 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20141205015526/https://www.si.com/college-football/2014/11/28/buffalo-bulls-hire-lance-leipold-head-coach |archive-date= Dec 5, 2014 }}</ref>
+| [[Lance Leipold]] (permanent)
+|-
+| [[Central Michigan Chippewas football|Central Michigan]]
+| [[Dan Enos]]
+| January 22, 2015
+| Hired as offensive coordinator by Arkansas<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/12210874/dan-enos-becomes-arkansas-razorbacks-offensive-coordinator-leaves-central-michigan-chippewas-head-coaching-gig |title=Arkansas hires Dan Enos as OC |first=Chris |last=Low |work=ESPN.com |date=January 22, 2015 |access-date=January 22, 2015}}</ref>
+| [[John Bonamego]]
+|-
+| [[Colorado State Rams football|Colorado State]]
+| [[Jim McElwain]]
+| December 4, 2014
+| Hired by Florida<ref name="McElwain to Florida">{{cite news|url=https://www.espn.com/college-football/story/_/id/11977425/jim-mcelwain-becomes-florida-gators-coach |title=Jim McElwain to coach Florida |first=Chris |last=Low |work=ESPN.com |date=December 4, 2014 |access-date=December 4, 2014}}</ref>
+| [[Dave Baldwin (American football)|Dave Baldwin]] (interim)
+|-
+| [[Colorado State Rams football|Colorado State]]
+| Dave Baldwin (interim)
+| December 22, 2014
+| Replaced
+| [[Mike Bobo]] (permanent)
+|-
+| [[Florida Gators football|Florida]]
+| [[Will Muschamp]]
+| November 16, 2014
+| Resigned <ref>{{cite web|last1=McMurphy|first1=Brett|title=Florida's Will Muschamp won't return|url=https://www.espn.com/college-football/story/_/id/11885343/will-muschamp-return-florida-gators-coach-next-season?ex_cid=sportscenterTW|website=ESPN.com|date=November 16, 2014 |access-date=November 16, 2014}}</ref>
+| [[D. J. Durkin]] (interim – bowl game)
+|-
+| [[Florida Gators football|Florida]]
+| D. J. Durkin (interim)
+| December 4, 2014
+| Replaced<ref name="McElwain to Florida"/>
+| Jim McElwain (permanent)
+|-
+| [[Houston Cougars football|Houston]]
+| [[Tony Levine]]
+| December 8, 2014
+| Fired
+| [[David Gibbs (American football)|David Gibbs]] (interim)
+|-
+| [[Houston Cougars football|Houston]]
+| David Gibbs (interim)
+| December 16, 2014
+| Replaced
+| [[Tom Herman (American football)|Tom Herman]] (permanent)
+|-
+| [[Kansas Jayhawks football|Kansas]]
+| [[Charlie Weis]]
+| September 28, 2014
+| Fired <ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/11605447/kansas-jayhawks-fire-charlie-weis-lack-field-progress|title=Kansas fires Charlie Weis|first=Jake|last=Trotter|work=ESPN.com|date=September 28, 2014|access-date=September 28, 2014}}</ref>
+| [[Clint Bowen]] (Interim)
+|-
+| [[Kansas Jayhawks football|Kansas]]
+| Clint Bowen (interim)
+| December 5, 2014
+| Replaced <ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/11983246/david-beaty-returning-kansas|title=Kansas hires David Beaty as coach|first=Sam Jr.|last=Kahn|work=ESPN.com|date=December 5, 2014|access-date=December 5, 2014}}</ref>
+| [[David Beaty (American football)|David Beaty]] (permanent)
+|-
+| [[Michigan Wolverines football|Michigan]]
+| [[Brady Hoke]]
+| December 2, 2014
+| Fired
+| [[Jim Harbaugh]]<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/12097742/jim-harbaugh-introduced-michigan-wolverines-football-coach |title=Michigan introduces Jim Harbaugh |work=ESPN.com |date=December 30, 2014 |access-date=December 30, 2014}}</ref>
+|-
+| [[Nebraska Cornhuskers football|Nebraska]]
+| [[Bo Pelini]]
+| November 30, 2014
+| Fired <ref>{{cite web|last1=Sherman|first1=Mitch|title=Nebraska fires coach Bo Pelini|url=https://www.espn.com/college-football/story/_/id/11958376/nebraska-cornhuskers-fire-bo-pelini|website=ESPN.com|date=November 30, 2014 |access-date=November 30, 2014}}</ref>
+| [[Barney Cotton]] (interim)
+|-
+| [[Nebraska Cornhuskers football|Nebraska]]
+| Barney Cotton (interim)
+| December 4, 2014
+| Replaced 
+| [[Mike Riley (American football)|Mike Riley]] (permanent)
+|-
+| [[Pittsburgh Panthers football|Pittsburgh]]
+| [[Paul Chryst]]
+| December 17, 2014
+| Hired by Wisconsin
+| [[Joe Rudolph]] (interim)
+|-
+| [[Pittsburgh Panthers football|Pittsburgh]]
+| Joe Rudolph (interim)
+| December 23, 2014
+| Replaced
+| [[Pat Narduzzi]] (permanent)
+|-
+| [[Oregon State Beavers football|Oregon State]]
+| Mike Riley
+| December 4, 2014
+| Hired by Nebraska<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/11978459/nebraska-hires-mike-riley-replace-fired-bo-pelini|title=Nebraska hires Mike Riley as coach|first=Mitch|last=Sherman|date=December 5, 2014|work=ESPN.com|agency=ESPN|access-date=June 28, 2017}}</ref>
+| [[Gary Andersen]]
+|-
+| [[SMU Mustangs football|SMU]]
+| [[June Jones]]
+| September 8, 2014
+| Resigned <ref>{{cite news|url=https://www.espn.com/dallas/college-football/story/_/id/11490096/june-jones-resigns-smu-mustangs-coach|title=June Jones resigns as SMU coach|agency=Associated Press |work=ESPN.com |date=September 9, 2014|access-date=September 28, 2014}}</ref>
+| [[Tom Mason (American football)|Tom Mason]] (interim)
+|-
+| [[SMU Mustangs football|SMU]]
+| Tom Mason (interim)
+| November 30, 2014
+| Replaced <ref>{{cite web|last1=McMurphy|first1=Brett|title=Chad Morris to be new SMU coach|url=https://www.espn.com/dallas/college-football/story/_/id/11960375/chad-morris-clemson-tigers-offensive-coordinator-new-coach-smu-mustangs|website=ESPN.com|date=November 30, 2014 |access-date=November 30, 2014}}</ref>
+| [[Chad Morris]] (permanent)
+|-
+| [[Troy Trojans football|Troy]]
+| [[Larry Blakeney]]
+| October 5, 2014
+| Retired <ref>{{cite web|last1=Associated Press|title=Larry Blakeney set to retire|url=https://www.espn.com/college-football/story/_/id/11651059/troy-coach-larry-blakeney-retire-season|website=ESPN.com|date=October 6, 2014 |access-date=November 28, 2014}}</ref>
+| [[Neal Brown]]
+|-
+| [[Tulsa Golden Hurricane football|Tulsa]]
+| [[Bill Blankenship]]
+| December 1, 2014
+| Fired <ref>{{cite web|last1=Fornelli|first1=Tom|title=Tulsa fires coach Bill Blankenship after 2-10 season|url=http://www.cbssports.com/collegefootball/eye-on-college-football/24855336/tulsa-fires-coach-bill-blankenship-after-2-10-season|website=CBSSports.com|access-date=December 1, 2014}}</ref>
+| [[Philip Montgomery]]
+|-
+| [[UAB Blazers football|UAB]]
+| [[Bill Clark (American football)|Bill Clark]]
+| December 2, 2014
+| School dropped football<ref name="UAB drops football"/>
+| ''None''{{refn|UAB would later announce that it would reinstate football in the 2017 season; Clark was retained as head coach.}}
+|-
+| [[UNLV Rebels football|UNLV]]
+| [[Bobby Hauck]]
+| November 28, 2014
+| Resigned <ref>{{cite news|title=Bobby Hauck submits resignation|url=https://www.espn.com/college-football/story/_/id/11951364/unlv-rebels-coach-bobby-hauck-step-season-finale|access-date=November 30, 2014|agency=ESPN|date=November 28, 2014}}</ref>
+| [[Tony Sanchez (American football)|Tony Sanchez]]
+|-
+| [[Wisconsin Badgers football|Wisconsin]]
+| Gary Andersen
+| December 10, 2014
+| Hired by Oregon State
+| [[Barry Alvarez]] (interim – bowl game)<ref>{{cite news|url=https://www.espn.com/college-football/bowls14/story/_/id/12015248/ad-barry-alvarez-coach-wisconsin-badgers-outback-bowl |title=Barry Alvarez to coach bowl game |work=ESPN.com |date=December 11, 2014 |access-date=December 11, 2014}}</ref>
+|-
+| [[Wisconsin Badgers football|Wisconsin]]
+| Barry Alvarez (interim)
+| December 17, 2014
+| for bowl game
+| Paul Chryst (permanent)
+|}

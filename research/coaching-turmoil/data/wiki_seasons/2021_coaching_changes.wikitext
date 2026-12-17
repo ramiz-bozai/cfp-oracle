@@ -1,0 +1,364 @@
+==Coaching changes==
+
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2021, and will include any changes announced after a team's last regularly scheduled game but before its bowl game. For coaching changes that occurred earlier in 2021, see [[2020 NCAA Division I FBS football season#End of season|2020 NCAA Division I FBS end-of-season coaching changes]].
+
+{|class="wikitable sortable"
+|-
+! Team
+! Outgoing coach
+! Current role
+! Date
+! Reason
+! Replacement
+|-
+| [[Ohio Bobcats football|Ohio]]
+| [[Frank Solich]]
+|''None''
+| July 14, 2021
+| Retired<ref>{{Cite web|url=https://www.thepostathens.com/article/2021/07/ohio-bobcats-football-frank-solich-announces-reitrement-2021-season|title=Football: Frank Solich announces his retirement after 16 seasons with Ohio |website=Thepostathens.com|access-date=July 2, 2026}}</ref>
+| [[Tim Albin]] (promoted on July 14)
+|-
+| [[UConn Huskies football|UConn]]
+| [[Randy Edsall]]
+|''None''
+| September 6, 2021
+|Resigned<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/32161620/uconn-says-football-coach-randy-edsall-step-immediately-season-end |title=UConn says football coach Randy Edsall to step down immediately, instead of at season's end |first=Alex |last=Scarborough |website=ESPN.com |date=September 6, 2021 |access-date=September 6, 2021}}</ref>
+| [[Lou Spanos]] (interim)
+|-
+| [[USC Trojans football|USC]]
+| [[Clay Helton]]
+|[[Georgia Southern Eagles football|Georgia Southern]] head coach
+| September 13, 2021
+| Fired<ref>{{cite press release|url=https://usctrojans.com/news/2021/9/13/usc-trojans-football-athletic-director-mike-bohn-announces-change-leadership-clay-helton-donte-williams.aspx |title=USC Athletic Director Mike Bohn Announces Change in Leadership of the Football Program |publisher=USC Trojans |date=September 13, 2021 |access-date=September 13, 2021}}</ref>
+| [[Donte Williams]] (interim)
+|-
+| [[Georgia Southern Eagles football|Georgia Southern]]
+| [[Chad Lunsford]]
+|[[Florida Atlantic Owls football|Florida Atlantic]] Special Teams coordinator/tight ends coach
+| September 26, 2021
+| Fired<ref>{{Cite web|date=26 September 2021|title=Georgia Southern Makes a Leadership Change Within the Football Program|url=https://gseagles.com/news/2021/9/26/georgia-southern-makes-a-leadership-change-within-the-football-program.aspx|url-status=live|publisher=[[Georgia Southern Eagles]]|language=en-US|archive-url=https://web.archive.org/web/20210926222611/https://gseagles.com/news/2021/9/26/georgia-southern-makes-a-leadership-change-within-the-football-program.aspx |archive-date=2021-09-26 }}</ref>
+| [[Kevin Whitley]] (interim)
+|-
+| [[Washington State Cougars football|Washington State]]
+| [[Nick Rolovich]]
+|California senior offensive assistant
+| October 18, 2021
+| Fired<ref>{{Cite news |last=Hanson |first=Scott |date=October 18, 2021 |title=Reports: WSU football coach Nick Rolovich fired after refusing to take COVID-19 vaccine |language=en-US |work=[[Seattle Times]] |url=https://www.seattletimes.com/sports/wsu-cougar-football/report-wsu-football-coach-nick-rolovich-fired-after-refusing-to-take-covid-19-vaccine/ |access-date=October 18, 2021}}</ref>
+| [[Jake Dickert]] (named full time on November 27) 
+|-
+| [[Texas Tech Red Raiders football|Texas Tech]]
+| [[Matt Wells (American football coach)|Matt Wells]]
+|[[Oklahoma Sooners football|Oklahoma]] Offensive Analyst
+| October 25, 2021
+| Fired<ref>{{Cite news |last=Wilson|first=Dave |date=October 25, 2021 |title=Sources: Texas Tech fires head coach Matt Wells after 13-17 record, names Sonny Cumbie interim coach |language=en-US |work=[[ESPN]] |url=https://www.espn.com/college-football/story/_/id/32472924/sources-texas-tech-fires-head-coach-matt-wells-13-17-record-names-sonny-cumbie-interim-coach |access-date=October 25, 2021}}</ref>
+| [[Sonny Cumbie]] (interim)
+|-
+| [[TCU Horned Frogs football|TCU]]
+| [[Gary Patterson]]
+|[[Texas Longhorns football|Texas]] special assistant to head coach
+| October 31, 2021
+|Parted ways<ref>{{Cite news |last1=Feldman |first1=Bruce |last2=Khan |first2=Sam Jr |date=October 31, 2021 |title=TCU coach Gary Patterson out after 21 seasons: Source |language=en |work=[[The Athletic]] |url=https://www.nytimes.com/athletic/4193219/2021/10/31/tcu-coach-gary-patterson-out-after-21-seasons-jerry-kill-named-interim-coach/ |access-date=October 31, 2021}}</ref>
+| [[Jerry Kill]] (interim)
+|-
+| [[Akron Zips football|Akron]]
+| [[Tom Arth]]
+| [[Los Angeles Chargers]] Pass Game Specialist
+| November 4, 2021
+| Fired<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/32550736/akron-zips-fire-coach-tom-arth-third-season-posting-3-24-record|title=Akron Zips fire coach Tom Arth during his third season after posting 3-24 record|website=ESPN.com|first=Adam|last=Rittenberg|date=November 4, 2021|access-date=November 4, 2021}}</ref>
+| [[Oscar Rodriguez (American football)|Oscar Rodriguez]] (interim)
+|-
+| [[UMass Minutemen football|UMass]]
+| [[Walt Bell]]
+|[[Indiana Hoosiers football|Indiana]] offensive coordinator
+| November 7, 2021
+| Fired<ref name="dhg-20211107">{{Cite news |last=Grabowski |first=Kyle |date=November 7, 2021 |title=Walt Bell fired as UMass head football coach |work=[[Daily Hampshire Gazette]] |url=https://www.gazettenet.com/UMass-fires-football-coach-Walt-Bell-after-loss-to-FCS-Rhode-Island-43422390 |access-date=November 7, 2021}}</ref>
+| [[Alex Miller (American football coach)|Alex Miller]] (interim)
+|-
+| [[Washington Huskies football|Washington]]
+| [[Jimmy Lake]]
+|''Los Angeles Rams Senior defense assistant''
+| November 14, 2021
+| Fired
+| [[Bob Gregory (American football)|Bob Gregory]] (interim)
+|-
+| [[Virginia Tech Hokies football|Virginia Tech]]
+| [[Justin Fuente]]
+|''None''
+| November 16, 2021
+| Parted ways<ref>{{Cite web |date=November 16, 2021 |title=Virginia Tech announces head football coaching change |url=https://hokiesports.com/news/2021/11/16/virginia-tech-football-announces-head-football-coaching-change.aspx |access-date=November 16, 2021 |website=Virginia Tech Athletics |language=en}}</ref>
+| [[J. C. Price]] (interim)
+|-
+| [[Florida Gators football|Florida]]
+| [[Dan Mullen]]
+|UNLV head coach
+| November 21, 2021
+| Fired<ref>{{Cite web |date=November 21, 2021 |title=Gators Part Ways with Mullen |url=https://floridagators.com/news/2021/11/21/football-gators-part-ways-with-mullen.aspx|access-date=November 21, 2021 |website=Florida Gators |language=en}}</ref>
+| [[Greg Knox]] (interim)
+|-
+| [[Troy Trojans football|Troy]]
+| [[Chip Lindsey]]
+|[[UCF Knights football|UCF]] offensive coordinator
+| November 21, 2021
+| Fired<ref>{{Cite news |last=Thamel |first=Pete |author-link=Pete Thamel |date=November 21, 2021 |title=Sources: Troy expected to fire coach Chip Lindsey |language=en-US |work=[[Yahoo Sports]] |url=https://sports.yahoo.com/troy-university-expected-to-fire-coach-chip-lindsey-210804047.html |access-date=November 21, 2021}}</ref>
+| [[Brandon Hall (American football)|Brandon Hall]] (interim)
+|-
+| [[SMU Mustangs football|SMU]]
+| [[Sonny Dykes]]
+|[[TCU Horned Frogs football|TCU]] head coach
+| November 26, 2021
+| Hired by [[TCU Horned Frogs football|TCU]]
+| [[Jim Leavitt]] (interim)
+|-
+| [[Oklahoma Sooners football|Oklahoma]]
+| [[Lincoln Riley]]
+|[[USC Trojans football|USC]] head coach
+| November 28, 2021
+| Hired by [[USC Trojans football|USC]]
+| [[Bob Stoops]] (interim; bowl)
+|-
+| [[LSU Tigers football|LSU]]
+| [[Ed Orgeron]]
+|''None''
+| November 28, 2021
+| Parted ways
+| [[Brad Davis (American football coach)|Brad Davis]] (interim; bowl)
+|-
+| [[Notre Dame Fighting Irish football|Notre Dame]]
+| [[Brian Kelly (American football coach)|Brian Kelly]]
+|[[LSU Tigers football|None]]
+| November 29, 2021
+| Hired by [[LSU Tigers football|LSU]]
+| [[Marcus Freeman (American football coach)|Marcus Freeman]] (promoted on December 3)
+|-
+| [[Fresno State Bulldogs football|Fresno State]]
+| [[Kalen DeBoer]]
+|Alabama Head Coach
+| November 29, 2021
+| Hired by [[Washington Huskies football|Washington]]
+| [[Lee Marks]] (interim; bowl)
+|-
+| [[Louisiana Ragin' Cajuns football|Louisiana]]
+| [[Billy Napier]]
+|[[Florida Gators football|James Madison head coach]]
+| December 5, 2021
+| Hired by [[Florida Gators football|Florida]]
+| [[Michael Desormeaux]] (promoted on December 5)
+|-
+| [[Nevada Wolf Pack football|Nevada]]
+| [[Jay Norvell]]
+|[[Colorado State Rams football|Colorado State]] head coach
+| December 6, 2021
+| Hired by [[Colorado State Rams football|Colorado State]]
+| [[Vai Taua]] (interim; bowl)
+|-
+| [[Oregon Ducks football|Oregon]]
+| [[Mario Cristobal]]
+|[[Miami Hurricanes football|Miami (FL)]] head coach
+| December 6, 2021
+| Hired by [[Miami Hurricanes football|Miami (FL)]]
+| [[Bryan McClendon]] (interim, bowl)
+|-
+| [[Miami Hurricanes football|Miami (FL)]]
+| [[Manny Diaz (American football)|Manny Diaz]]
+|Duke head coach
+| December 6, 2021
+| Fired
+| [[Jess Simpson (coach)|Jess Simpson]] (interim; bowl)
+|-
+|}
+
+===End of season===
+This list includes coaching changes announced during the season that did not take effect until the end of the season.
+
+{|class="wikitable sortable"
+|-
+! Team
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+!Previous position
+|-
+| [[Georgia Southern Eagles football|Georgia Southern]]
+| [[Kevin Whitley]] (interim)
+| November 2, 2021
+| Permanent replacement
+| [[Clay Helton]]
+|[[USC Trojans football|USC]] head coach (2015-2021)
+|-
+| [[Texas Tech Red Raiders football|Texas Tech]]
+| [[Sonny Cumbie]] (interim)
+| November 8, 2021
+| Permanent replacement
+| [[Joey McGuire]]
+|[[Baylor Bears football|Baylor]] assistant head coach/outside linebackers coach (2020-2021)
+|-
+| [[FIU Panthers football|FIU]]
+| [[Butch Davis]]
+| November 10, 2021
+| Will not return after the 2021 season
+| [[Mike MacIntyre]]
+|[[Memphis Tigers football|Memphis]] defensive coordinator (2020-2021)
+|-
+| [[UConn Huskies football|UConn]]
+| [[Lou Spanos]] (interim)
+| November 11, 2021
+| Permanent replacement
+| [[Jim L. Mora|Jim Mora]]
+|[[UConn Huskies football|UConn]] offensive assistant (2020-2021)
+|-
+| [[UMass Minutemen football|UMass]]
+| [[Alex Miller (American football coach)|Alex Miller]] (interim)
+| November 21, 2021
+| Permanent replacement
+| [[Don Brown (American football coach)|Don Brown]]
+|[[Arizona Wildcats football|Arizona]] defensive coordinator (2021)
+|-
+| [[Louisiana Tech Bulldogs football|Louisiana Tech]]
+| [[Skip Holtz]]
+| November 26, 2021
+| Fired<ref>{{Cite news |last=Jeyarajah |first=Shehan |date=November 26, 2021 |title=Louisiana Tech fires Skip Holtz: Bulldogs opt for coaching change after nine years amid 3-8 season |language=en |work=[[CBS Sports]] |url=https://www.cbssports.com/college-football/news/louisiana-tech-fires-skip-holtz-bulldogs-opt-for-coaching-change-after-nine-years-amid-3-8-season/ |access-date=November 26, 2021}}</ref>
+| [[Sonny Cumbie]]
+|[[Texas Tech Red Raiders football|Texas Tech]] interim head coach, offensive coordinator and quarterbacks coach (2021)
+|-
+| [[TCU Horned Frogs football|TCU]]
+| [[Jerry Kill]] (interim)
+| November 26, 2021
+| Permanent replacement
+| [[Sonny Dykes]]
+|[[SMU Mustangs football|SMU]] head coach (2018-2021)
+|-
+| [[New Mexico State Aggies football|New Mexico State]]
+| [[Doug Martin (American football coach)|Doug Martin]]
+| November 27, 2021
+| Fired
+| [[Jerry Kill]]
+|[[TCU Horned Frogs football|TCU]] interim head coach and assistant to head coach (2020-2021)
+|-
+| [[Duke Blue Devils football|Duke]]
+| [[David Cutcliffe]]
+| November 28, 2021
+| Parted ways
+| [[Mike Elko]]
+|[[Texas A&M Aggies football|Texas A&M]] defensive coordinator (2018-2021)
+|-
+| [[Florida Gators football|Florida]]
+| [[Greg Knox]] (interim)
+| November 28, 2021
+| Permanent replacement
+| [[Billy Napier]]
+|[[Louisiana Ragin' Cajuns football|Louisiana]] head coach (2018-2021)
+|-
+| [[USC Trojans football|USC]]
+| [[Donte Williams]] (interim)
+| November 28, 2021
+| Permanent replacement
+| [[Lincoln Riley]] 
+|[[Oklahoma Sooners football|Oklahoma]] head coach (2017-2021)
+|-
+| [[SMU Mustangs football|SMU]]
+| [[Jim Leavitt]] (interim)
+| November 29, 2021
+| Permanent replacement
+| [[Rhett Lashlee]]
+|[[Miami Hurricanes football|Miami (FL)]] offensive coordinator and quarterbacks coach (2020-2021)
+|-
+| [[Temple Owls football|Temple]]
+| [[Rod Carey]]
+| November 29, 2021
+| Fired
+|[[Stan Drayton]]
+|[[Texas Longhorns football|Texas]] assistant head coach, running backs coach and run game coordinator (2017-2021)
+|-
+| [[LSU Tigers football|LSU]]
+| [[Brad Davis (American football coach)|Brad Davis]] (interim)
+| November 29, 2021
+| Permanent replacement
+| [[Brian Kelly (American football coach)|Brian Kelly]]
+|[[Notre Dame Fighting Irish football|Notre Dame]] head coach (2010-2021)
+|-
+| [[Washington Huskies football|Washington]]
+| [[Bob Gregory (American football)|Bob Gregory]] (interim)
+| November 29, 2021
+| Permanent replacement
+| [[Kalen DeBoer]]
+|[[Fresno State Bulldogs football|Fresno State]] head coach (2020-2021)
+|-
+| [[Virginia Tech Hokies football|Virginia Tech]]
+| [[J. C. Price]] (interim)
+| November 30, 2021
+| Permanent replacement
+| [[Brent Pry]]
+|[[Penn State Nittany Lions football|Penn State]] defensive coordinator (2016-2021)
+|-
+| [[Colorado State Rams football|Colorado State]]
+| [[Steve Addazio]]
+| December 2, 2021
+| Fired
+| [[Jay Norvell]]
+|[[Nevada Wolf Pack football|Nevada]] head coach (2017-2021)
+|-
+| [[Virginia Cavaliers football|Virginia]]
+| [[Bronco Mendenhall]]
+| December 2, 2021
+| Resigned
+| [[Tony Elliott (American football coach)|Tony Elliott]]
+|[[Clemson Tigers football|Clemson]] assistant head coach and offensive coordinator (2020-2021)
+|-
+| [[Troy Trojans football|Troy]]
+| [[Brandon Hall (American football)|Brandon Hall]] (interim)
+| December 2, 2021
+| Permanent replacement
+| [[Jon Sumrall]]
+|[[Kentucky Wildcats football|Kentucky]] co-defensive coordinator and linebackers coach (2020-2021)
+|-
+| [[Akron Zips football|Akron]]
+| [[Oscar Rodriguez (American football)|Oscar Rodriguez]] (interim)
+| December 4, 2021
+| Permanent replacement
+| [[Joe Moorhead]]
+|[[Oregon Ducks football|Oregon]] offensive coordinator (2020-2021)
+|-
+|[[Oklahoma Sooners football|Oklahoma]]
+|[[Bob Stoops]] (interim; bowl)
+|December 5, 2021
+|Permanent replacement
+|[[Brent Venables]]
+|[[Clemson Tigers football|Clemson]] assistant head coach and defensive coordinator (2012-2021)
+|-
+|[[Miami Hurricanes football|Miami (FL)]]
+|[[Jess Simpson (coach)|Jess Simpson]] (interim; bowl)
+|December 6, 2021
+|Permanent replacement
+|[[Mario Cristobal]]
+|[[Oregon Ducks football|Oregon]] head coach (2018-2021)
+|-
+|[[Fresno State Bulldogs football|Fresno State]]
+|[[Lee Marks]] (interim; bowl)
+|December 8, 2021
+|Permanent replacement
+|[[Jeff Tedford]]
+|[[Fresno State Bulldogs|Fresno State]] head coach (2017-2019)
+|-
+|[[Nevada Wolf Pack football|Nevada]]
+|[[Vai Taua]] (interim; bowl)
+|December 10, 2021
+|Permanent replacement
+|[[Ken Wilson (American football)|Ken Wilson]]
+|[[Oregon Ducks football|Oregon]] co-defensive coordinator and linebackers coach (2020-2021)
+|-
+|[[Oregon Ducks football|Oregon]]
+|[[Bryan McClendon]] (interim; bowl)
+|December 11, 2021
+|Permanent replacement
+|[[Dan Lanning]]
+|[[Georgia Bulldogs football|Georgia]] defensive coordinator (2019-2021)
+|-
+|[[Hawaii Rainbow Warriors football|Hawai{{okina}}i]]
+|[[Todd Graham]] 
+|January 14, 2022
+|Resigned
+|[[Timmy Chang]]
+|[[Nevada Wolf Pack football|Nevada]] wide receivers coach (2021)
+|}

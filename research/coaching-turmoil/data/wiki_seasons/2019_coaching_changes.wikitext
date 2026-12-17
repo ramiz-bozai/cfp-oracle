@@ -1,0 +1,198 @@
+==Coaching changes==
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2019, and includes any changes announced after a team's last regularly scheduled game but before its bowl game. For coaching changes that occurred earlier in 2019, see [[2018 NCAA Division I FBS football season#Coaching changes|2018 NCAA Division I FBS end-of-season coaching changes]].
+
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[Rutgers Scarlet Knights football|Rutgers]]
+| {{sortname|Chris|Ash}}
+| {{dts|September 29, 2019}}
+| Fired
+| {{sortname|Nunzio|Campanile}} (Interim)
+|-
+| [[Florida State Seminoles football|Florida State]]
+| {{sortname|Willie|Taggart}}
+| {{dts|November 3, 2019}}
+| Fired
+| {{sortname|Odell|Haggins}} (Interim)
+|-
+| [[2019 Arkansas Razorbacks football team|Arkansas]]
+| {{sortname|Chad|Morris}}
+| {{dts|November 10, 2019}}
+| Fired
+| {{sortname|Barry|Lunney Jr.}} (Interim)
+|-
+| [[Boston College Eagles football|Boston College]]
+| {{sortname|Steve|Addazio}}
+| {{dts|December 1, 2019}}
+| Fired
+| {{sortname|Rich|Gunnell}} (Interim)
+|-
+| [[Washington Huskies football|Washington]]
+| [[Chris Petersen]]
+| December 2, 2019
+| Resigned (effective after Washington's bowl game)
+| [[Jimmy Lake]]
+|-
+| [[Florida Atlantic Owls football|Florida Atlantic]]
+| {{sortname|Lane|Kiffin}}
+| December 7, 2019
+| Hired by [[Ole Miss Rebels football|Ole Miss]]
+| {{sortname|Glenn|Spencer|dab=American football}} (bowl)
+|-
+| [[Memphis Tigers football|Memphis]]
+| {{sortname|Mike|Norvell}}
+| December 7, 2019
+| Hired by [[Florida State Seminoles football|Florida State]]
+| {{sortname|Ryan|Silverfield}}
+|}
+
+===End of season===
+This list includes coaching changes announced during the season that did not take effect until the end of the season.
+
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[New Mexico Lobos football|New Mexico]]
+| [[Bob Davie (American football)|Bob Davie]]
+| November 25, 2019
+| Resigned
+| [[Danny Gonzales]]
+|-
+| [[UNLV Rebels football|UNLV]]
+| [[Tony Sanchez (American football)|Tony Sanchez]]
+| November 25, 2019
+| Resigned
+| [[Marcus Arroyo]]
+|-
+| [[Missouri Tigers football|Missouri]]
+| [[Barry Odom]]
+| November 30, 2019
+| Fired
+| [[Eliah Drinkwitz]]
+|-
+| [[Rutgers Scarlet Knights football|Rutgers]]
+| [[Nunzio Campanile]] {{small|(Interim)}}
+| December 1, 2019
+| Permanent replacement
+| [[Greg Schiano]]
+|-
+| [[UTSA Roadrunners football|UTSA]]
+| [[Frank Wilson (American football)|Frank Wilson]]
+| December 1, 2019
+| Fired
+| [[Jeff Traylor]]
+|-
+| [[South Florida Bulls football|South Florida]]
+| [[Charlie Strong]]
+| December 1, 2019
+| Fired
+| [[Jeff Scott]]
+|-
+| [[Ole Miss Rebels football|Ole Miss]]
+| [[Matt Luke (American football)|Matt Luke]]
+| December 1, 2019
+| Fired
+| [[Lane Kiffin]]
+|-
+| [[Old Dominion Monarchs football|Old Dominion]]
+| [[Bobby Wilder]]
+| December 2, 2019
+| Resigned 
+| [[Ricky Rahne]]
+|-
+|[[Colorado State football|Colorado State]]
+|[[Mike Bobo]]
+|December 4, 2019
+| Resigned
+| [[Steve Addazio]]
+|-
+|[[Fresno State Bulldogs football|Fresno State]]
+|[[Jeff Tedford]]
+|December 5, 2019
+|Resigned
+|[[Kalen DeBoer]]
+|-
+| [[Arkansas Razorbacks football|Arkansas]]
+| [[Barry Lunney Jr.]] {{small|(Interim)}}
+| December 7, 2019
+| Permanent replacement
+| [[Sam Pittman]]
+|-
+| [[Florida State Seminoles football|Florida State]]
+| [[Odell Haggins]] {{small|(Interim)}}
+| December 8, 2019
+| Permanent replacement 
+| [[Mike Norvell]]
+|-
+| [[Appalachian State Mountaineers football|Appalachian State]]
+| [[Eliah Drinkwitz]]
+| December 8, 2019
+| Hired by [[Missouri Tigers football|Missouri]]
+| [[Shawn Clark]]
+|-
+| [[Florida Atlantic Owls football|Florida Atlantic]]
+| [[Glenn Spencer (American football)|Glenn Spencer]] {{small|(Interim)}}
+| December 11, 2019
+| Permanent replacement
+| [[Willie Taggart]]
+|-
+| [[Boston College Eagles football|Boston College]]
+| [[Rich Gunnell]] {{small|(Interim)}}
+| December 13, 2019
+| Permanent replacement
+| [[Jeff Hafley]]
+|-
+| [[Mississippi State Bulldogs football|Mississippi State]]
+| [[Joe Moorhead]]
+| January 3, 2020
+| Fired
+| [[Mike Leach (American football coach)|Mike Leach]]
+|-
+| [[Baylor Bears football|Baylor]]
+| [[Matt Rhule]]
+| January 7, 2020
+| Hired by [[Carolina Panthers]]
+| [[Dave Aranda]]
+|-
+| [[San Diego State Aztecs football|San Diego State]]
+| [[Rocky Long]]
+| January 8, 2020
+| Resigned
+| [[Brady Hoke]]
+|-
+| [[Washington State Cougars football|Washington State]]
+| [[Mike Leach (American football coach)|Mike Leach]]
+| January 9, 2020
+| Hired by [[Mississippi State Bulldogs football|Mississippi State]]
+| [[Nick Rolovich]]
+|-
+| [[Hawaii Rainbow Warriors football|Hawaii]]
+| [[Nick Rolovich]]
+| January 14, 2020
+| Hired by [[Washington State Cougars football|Washington State]]
+| [[Todd Graham]]
+|-
+| [[Michigan State Spartans football|Michigan State]]
+| [[Mark Dantonio]]
+| February 4, 2020
+| Resigned
+| [[Mel Tucker]]
+|-
+| [[Colorado Buffaloes football|Colorado]]
+| [[Mel Tucker]]
+| February 12, 2020
+| Hired by [[Michigan State Spartans football|Michigan State]]
+| [[Karl Dorrell]]
+|}

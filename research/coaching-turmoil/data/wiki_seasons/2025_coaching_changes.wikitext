@@ -1,0 +1,149 @@
+==Coaching changes==
+
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2025, and will include any changes announced after a team's last regularly scheduled game before its bowl game. For coaching changes that occurred earlier in 2025, see [[2024 NCAA Division I FBS football season#End of season|2024 NCAA Division I FBS end-of-season coaching changes]].
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing Coach
+! Date
+! Reason
+!Contract Buyout
+! Replacement
+|-
+| [[Virginia Tech Hokies football|Virginia Tech]] || [[Brent Pry]] || September 14, 2025 || Fired<ref>{{Cite news |date=September 14, 2025 |title=Hokies fire coach Brent Pry after starting 0-3|url=https://www.espn.com/college-football/story/_/id/46257938/hokies-set-fire-brent-pry-starting-0-3-sources-say |access-date=2025-09-14 |website=ESPN.com |language=en}}</ref> 
+|$6 million<ref name="FF">{{Cite web |date=2025-10-28 |title=$168M owed to fired FBS head football coaches |url=https://www.espn.com/college-football/story/_/id/46756301/168m-dead-money-buyouts-owed-fired-fbs-head-football-coaches-2025 |access-date=2025-10-28 |website=ESPN.com |language=en}}</ref>|| [[Philip Montgomery]] (interim)
+|-
+| [[UCLA Bruins football|UCLA]] || [[DeShaun Foster]] || September 14, 2025 || Fired<ref>{{Citation |title=UCLA fires coach DeShaun Foster after Bruins start 0-3 |date=September 14, 2025 |url=https://www.espn.com/college-football/story/_/id/46257776/sources-ucla-fires-deshaun-foster-bruins-start-0-3 |access-date=September 14, 2025 |publisher=[[ESPN]]}}</ref> 
+|$5 million<ref name="FF"/>|| [[Tim Skipper (American football)|Tim Skipper]] (interim)
+|-
+| [[Oklahoma State Cowboys football|Oklahoma State]] || [[Mike Gundy]] || September 23, 2025 || Fired<ref>{{cite web|url=https://www.cbssports.com/college-football/news/mike-gundy-fired-oklahoma-state-head-coach/|title=Oklahoma State fires Mike Gundy: Cowboys oust longtime football coach amid 1-2 start to 2025 season|website=cbssports.com|first=Cody|last=Nagel|date=September 23, 2025|access-date=September 23, 2025}}</ref> 
+|$15 million<ref name="FF"/>|| [[Doug Meacham]] (interim)
+|-
+| [[Arkansas Razorbacks football|Arkansas]] || [[Sam Pittman]] || September 28, 2025 || Fired<ref>{{Cite news |date=September 28, 2025 |title=Arkansas fires coach Sam Pittman, names Bobby Petrino interim |url=https://www.espn.com/college-football/story/_/id/46409843/arkansas-fires-coach-sam-pittman-names-bobby-petrino-interim |access-date=September 28, 2025 |website=ESPN.com |language=en}}</ref> 
+|$9.8 million<ref name="FF"/>|| [[Bobby Petrino]] (interim)
+|-
+| [[Oregon State Beavers football|Oregon State]] || [[Trent Bray (American football)|Trent Bray]] || October 12, 2025 || Fired<ref>{{Cite web |last=Kosko |first=Nick |date=October 12, 2025 |title=Oregon State fires head coach Trent Bray |url=https://www.on3.com/news/report-oregon-state-fires-head-coach-trent-bray/ |access-date=2025-10-12 |website=On3 |language=en}}</ref> 
+|$4 million<ref name="FF"/>|| [[Robb Akey]] (interim)
+|-
+| [[Penn State Nittany Lions football|Penn State]] || [[James Franklin (American football coach)|James Franklin]] || October 12, 2025 || Fired<ref>{{Cite web |date=2025-10-12 |title=Penn State fires head coach James Franklin after 12 seasons|url=https://www.espn.com/college-football/story/_/id/46573030/penn-state-fires-head-coach-james-franklin-sources-say |access-date=2025-10-12 |website=ESPN.com |language=en}}</ref> 
+|$9 million<ref>{{Cite web |date=2025-11-17 |title=Virginia Tech Hires James Franklin As Next Head Coach |url=https://www.elevenwarriors.com/college-football/2025/11/159583/virginia-tech-set-to-hire-james-franklin-as-next-head-coach |access-date=2025-11-18 |website=Eleven Warriors |language=en}}</ref>{{efn|group=coachchange|Franklin had originally been owed $49 million, but he and Penn State agreed to the lower buyout after he was hired by Virginia Tech.<ref name=Marcello/>}} || [[Terry Smith (American football, born 1969)|Terry Smith]] (interim)
+|-
+| [[UAB Blazers football|UAB]] || [[Trent Dilfer]] || October 12, 2025 || Fired<ref>{{cite web|url=https://www.nytimes.com/athletic/6711727/2025/10/12/trent-dilfer-fired-uab-head-coach/|title=UAB fires head coach Trent Dilfer midway through third season|first=Chris|last=Vannini|date=October 12, 2025|accessdate=October 12, 2025|website=[[The New York Times]]}}</ref> 
+|$2.4 million<ref name="FF"/>|| [[Alex Mortensen]] 
+|-
+| [[Florida Gators football|Florida]] || [[Billy Napier]] || October 19, 2025 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/46649076/florida-fires-coach-billy-napier-3-4-start-2025|title=Florida fires coach Billy Napier after 3-4 start in 2025|date=October 19, 2025|accessdate=October 19, 2025|website=espn.com|publisher=ESPN}}</ref> 
+|$21 million<ref name="FF"/>|| [[Billy Gonzales]] (interim)
+|-
+| [[Colorado State Rams football|Colorado State]] || [[Jay Norvell]] || October 19, 2025 || Fired<ref>{{cite web|url=https://www.on3.com/news/colorado-state-head-coach-jay-norvell-fired/|title=Colorado State head coach Jay Norvell fired|first=Nick|last=Kosko|date=October 19, 2025|accessdate=October 19, 2025|website=on3.com|publisher=On3 Media}}</ref> 
+|$1.5 million<ref name="FF"/>|| [[Tyson Summers]] (interim)
+|-
+| [[LSU Tigers football|LSU]] || [[Brian Kelly (American football coach)|Brian Kelly]] || October 26, 2025 || Fired<ref>{{cite web|url=https://www.on3.com/college/lsu-tigers/news/lsu-fires-head-coach-brian-kelly/|title=LSU fires head coach Brian Kelly|first=Grant|last=Grubbs|date=October 26, 2025|accessdate=October 26, 2025|website=on3.com|publisher=ON3 Media, Inc.}}</ref> 
+|$54 million<ref name="FF"/>|| [[Frank Wilson (American football)|Frank Wilson]] (interim)
+|-
+| [[Auburn Tigers football|Auburn]] || [[Hugh Freeze]] || November 2, 2025 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/46819253/sources-auburn-fires-coach-hugh-freeze-2-plus-seasons|title=Auburn fires football coach Hugh Freeze after 2-plus seasons|date=November 2, 2025|accessdate=November 2, 2025|website=espn.com|publisher=ESPN}}</ref>
+| $15.8 million<ref>{{Cite web |date=2025-11-02 |title=Auburn fires Freeze following 6-16 mark in SEC |url=https://www.espn.com/college-football/story/_/id/46819253/sources-auburn-fires-coach-hugh-freeze-2-plus-seasons |access-date=2025-11-02 |website=ESPN.com |language=en}}</ref>
+| [[D. J. Durkin]] (interim)
+|-
+| [[California Golden Bears football|California]] || [[Justin Wilcox (American football)|Justin Wilcox]] || November 23, 2025 || Fired<ref name="Wilcoxfired">{{cite web|url=https://www.espn.com/college-football/story/_/id/47077802/sources-california-fires-football-coach-justin-wilcox|title=California fires coach Justin Wilcox after nine seasons|first=Pete|last=Thamel|date=November 23, 2025|accessdate=November 23, 2025|website=espn.com|publisher=ESPN}}</ref> || $10.9 million<ref name="Wilcoxfired" /> || [[Nick Rolovich]] (interim, bowl)
+|-
+|| [[North Texas Mean Green football|North Texas]] || [[Eric Morris (American football)|Eric Morris]] || November 25, 2025 || Hired by Oklahoma State<ref name="Morris" /> || N/A || [[Drew Svoboda]] (interim, bowl)<ref name=Svoboda>{{cite press release |url=https://meangreensports.com/news/2025/12/9/football-drew-svoboda-named-interim-head-coach-for-new-mexico-bowl |title=Drew Svoboda Named Interim Head Coach for New Mexico Bowl |publisher=North Texas Mean Green |date=December 9, 2025 |access-date=December 13, 2025}}</ref>
+|-
+| [[UConn Huskies football|UConn]] || [[Jim L. Mora]] || November 26, 2025 || Hired by Colorado State<ref name="Mora">{{cite web|url=https://www.espn.com/college-football/story/_/id/47104262/colorado-state-expected-hire-uconn-jim-mora-coach|title=UConn's Jim Mora leaving to be Colorado State coach|first=Pete|last=Thamel|date=November 26, 2025|accessdate=November 26, 2025|website=espn.com|publisher=ESPN}}</ref> || N/A || [[Gordon Sammis]] (interim, bowl)
+|-
+| [[South Florida Bulls football|South Florida]] || [[Alex Golesh]] || November 30, 2025 || Hired by Auburn<ref name="Golesh">{{cite web|url=https://auburntigers.com/news/2025/11/30/alex-golesh-named-auburn-football-head-coach|title=Alex Golesh named Auburn Football Head Coach|date=November 30, 2025|accessdate=November 30, 2025|website=auburntigers.com|publisher=Auburn University Athletics}}</ref> || N/A || [[Kevin Patrick (American football)|Kevin Patrick]] (interim, bowl)
+|-
+| [[Memphis Tigers football|Memphis]] || [[Ryan Silverfield]] || November 30, 2025 || Hired by Arkansas<ref name="Silverfield">{{Cite news |last1=Ubben |first1=David |last2=Baker |first2=Matt |date=November 30, 2025 |title=Arkansas hiring Memphis' Ryan Silverfield as head coach after winless SEC campaign: Sources |url=https://www.nytimes.com/athletic/6833473/2025/11/30/arkansas-football-coaching-search-ryan-silverfield/ |access-date=2025-11-30 |work=[[The Athletic]] |language=en-US |issn=0362-4331}}</ref> || N/A || [[Reggie Howard]] (interim, bowl)
+|-
+| [[Coastal Carolina Chanticleers football|Coastal Carolina]] || [[Tim Beck (American football, born 1966)|Tim Beck]] || November 30, 2025 || Fired<ref>{{cite web|url=https://www.on3.com/news/coastal-carolina-fires-head-coach-tim-beck/|title=Coastal Carolina fires head coach Tim Beck|first=Nick|last=Kosko|date=November 30, 2025|accessdate=November 30, 2025|website=on3.com|publisher=on3 Media, Inc.}}</ref> || $1.7 million<ref>{{Cite web|title=$1.7 million college football coach abruptly fired after final game of season|url=https://www.si.com/fannation/college/cfb-hq/news/1-7-million-college-football-coach-abruptly-fired-after-final-game-of-season-coastal-carolina-tim-beck|website=CFB-HQ On SI|date=2025-11-30|access-date=2025-12-01|language=en-US}}</ref>|| [[Jeremiah Johnson (American football coach)|Jeremiah Johnson]] (interim, bowl)
+|-
+| [[Ole Miss Rebels football|Ole Miss]] || [[Lane Kiffin]] || November 30, 2025 || Hired by LSU<ref name="Kiffin">{{cite web|url=https://lsusports.net/news/2025/11/30/lane-kiffin-named-lsu-football-head-coach/|title=Lane Kiffin Named LSU Football Head Coach|first=Michael|last=Bonnette|date=November 30, 2025|accessdate=November 30, 2025|website=lsusports.com|publisher=LSU Athletics}}</ref> || N/A || [[Pete Golding]]<ref>{{Cite web|url=https://www.espn.com/college-football/story/_/id/47154312/lane-kiffin-hired-lsu-coach-finish-season-ole-miss|title=Lane Kiffin hired as LSU's coach, won't finish season with Ole Miss|date=November 30, 2025|accessdate=November 30, 2025|website=espn.com|publisher=ESPN}}</ref>
+|-
+| [[Washington State Cougars football|Washington State]] || [[Jimmy Rogers (American football coach)|Jimmy Rogers]] || December 5, 2025 || Hired by Iowa State<ref name="Rogers" /> || N/A || [[Jesse Bobbit]] (interim, bowl)
+|-
+| [[Southern Miss Golden Eagles football|Southern Miss]] || [[Charles Huff (American football coach)|Charles Huff]] || December 6, 2025 || Hired by Memphis<ref name="Huff">{{Cite web |date=2025-12-06 |title=Sources: Memphis, Huff finalizing coaching deal |url=https://www.espn.com/college-football/story/_/id/47221859/sources-memphis-finalizing-deal-southern-miss-huff |access-date=2025-12-06 |website=ESPN.com |language=en}}</ref> || N/A || [[Blake Anderson (American football)|Blake Anderson]]<ref>{{cite press release|url=https://southernmiss.com/news/2025/12/11/blake-anderson-announces-as-24th-head-football-coach|title=Blake Anderson Announced as 24th Head Football Coach|publisher=Southern Miss Golden Eagles|date=December 11, 2025|access-date=December 26, 2025}}</ref> 
+|-
+|| [[Toledo Rockets football|Toledo]] || [[Jason Candle]] || December 6, 2025 || Hired by UConn<ref name="Candle" /> || N/A || [[Robert Weiner (American football)|Robert Weiner]] (interim, bowl)
+|-
+| [[Michigan Wolverines football|Michigan]] || [[Sherrone Moore]] || December 10, 2025 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/47269785/sources-michigan-fires-coach-sherrone-moore-9-3-season|title=Michigan fires Sherrone Moore for inappropriate relationship|first=Pete|last=Thamel|date=December 10, 2025|accessdate=December 10, 2025|website=espn.com|publisher=ESPN}}</ref> || N/A || [[Biff Poggi]] (interim, bowl)
+|-
+| [[Missouri State Bears football|Missouri State]] || [[Ryan Beard]] || December 11, 2025 || Hired by Coastal Carolina<ref name="Beard">{{cite web|url=https://goccusports.com/news/2025/12/11/ryan-beard-named-head-coach-of-coastal-carolina-football.aspx|title=Ryan Beard Named Head Coach of Coastal Carolina Football|date=December 11, 2025|accessdate=December 11, 2025|website=goccusports.com|publisher=Coastal Carolina University Athletics}}</ref> || N/A || [[Nick Petrino]] (interim, bowl)
+|-
+|[[Utah Utes football|Utah]]
+|[[Kyle Whittingham]]
+|December 12, 2025
+|Stepped down<ref>{{cite press release|url=https://utahutes.com/news/2025/12/12/football-kyle-whittingham-to-step-down-as-utah-head-coach|title=Kyle Whittingham to Step Down as Utah Head Coach|publisher=Utah Utes|date=December 12, 2025|access-date=December 14, 2025}}</ref>
+|N/A
+|[[Morgan Scalley]]<ref>{{cite press release|url=https://utahutes.com/news/2025/12/13/morgan-scalley-named-head-coach-of-utah-football-program|title=Morgan Scalley Named Head Coach of Utah Football Program|publisher=Utah Utes|date=December 13, 2025|access-date=December 14, 2025}}</ref>
+|-
+| [[Ohio Bobcats football|Ohio]] || [[Brian Smith (American football coach, born 1980)|Brian Smith]] || December 17, 2025|| Fired<ref name="Smith">{{cite press release|url=https://ohiobobcats.com/news/2025/12/17/ohio-university-head-football-coach-brian-smith-relieved-of-his-duties.aspx|title=Ohio University Head Football Coach Brian Smith Relieved of His Duties|publisher=Ohio Bobcats|date=December 17, 2025|access-date=December 17, 2025}}</ref> || N/A || [[John Hauser (gridiron football)|John Hauser]]<ref>{{cite press release|url=https://ohiobobcats.com/news/2025/12/26/john-hauser-named-ohio-football-head-coach.aspx|title=John Hauser Named Ohio Football Head Coach|publisher=Ohio Bobcats|date=December 26, 2025|access-date=December 26, 2025}}</ref>
+|}
+
+===End of season===
+The list includes coaching changes announced during the season that will not take effect until the end of the season.
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+! Previous position
+|-
+| [[Virginia Tech Hokies football|Virginia Tech]] || [[Philip Montgomery]] (interim) || November 17, 2025 || Permanent replacement || [[James Franklin (American football coach)|James Franklin]]<ref>{{cite web|url=https://hokiesports.com/news/2025/11/17/james-franklin-announced-as-new-leader-of-virginia-tech-football|title=James Franklin announced as new leader of Virginia Tech Football|date=November 17, 2025|accessdate=November 17, 2025|website=hokiesports.com|publisher=Virginia Tech Athletics}}</ref> || [[Penn State Nittany Lions football|Penn State]] head coach
+|-
+| [[Oklahoma State Cowboys football|Oklahoma State]] || [[Doug Meacham]] (interim) || November 25, 2025 || Permanent replacement || [[Eric Morris (American football)|Eric Morris]]<ref name="Morris">{{cite web|url=https://www.espn.com/college-football/story/_/id/47099743/sources-north-texas-eric-morris-next-coach-oklahoma-state|title=North Texas' Eric Morris hired as next coach at Oklahoma State|first=Pete|last=Thamel|date=November 25, 2025|accessdate=November 25, 2025|website=espn.com|publisher=ESPN}}</ref> || [[North Texas Mean Green football|North Texas]] head coach
+|-
+| [[North Texas Mean Green football|North Texas]] || [[Drew Svoboda]]<ref name=Svoboda/> (interim, bowl) || November 25, 2025 || Permanent replacement || [[Neal Brown]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/47181534/neal-brown-finalizing-deal-coach-north-texas|title=Former West Virginia coach Neal Brown hired by North Texas|first=Pete|last=Thamel|date=December 2, 2025|accessdate=December 2, 2025|website=espn.com|publisher=ESPN}}</ref> || [[Texas Longhorns football|Texas]] special assistant
+|-
+| [[Colorado State Rams football|Colorado State]] || [[Tyson Summers]] (interim) || November 26, 2025 || Permanent replacement || [[Jim L. Mora]]<ref name="Mora" /> || [[UConn Huskies football|UConn]] head coach
+|-
+| [[Oregon State Beavers football|Oregon State]] || [[Robb Akey]] (interim) || November 28, 2025 || Permanent replacement || [[JaMarcus Shephard]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/47126931/sources-shephard-agrees-5-year-deal-coach-oregon-state|title=Sources: Shephard agrees to 5-year deal to coach Oregon State|first=Pete|last=Thamel|date=November 28, 2025|accessdate=November 28, 2025|website=espn.com|publisher=ESPN}}</ref> || [[Alabama Crimson Tide football|Alabama]] co-offensive coordinator 
+|-
+| [[Stanford Cardinal football|Stanford]] || [[Frank Reich]] (interim) || November 28, 2025 || Permanent replacement || [[Tavita Pritchard]]<ref>{{Cite web |title=Tavita Pritchard Named Bradford M. Freeman Director of Football |url=https://gostanford.com/news/2025/11/28/tavita-pritchard-named-bradford-m-freeman-director-of-football |access-date=2025-11-28 |website=Stanford Cardinal - Official Athletics Website |language=en-US}}</ref> || [[Washington Commanders]] quarterbacks coach
+|-
+| [[Auburn Tigers football|Auburn]] || [[D. J. Durkin]] (interim) || November 30, 2025 || Permanent replacement || [[Alex Golesh]]<ref name="Golesh"/> || [[South Florida Bulls football|South Florida]] head coach
+|-
+| [[Arkansas Razorbacks football|Arkansas]] || [[Bobby Petrino]] (interim) || November 30, 2025 || Permanent replacement || [[Ryan Silverfield]]<ref name="Silverfield"/> || [[Memphis Tigers football|Memphis]] head coach
+|-
+| [[Florida Gators football|Florida]] || [[Billy Gonzales]] (interim) || November 30, 2025 || Permanent replacement || [[Jon Sumrall]]<ref name="Sumrall">{{cite web|url=https://floridagators.com/news/2025/11/30/university-of-florida-names-jon-sumrall-head-football-coach|title=University of Florida Names Jon Sumrall Head Football Coach|date=November 30, 2025|accessdate=November 30, 2025|website=floridagators.com|publisher=University of Florida Athletics}}</ref>  || [[Tulane Green Wave football|Tulane]] head coach
+|-
+| [[Tulane Green Wave football|Tulane]] || [[Jon Sumrall]] || November 30, 2025 || Hired by Florida<ref name="Sumrall" /> || [[Will Hall (American football)|Will Hall]]<ref>{{cite web|url=https://tulanegreenwave.com/news/2025/12/8/tulane-selects-will-hall-to-lead-green-waves-football-program|title=Tulane Selects Will Hall to Lead Green Wave's Football Program|date=December 8, 2025|access-date=December 13, 2025|website=tulanegreenwave.com}}</ref>|| [[Tulane Green Wave football|Tulane]] passing game coordinator
+|-
+| [[Michigan State Spartans football|Michigan State]] || [[Jonathan Smith (American football coach)|Jonathan Smith]] || November 30, 2025 || Fired<ref>{{cite web|url=https://www.on3.com/college/michigan-state-spartans/news/michigan-state-fires-head-coach-jonathan-smith-2/|title=Michigan State fires head coach Jonathan Smith|first=Nick|last=Kosko|date=November 30, 2025|accessdate=November 30, 2025|website=on3.com|publisher=on3 Media}}</ref> || [[Pat Fitzgerald]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/47169082/sources-michigan-state-hires-pat-fitzgerald-new-football-coach|title=Michigan State hires Pat Fitzgerald as new football coach|date=December 1, 2025|accessdate=December 1, 2025|website=espn.com|publisher=ESPN}}</ref> || [[Northwestern Wildcats football|Northwestern]] head coach (2022)
+|-
+| [[LSU Tigers football|LSU]] || [[Frank Wilson (American football)|Frank Wilson]] (interim, bowl) || November 30, 2025 || Permanent replacement || [[Lane Kiffin]]<ref name="Kiffin" /> || [[Ole Miss Rebels football|Ole Miss]] head coach
+|-
+| [[Kentucky Wildcats football|Kentucky]] || [[Mark Stoops]] || November 30, 2025 || Fired<ref>{{cite web|url=https://www.courier-journal.com/story/sports/college/kentucky/2025/11/30/mark-stoops-kentucky-football-coach-fired-uk-louisville-game-record-buyout-contract-governors-cup/86801885007/?gnt-cfr=1&gca-cat=p&gca-uir=false&gca-epti=z114426p117850c117850u115026d00----v114426&gca-ft=217&gca-ds=sophi|title=Mark Stoops fired after 13 years as Kentucky football coach, per reports|first=Ryan|last=Black|date=November 30, 2025|accessdate=November 30, 2025|website=courier-journal.com|publisher=[[Courier Journal]]}}</ref> || [[Will Stein]]<ref name="UK20251201">{{cite web |title=Will Stein Named Head Coach of Kentucky Football |date=December 2025 |url=https://ukathletics.com/news/2025/12/01/will-stein-named-head-coach-of-kentucky-football/ |publisher=University of Kentucky}}</ref> || [[Oregon Ducks football|Oregon]] offensive coordinator/quarterbacks coach
+|-
+| [[South Florida Bulls football|South Florida]] || [[Kevin Patrick (American football)|Kevin Patrick]] (interim, bowl) || December 3, 2025 || Permanent replacement || [[Brian Hartline]]<ref>{{cite web|url=https://gousfbulls.com/news/2025/12/3/brian-hartline-named-seventh-head-coach-of-usf-football.aspx|title=Brian Hartline Named Seventh Head Coach of USF Football|date=December 3, 2025|accessdate=December 3, 2025|website=gousfbulls.com|publisher=University of South Florida}}</ref> || [[Ohio State Buckeyes football|Ohio State]] offensive coordinator/wide receivers coach
+|-
+| [[Kansas State Wildcats football|Kansas State]] || [[Chris Klieman]] || December 3, 2025 || Retired<ref>{{Cite web|url=https://www.kstatesports.com/news/2025/12/3/football-chris-klieman-announces-retirement|title=Chris Klieman Announces Retirement|date=December 3, 2025|accessdate=December 3, 2025|website=kstatesports.com|publisher=Kansas State University}}</ref> || [[Collin Klein]]<ref>{{cite web|url=https://www.kstatesports.com/news/2025/12/4/football-k-state-legend-collin-klein-hired-as-head-coach|title=K-State Legend Collin Klein Hired as Head Coach|date=December 4, 2025|accessdate=December 4, 2025|website=kstatesports.com|publisher=Kansas State University}}</ref> || [[Texas A&M Aggies football|Texas A&M]] offensive coordinator/quarterbacks coach
+|-
+| [[2025 California Golden Bears football team|California]] || [[Nick Rolovich]] (interim, bowl) || December 5, 2025 || Permanent replacement || [[Tosh Lupoi]]<ref>{{cite web|url=https://calbears.com/news/2025/12/4/tosh-lupoi-named-travers-family-head-football-coach.aspx|title=Tosh Lupoi Named Travers Family Head Football Coach|date=December 4, 2025|accessdate=December 4, 2025|website=calbears.com|publisher=Cal Athletics}}</ref> || [[Oregon Ducks football|Oregon]] defensive coordinator/linebackers coach
+|-
+| [[Penn State Nittany Lions football|Penn State]] || [[Terry Smith (American football, born 1969)|Terry Smith]] (interim, bowl) || December 5, 2025 || Permanent replacement || [[Matt Campbell (American football coach)|Matt Campbell]]<ref name="Campbell">{{cite web|url=https://www.espn.com/college-football/story/_/id/47216420/penn-state-hiring-iowa-state-matt-campbell-8-year-deal-coach|title=Penn State hiring Iowa State's Matt Campbell to 8-year deal as coach|first=Max|last=Olson|date=December 5, 2025|accessdate=December 5, 2025|website=espn.com|publisher=ESPN}}</ref> || [[Iowa State Cyclones football|Iowa State]] head coach
+|-
+| [[Iowa State Cyclones football|Iowa State]] || [[Matt Campbell (American football coach)|Matt Campbell]] || December 5, 2025 || Hired by Penn State<ref name="Campbell" /> || [[Jimmy Rogers (American football coach)|Jimmy Rogers]]<ref name="Rogers">{{cite web|url=https://cyclones.com/news/2025/12/5/iowa-state-names-jimmy-rogers-head-football-coach|title=Iowa State Names Jimmy Rogers Head Football Coach|date=December 5, 2025|accessdate=December 5, 2025|website=cyclones.com|publisher=Iowa State University Athletics}}</ref> || [[Washington State Cougars football|Washington State]] head coach
+|-
+| [[UConn Huskies football|UConn]] || [[Gordon Sammis]] (interim, bowl) || December 6, 2025 || Permanent replacement || [[Jason Candle]]<ref name="Candle">{{cite web|url=https://www.espn.com/college-football/story/_/id/47221863/sources-uconn-finalizing-6-year-deal-toledo-candle|title=UConn hires Toledo's Jason Candle to replace Jim Mora|date=December 6, 2025|accessdate=December 6, 2025|website=espn.com|publisher=ESPN}}</ref> || [[Toledo Rockets football|Toledo]] head coach
+|-
+| [[UCLA Bruins football|UCLA]] || [[Tim Skipper (American football)|Tim Skipper]] (interim) || December 6, 2025 || Permanent replacement || [[Bob Chesney]]<ref name="Chesney">{{cite web|url=https://uclabruins.com/news/2025/12/6/bob-chesney-named-head-coach-of-ucla-football|title=Bob Chesney Named Head Coach of UCLA Football|date=December 6, 2025|accessdate=December 6, 2025|website=uclabruins.com|publisher=UCLA Athletics}}</ref> || [[James Madison Dukes football|James Madison]] head coach
+|-
+| [[James Madison Dukes football|James Madison]] || [[Bob Chesney]] || December 6, 2025 || Hired by UCLA<ref name="Chesney" /> || [[Billy Napier]]<ref>{{cite web|url=https://jmusports.com/news/2025/12/6/football-billy-napier-takes-the-reins-as-james-madison-head-coach-with-bob-chesneys-departure-to-ucla|title=Billy Napier Takes the Reins as James Madison Head Coach with Bob Chesney's Departure to UCLA|date=December 6, 2025|accessdate=December 6, 2025|website=jmusports.com|publisher=James Madison University Athletics}}</ref> || [[Florida Gators football|Florida]] head coach
+|-
+| [[Memphis Tigers football|Memphis]] || [[Reggie Howard]] (interim, bowl) || December 6, 2025 || Permanent replacement || [[Charles Huff (American football coach)|Charles Huff]]<ref name="Huff" /> || [[Southern Miss Golden Eagles football|Southern Miss]] head coach
+|-
+| [[Toledo Rockets football|Toledo]] || [[Robert Weiner (American football)|Robert Weiner]] (interim, bowl) || December 10, 2025 || Permanent replacement || [[Mike Jacobs (American football)|Mike Jacobs]]<ref name="Jacobs">{{cite web|url=https://utrockets.com/news/2025/12/10/mike-jacobs-named-head-football-coach-at-toledo|title=Mike Jacobs Named Head Football Coach at Toledo|date=December 10, 2025|accessdate=December 10, 2025|website=utrockets.com|publisher=University of Toledo Athletics}}</ref> || [[Mercer Bears football|Mercer]] head coach
+|-
+| [[Coastal Carolina Chanticleers football|Coastal Carolina]]  || [[Jeremiah Johnson (American football coach)|Jeremiah Johnson]] (interim, bowl) || December 11, 2025 || Permanent replacement || [[Ryan Beard]]<ref name="Beard"/>  || [[Missouri State Bears football|Missouri State]] head coach 
+|-
+| [[Washington State Cougars football|Washington State]] || [[Jesse Bobbit]] (interim, bowl) || December 12, 2025 || Permanent replacement || [[Kirby Moore]]<ref>{{Cite press release|url=https://www.espn.com/college-football/story/_/id/42776662/sources-fresno-state-working-hiring-usc-matt-entz|title=Kirby Moore Named Washington State Head Football Coach|publisher=[[Washington State Cougars]]|date=December 12, 2025|accessdate=December 12, 2025}}</ref> || [[Missouri Tigers football|Missouri]] offensive coordinator 
+|-
+| [[Missouri State Bears football|Missouri State]] || [[Nick Petrino]] (interim, bowl) || December 19, 2025 || Permanent replacement || [[Casey Woods]]<ref>{{cite press release|url=https://missouristatebears.com/news/2025/12/19/missouri-state-names-casey-woods-as-head-football-coach.aspx|title=Missouri State Names Casey Woods as Head Football Coach|publisher=Missouri State Bears|date=December 19, 2025|access-date=December 19, 2025}}</ref> || [[SMU Mustangs football|SMU]] offensive coordinator/tight ends coach
+|-
+| [[Michigan Wolverines football|Michigan]] || [[Biff Poggi]] (interim, bowl) || December 26, 2025 || Permanent replacement || [[Kyle Whittingham]]<ref>{{cite press release|url=https://mgoblue.com/news/2025/12/26/kyle-whittingham-named-michigans-j-ira-and-nicki-harris-family-head-football-coach|title=Kyle Whittingham Named Michigan's J. Ira and Nicki Harris Family Head Football Coach|publisher=Michigan Wolverines|first1=Dave|last1=Ablauf|first2=Chad|last2=Shepard|date=December 26, 2025|access-date=December 27, 2025}}</ref> || [[Utah Utes football|Utah]] head coach
+|-
+| [[Northern Illinois Huskies football|Northern Illinois]] || [[Thomas Hammock]] || February 18, 2026 || Hired as RB coach by [[Seattle Seahawks]]<ref>{{cite press release|url=https://niuhuskies.com/news/2026/2/18/football-hammock-announces-resignation-will-return-to-nfl.aspx|title=Hammock Announces Resignation, Will Return to NFL|publisher=Northern Illinois Huskies|date=February 18, 2026|access-date=February 19, 2026}}</ref> || [[Rob Harley (American football)|Rob Harley]] (interim) || [[Northern Illinois Huskies football|Northern Illinois]] defensive coordinator 
+|}
+{{notelist|group=coachchange}}

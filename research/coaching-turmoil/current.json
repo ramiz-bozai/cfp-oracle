@@ -1,0 +1,225 @@
+{
+  "as_of": "2026-12-17",
+  "season": 2026,
+  "feature_sign": "x = turmoil(away) - turmoil(home); positive favors home team",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "turmoil_score": 1.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 1.0,
+      "events": [
+        "Coordinator Glenn Schumann (Georgia defensive coordinator) hired as HC by Florida State (2026-11-23)"
+      ]
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "turmoil_score": 2.0,
+      "hc_score": 2.0,
+      "hc_label": "HC_ABSENT",
+      "coord_score": 0.0,
+      "events": [
+        "HC Jake Dickert (Hired by Michigan, 2026-12-11) -> Justin Kramer (interim, bowl)"
+      ]
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "turmoil_score": 1.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 1.0,
+      "events": [
+        "Coordinator Shannon Dawson (Miami (FL) offensive coordinator) hired as HC by Florida Atlantic (2026-12-10)"
+      ]
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "turmoil_score": 0.0,
+      "hc_score": 0.0,
+      "hc_label": "NONE",
+      "coord_score": 0.0,
+      "events": []
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "kickoff": "2026-12-19T01:00:00Z",
+      "home": {
+        "id": "252",
+        "name": "BYU",
+        "turmoil_score": 0.0
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana",
+        "turmoil_score": 0.0
+      },
+      "x": 0.0,
+      "favors": "even",
+      "favors_id": null
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "home": {
+        "id": "2633",
+        "name": "Tennessee",
+        "turmoil_score": 0.0
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa",
+        "turmoil_score": 0.0
+      },
+      "x": 0.0,
+      "favors": "even",
+      "favors_id": null
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "kickoff": "2026-12-19T20:30:00Z",
+      "home": {
+        "id": "251",
+        "name": "Texas",
+        "turmoil_score": 0.0
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State",
+        "turmoil_score": 0.0
+      },
+      "x": 0.0,
+      "favors": "even",
+      "favors_id": null
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "kickoff": "2026-12-20T00:30:00Z",
+      "home": {
+        "id": "2390",
+        "name": "Miami",
+        "turmoil_score": 1.0
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech",
+        "turmoil_score": 0.0
+      },
+      "x": -1.0,
+      "favors": "Texas Tech",
+      "favors_id": "2641"
+    }
+  ],
+  "quarterfinal_notes": {
+    "PEACH": "No. 1 Georgia has turmoil_score=1.0 (DC Glenn Schumann hired by Florida State on Nov 23, 2026); lens favors the BYU/Indiana winner (0.0) by x=-1.0.",
+    "ROSE": "No. 4 Wake Forest has turmoil_score=2.0 (HC Jake Dickert hired by Michigan on Dec 11, 2026; interim HC Justin Kramer); lens favors the Texas/Boise State winner (0.0) by x=-2.0.",
+    "COTTON": "No. 3 Notre Dame (0.0) vs Tennessee/Iowa winner (0.0); even (x=0.0).",
+    "FIESTA": "No. 2 Utah (0.0) vs Miami (1.0) / Texas Tech (0.0); favors Utah if Miami advances (x=+1.0), even if Texas Tech advances (x=0.0)."
+  }
+}

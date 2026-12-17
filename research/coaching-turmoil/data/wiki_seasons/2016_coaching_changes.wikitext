@@ -1,0 +1,203 @@
+==Coaching changes==
+
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2016. For coaching changes that occurred earlier in 2016, see [[2015 NCAA Division I FBS football season#Coaching changes|2015 NCAA Division I FBS end-of-season coaching changes]].
+
+{| class="wikitable sortable"
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[2016 Baylor Bears football team|Baylor]]
+| [[Art Briles]]
+| {{dts|2016|5|26}}
+| Fired<ref>{{cite web|last=Schlabach|first=Mark|author-link=Mark Schlabach|title=Baylor to fire coach Art Briles after 8 seasons|url=https://www.espn.com/college-sports/story/_/id/15745318/baylor-bears-dismiss-football-coach-art-briles|website=[[ESPN.com]]|publisher=ESPN Internet Ventures|access-date=May 28, 2016|date=May 28, 2016}}</ref>
+| [[Jim Grobe]] (interim, bowl)
+|-
+| [[2016 FIU Panthers football team|FIU]]
+| [[Ron Turner (American football)|Ron Turner]]
+| {{dts|2016|9|25}}
+| Fired<ref>{{cite web|last=Associated Press|author-link=Associated Press|title=Ron Turner fired at FIU after 10-30 record over four seasons|url=https://www.espn.com/college-football/story/_/id/17633564/ron-turner-fired-fiu-10-30-record|website=[[ESPN.com]]|publisher=ESPN Internet Ventures|access-date=September 25, 2016|date=September 25, 2016}}</ref>
+| [[Ron Cooper (American football)|Ron Cooper]] (interim)
+|-
+| [[FIU Panthers football|FIU]]
+|[[Ron Cooper (American football)|Ron Cooper]] (interim)
+| {{dts|2016|11|9}}
+| Permanent replacement
+| [[Butch Davis]]
+|-
+| [[2016 Fresno State Bulldogs football team|Fresno State]]
+| [[Tim DeRuyter]]
+| {{dts|2016|10|23}}
+| Fired
+| [[Eric Kiesau]] (interim)
+|-
+| [[Fresno State Bulldogs football|Fresno State]]
+| [[Eric Kiesau]] (interim)
+| {{dts|2016|11|9}}
+| Permanent replacement
+| [[Jeff Tedford]]
+|-
+| [[Georgia State Panthers football|Georgia State]]
+| [[Trent Miles]]
+| {{dts|2016|11|13}}
+| Fired
+| [[Tim Lappano]] (interim)
+|-
+| [[Houston Cougars football|Houston]]
+| [[Tom Herman (American football)|Tom Herman]]
+| {{dts|2016|11|26}}
+| Hired by Texas
+| [[Todd Orlando]] (interim) Bowl
+|-
+| [[2016 LSU Tigers football team|LSU]]
+| [[Les Miles]]
+| {{dts|2016|9|25}}
+| Fired
+| [[Ed Orgeron]]{{Refn|group=n|Interim for remainder of season; named permanent replacement on November 26, 2016.<ref>{{cite web|last=Associated Press|author-link=Associated Press|title=LSU hires Ed Orgeron as new football coach|url=https://www.espn.com/college-football/story/_/id/18139337/lsu-tigers-hire-ed-orgeron-new-football-coach|website=[[ESPN.com]]|publisher=ESPN|access-date=November 26, 2016|date=November 26, 2016}}</ref>}}
+|-
+| [[2016 Purdue Boilermakers football team|Purdue]]
+| [[Darrell Hazell]]
+| {{dts|2016|10|16}}
+| Fired
+| [[Gerad Parker]] (interim)
+|-
+| [[South Florida Bulls football|South Florida]]
+| [[Willie Taggart]]
+| {{dts|2016|12|11}}
+| Hired by Oregon
+| [[T. J. Weist]] (interim)
+|-
+| [[Temple Owls football|Temple]]
+| [[Matt Rhule]]
+| {{dts|2016|12|6}}
+| Hired by Baylor
+| [[Ed Foley]] (interim)
+|-
+| [[Western Kentucky Hilltoppers football|Western Kentucky]]
+| [[Jeff Brohm]]
+| {{dts|2016|12|5}}
+| Hired by Purdue
+| [[Nick Holt]] (interim)
+|}
+{{notelist}}
+
+===End of season===
+{| class="wikitable sortable"
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[Baylor Bears football|Baylor]]
+| [[Jim Grobe]] (interim, bowl)
+| {{dts|2016|12|6}}
+| Permanent replacement
+| [[Matt Rhule]]
+|-
+| [[California Golden Bears football|California]]
+| [[Sonny Dykes]]
+| {{dts|2017|1|8}}
+| Fired
+| [[Justin Wilcox (American football)|Justin Wilcox]]
+|-
+| [[Cincinnati Bearcats football|Cincinnati]]
+| [[Tommy Tuberville]]
+| {{dts|2016|12|4}}
+| Resigned
+| [[Luke Fickell]]
+|-
+| [[Florida Atlantic Owls football|Florida Atlantic]]
+| [[Charlie Partridge]]
+| {{dts|2016|11|27}}
+| Fired
+| [[Lane Kiffin]]
+|-
+| [[Georgia State Panthers football|Georgia State]]
+| [[Tim Lappano]] (interim)
+| {{dts|2016|12|8}}
+| Permanent replacement
+| [[Shawn Elliott (American football)|Shawn Elliott]]
+|-
+| [[Houston Cougars football|Houston]]
+| [[Todd Orlando]] (interim, bowl){{Refn|group=n|Although Orlando was originally announced as being the Cougars' head coach for the [[2016 Las Vegas Bowl|Las Vegas Bowl]], he would ultimately not serve in that role; Applewhite immediately assumed head coaching duties.<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/18242101/houston-cougars-promote-offensive-coordinator-major-applewhite-head-coach |title=Houston promotes Major Applewhite to head coach |work=ESPN.com |date=December 9, 2016 |access-date=December 9, 2016}}</ref>}}
+| {{dts|2016|12|9}}
+| Permanent replacement 
+| [[Major Applewhite]]
+|-
+| [[Indiana Hoosiers football|Indiana]]
+| [[Kevin Wilson (American football)|Kevin Wilson]]
+| {{dts|2016|12|1}}
+| Resigned
+| [[Tom Allen (American football)|Tom Allen]]
+|-
+| [[Minnesota Golden Gophers football|Minnesota]]
+| [[Tracy Claeys]]
+| {{dts|2017|1|3}}
+| Fired
+| [[P. J. Fleck]]
+|-
+| [[Nevada Wolf Pack football|Nevada]]
+| [[Brian Polian]]
+| {{dts|2016|11|27}}
+| Agreed to part ways
+| [[Jay Norvell]]
+|-
+| [[Oregon Ducks football|Oregon]]
+| [[Mark Helfrich (American football)|Mark Helfrich]]
+| {{dts|2016|11|29}}
+| Agreed to part ways
+| [[Willie Taggart]]
+|-
+| [[Purdue Boilermakers football|Purdue]]
+| [[Gerad Parker]] (interim)
+| {{dts|2016|12|5}}
+| Permanent replacement
+| [[Jeff Brohm]]
+|-
+| [[San Jose State Spartans football|San Jose State]]
+| [[Ron Caragher]]
+| {{dts|2016|11|27}}
+| Fired 
+| [[Brent Brennan]]
+|-
+| [[South Florida Bulls football|South Florida]]
+| [[T. J. Weist]] (interim, bowl)
+| {{dts|2016|12|11}}
+| Permanent replacement 
+| [[Charlie Strong]]
+|-
+| [[Temple Owls football|Temple]]
+| [[Ed Foley]] (interim, bowl)
+| {{dts|2016|12|13}}
+| Permanent replacement 
+| [[Geoff Collins (American football)|Geoff Collins]]
+|-
+| [[Texas Longhorns football|Texas]]
+| [[Charlie Strong]]
+| {{dts|2016|11|26}}
+| Fired
+|[[Tom Herman (American football)|Tom Herman]]
+|-
+| [[UConn Huskies football|UConn]]
+| [[Bob Diaco]]
+| {{dts|2016|12|26}}
+| Fired
+| [[Randy Edsall]]
+|-
+| [[Western Kentucky Hilltoppers football|Western Kentucky]]
+| [[Nick Holt]] (interim, bowl)
+| {{dts|2016|12|12}}
+| Permanent replacement 
+| [[Mike Sanford Jr.]]
+|-
+| [[Western Michigan Broncos football|Western Michigan]]
+| [[P. J. Fleck]] 
+| {{dts|2017|1|6}}
+| Hired by Minnesota
+| [[Tim Lester (American football coach)|Tim Lester]]
+|}
+{{notelist}}

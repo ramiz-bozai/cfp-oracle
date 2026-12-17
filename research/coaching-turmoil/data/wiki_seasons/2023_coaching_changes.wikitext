@@ -1,0 +1,173 @@
+==Coaching changes==
+
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2023, and will include any changes announced after a team's last regularly scheduled game but before its bowl game. For coaching changes that occurred earlier in 2023, see [[2022 NCAA Division I FBS football season#End of season|2022 NCAA Division I FBS end-of-season coaching changes]].
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+|-
+|| [[Northwestern Wildcats football|Northwestern]] || [[Pat Fitzgerald]] || July 10, 2023 || Fired<ref>{{cite web|first=Pete|last=Thamel|url=https://www.espn.com/college-football/story/_/id/37991452/northwestern-fires-football-coach-pat-fitzgerald|title=Northwestern fires football coach Pat Fitzgerald amid hazing claims|publisher=[[ESPN]]|date=July 10, 2023|access-date=October 4, 2023}}</ref> || [[David Braun (American football)|David Braun]] (named full-time on November 15)
+|-
+|| [[Michigan State Spartans football|Michigan State]] || [[Mel Tucker]] || September 27, 2023 || Fired<ref>{{cite web|first=Larry|last=Lage|url=https://apnews.com/article/michigan-state-mel-tucker-fired-72f41733fc07520eba176020918151be|title=Michigan State fires coach Mel Tucker for bringing ridicule to school, breaching his contract|publisher=[[Associated Press]]|date=September 27, 2023|access-date=October 4, 2023}}</ref> || [[Harlon Barnett]] (interim)
+|-
+|| [[Texas A&M Aggies football|Texas A&M]] || [[Jimbo Fisher]] || November 12, 2023 || Fired<ref>{{cite web|first=Pete|last=Thamel|url=https://www.espn.com/college-football/story/_/id/38880082/jimbo-fisher-expected-fired-texas-sources-confirm|title=Sources: Texas A&M coach Jimbo Fisher fired, to receive record buyout|publisher=[[ESPN]]|date=November 12, 2023|access-date=November 12, 2023}}</ref> || [[Elijah Robinson]] (interim)
+|-
+|| [[Boise State Broncos football|Boise State]] || [[Andy Avalos]] || November 12, 2023 || Fired<ref>{{cite web|first=Tom|last=Fornelli|url=https://www.cbssports.com/college-football/news/boise-state-to-fire-andy-avalos-broncos-set-to-move-on-from-coach-amid-5-5-record-in-2023-season-per-report/|title=Boise State to fire Andy Avalos: Broncos set to move on from coach amid 5-5 record in 2023 season, per report
+|work=[[CBS Sports]]|date=November 12, 2023|access-date=November 12, 2023}}</ref> || [[Spencer Danielson]] (named full-time on December 3)<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/39033959/sources-boise-st-name-interim-spencer-danielson-new-coach|title=Boise State names interim Spencer Danielson new head coach|first=Pete|last=Thamel|date=December 3, 2023|access-date=December 3, 2023|website=Espn.com|publisher=ESPN}}</ref>
+|-
+|| [[Mississippi State Bulldogs football|Mississippi State]] || [[Zach Arnett]] || November 13, 2023 || Fired<ref>{{cite web|first=Chris|last=Low|url=https://www.espn.com/college-football/story/_/id/38888927/mississippi-state-fires-head-football-coach-zach-arnett|title=Mississippi State fires head football coach Zach Arnett
+|publisher=[[ESPN]]|date=November 13, 2023|access-date=November 13, 2023}}</ref> || [[Greg Knox]] (interim)
+|-
+|| [[Syracuse Orange football|Syracuse]] || [[Dino Babers]] || November 19, 2023 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/38935092/sources-syracuse-fires-coach-dino-babers-eight-seasons|title=Syracuse fires coach Dino Babers after eight seasons|publisher=[[ESPN]]|date=November 19, 2023|access-date=November 19, 2023|author=Thamel, Pete}}</ref> || [[Nunzio Campanile]] (interim)
+|-
+|| [[Oregon State Beavers football|Oregon State]] || [[Jonathan Smith (American football coach)|Jonathan Smith]] || November 25, 2023 || Hired by [[Michigan State Spartans football|Michigan State]]<ref name=JonathanSmith>{{cite web|url=https://msuspartans.com/news/2023/11/25/jonathan-smith-named-michigan-state-university-head-football-coach.aspx|title=Jonathan Smith Named Michigan State University Head Football Coach|date=November 25, 2023|access-date=November 25, 2023|website=Msuspartans.com|publisher=Michigan State Athletics}}</ref> || [[Kefense Hynson]] (interim, bowl)
+|-
+| [[Duke Blue Devils football|Duke]]
+|| [[Mike Elko]] || November 27, 2023 || |Hired by [[Texas A&M Aggies football|Texas A&M]]<ref name=Elko>{{cite web |url=https://12thman.com/news/2023/11/27/mike-elko-named-head-football-coach |title=Mike Elko Named Head Football Coach |website=12thman.com |date=November 27, 2023 |access-date=November 27, 2023 |publisher=Texas A&M University}}</ref> || [[Trooper Taylor]] (interim, bowl)
+|-
+| [[James Madison Dukes football|James Madison]] || [[Curt Cignetti]] || November 30, 2023 || Hired by [[Indiana Hoosiers football|Indiana]]<ref name=CignettiIU/> || [[Damian Wroblewski]] (interim, bowl)
+|-
+| [[Tulane Green Wave football|Tulane]] || [[Willie Fritz]] || December 3, 2023 || Hired by [[Houston Cougars football|Houston]]<ref name="FritzCougs">{{cite web|url=https://uhcougars.com/news/2023/12/3/willie-fritz-named-houston-football-head-coach.aspx|title=Willie Fritz Named Houston Football Head Coach|date=December 3, 2023|access-date=December 3, 2023|website=Uhcougars.com|publisher=University of Houston Athletics}}</ref> || [[Slade Nagle]] (interim, bowl)
+|-
+| [[Troy Trojans football|Troy]] || [[Jon Sumrall]] || December 8, 2023 || Hired by [[Tulane Green Wave football|Tulane]]<ref name="SumrallTulane">{{cite web|url=https://www.espn.com/college-football/story/_/id/39071320/sources-tulane-agrees-6-year-deal-troy-jon-sumrall|title=Tulane hires Troy's Jon Sumrall on 6-year deal, sources say|date=December 8, 2023|access-date=December 8, 2023|website=Espn.com|publisher=ESPN}}</ref> || [[Greg Gasparato]] (interim, bowl)
+|}
+
+===End of season===
+The list includes coaching changes announced during the season that did not take effect until the end of season.
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+! Previous position
+|-
+|| [[San Diego State Aztecs football|San Diego State]] || [[Brady Hoke]] || November 13, 2023 || Retired (effective at end of season)<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/38889355/san-diego-state-football-coach-brady-hoke-retire-season|title=San Diego State football coach Brady Hoke to retire after season|first=Kyle|last=Bonagura|date=November 13, 2023|access-date=November 13, 2023|website=Espn.com|publisher=ESPN}}</ref>|| [[Sean Lewis (American football)|Sean Lewis]] || [[Colorado Buffaloes football|Colorado]] offensive coordinator and quarterbacks coach
+|-
+|| [[Michigan State Spartans football|Michigan State]] || [[Harlon Barnett]] (interim) || November 25, 2023 || Hired as Defensive Backs Coach by Northwestern<ref name=JonathanSmith/>|| [[Jonathan Smith (American football coach)|Jonathan Smith]] || [[Oregon State Beavers football|Oregon State]] head coach
+|-
+|| [[New Mexico Lobos football|New Mexico]] || [[Danny Gonzales]] || November 25, 2023 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/38980423/new-mexico-fires-danny-gonzales-four-years|title=New Mexico fires Danny Gonzales after 4 years as head coach
+|first=Pete|last=Thamel|date=November 25, 2023|access-date=November 25, 2023|website=Espn.com|publisher=ESPN}}</ref>|| [[Bronco Mendenhall]]<ref>{{cite web|url=https://golobos.com/news/2023/12/06/bronco-mendenhall-named-head-football-coach/|title=Bronco Mendenhall Named Head Football Coach|date=December 6, 2023|access-date=December 8, 2023|website=GoLobos.com|publisher=University of New Mexico}}</ref> ||[[Virginia Cavaliers football|Virginia]] head coach
+|-
+| [[Indiana Hoosiers football|Indiana]] || [[Tom Allen (American football)|Tom Allen]] || November 26, 2023 || Hired As Defensive Coordinator/Linebackers Coach by Penn State<ref>{{cite web|url=https://www.indystar.com/story/sports/college/indiana/2023/11/26/tom-allen-fired-as-indiana-hoosiers-football-coach-after-7-seasons-iu-scott-dolson/71658718007/|title=Indiana football fires coach Tom Allen despite $20 million buyout|first=Zach|last=Osterman|date=November 26, 2023|access-date=November 26, 2023|website=Indystar.com|publisher=[[The Indianapolis Star]]}}</ref> || [[Curt Cignetti]]<ref name=CignettiIU>{{cite press release |url=https://iuhoosiers.com/news/2023/11/30/cignetti-named-30th-head-football-coach-at-indiana-university |title=Cignetti Named 30th Head Football Coach at Indiana University |publisher=Indiana Hoosiers |date=November 30, 2023 |access-date=November 30, 2023}}</ref> || [[James Madison Dukes football|James Madison]] head coach
+|-
+| [[Houston Cougars football|Houston]] || [[Dana Holgorsen]] || November 26, 2023 || Fired<ref>{{cite news|url=https://www.houstonchronicle.com/texas-sports-nation/college/article/dana-holgorsen-houston-football-fires-coach-18506892.php|title=UH fires football coach Dana Holgorsen after five seasons|first=Joseph|last=Duarte|date=November 26, 2023|access-date=November 26, 2023|newspaper=[[Houston Chronicle]]}}</ref> || [[Willie Fritz]]<ref name="FritzCougs" />|| [[Tulane Green Wave football|Tulane]] head coach
+|-
+| [[UTEP Miners football|UTEP]] || [[Dana Dimel]] || November 26, 2023 || Fired<ref>{{Cite news |last=Deaver |first=Colin |date=2023-11-26 |title=UTEP parts ways with Dana Dimel after six seasons |language=en-US |work=[[KTSM-TV]] |url=https://www.ktsm.com/sports/college-sports/utep/utep-parts-ways-with-dana-dimel-after-six-seasons/ |access-date=2023-11-26 |archive-url=https://web.archive.org/web/20231126182835/https://www.ktsm.com/sports/college-sports/utep/utep-parts-ways-with-dana-dimel-after-six-seasons/ |archive-date=November 26, 2023 |url-status=dead}}</ref> || [[Scotty Walden]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/39043589/utep-hires-scotty-walden-away-austin-peay-coach|title=UTEP hires Scotty Walden away from Austin Peay to be coach|date=December 4, 2023|access-date=December 5, 2023|website=Espn.com|publisher=ESPN}}</ref> || [[Austin Peay Governors football|Austin Peay]] head coach
+|-
+| [[Louisiana–Monroe Warhawks football|Louisiana–Monroe]] || [[Terry Bowden]] || November 26, 2023 || Fired<ref>{{cite web|url=https://ulmwarhawks.com/news/2023/12/5/bryant-vincent-named-ulm-head-football-coach.aspx|title=ULM to Seek New Leadership for Football Program|date=December 6, 2023|access-date=December 8, 2023|website=Ulmwarhawks.com|publisher=University of Louisiana Monroe Athletics}}</ref> || [[Bryant Vincent]]<ref>{{cite web|url=https://ulmwarhawks.com/news/2023/11/26/ulm-to-seek-new-leadership-for-football-program.aspx|title=Bryant Vincent Named ULM Head Football Coach|date=November 26, 2023|access-date=November 26, 2023|website=Ulmwarhawks.com|publisher=University of Louisiana Monroe Athletics}}</ref> || [[New Mexico Lobos football|New Mexico]] offensive coordinator
+|-
+| [[Mississippi State Bulldogs football|Mississippi State]] || [[Greg Knox]] (interim) || November 26, 2023 || Permanent replacement<ref>{{cite web|url=https://hailstate.com/news/2023/11/26/offensive-mastermind-jeff-lebby-named-mississippi-state-head-football-coach.aspx|title=Offensive Mastermind Jeff Lebby Named Mississippi State Head Football Coach|date=November 26, 2023|access-date=November 26, 2023|website=Hailstate.com|publisher=Mississippi State University Athletics}}</ref> || [[Jeff Lebby]] || [[Oklahoma Sooners football|Oklahoma]] offensive coordinator and quarterbacks coach
+|-
+| [[Texas A&M Aggies football|Texas A&M]] || [[Elijah Robinson]] (interim) || November 27, 2023 || Hired as Defensive Coordinator By Syracuse<ref name=Elko/> || [[Mike Elko]] || [[Duke Blue Devils football|Duke]] head coach
+|-
+| [[Middle Tennessee Blue Raiders football|Middle Tennessee]] || [[Rick Stockstill]] || November 27, 2023 || Fired<ref>{{cite press release |url=https://goblueraiders.com/news/2023/11/27/football-massaro-announces-change-in-leadership-for-blue-raider-football.aspx |title=Massaro announces change in leadership for Blue Raider football |publisher=Middle Tennessee Blue Raiders |date=November 27, 2023 |access-date=November 27, 2023}}</ref> || [[Derek Mason]]<ref>{{cite web |url=https://goblueraiders.com/news/2023/12/6/football-mason-named-15th-head-coach-of-blue-raider-football.aspx|title=Mason named 15th head coach of Blue Raider football |publisher=Middle Tennessee Blue Raiders |date=December 6, 2023 |access-date=December 8, 2023}}</ref> ||[[Oklahoma State Cowboys football|Oklahoma State]] defensive coordinator
+|-
+|[[Syracuse Orange football|Syracuse]] || [[Nunzio Campanile]] (interim) || November 28, 2023 || Permanent replacement<ref>{{Cite web|url=https://cuse.com/news/2023/11/28/syracuse-university-taps-fran-brown-nations-no-1-recruiter-to-lead-orange-football|title=Fran Brown, Nation’s No. 1 Recruiter, Tapped to Lead Orange Football|website=Syracuse University Athletics|access-date=July 25, 2026}}</ref> || [[Fran Brown]] || [[Georgia Bulldogs football|Georgia]] defensive backs coach
+|-
+|[[Oregon State Beavers football|Oregon State]] || [[Kefense Hynson]] (interim) || November 28, 2023 || Permanent replacement<ref>{{cite web|url=https://www.cbssports.com/college-football/news/oregon-state-names-trent-bray-coach-beavers-elevate-defensive-coordinator-to-replace-jonathan-smith/ |title=Oregon State names Trent Bray coach: Beavers elevate defensive coordinator to replace Jonathan Smith |first=David|last=Cobb|date=November 28, 2023|access-date=November 28, 2023|work=CBS Sports}}</ref> || [[Trent Bray (American football)|Trent Bray]] || [[Oregon State Beavers football|Oregon State]] defensive coordinator and linebackers coach
+|-
+|[[Nevada Wolf Pack football|Nevada]]
+|[[Ken Wilson (American football)|Ken Wilson]]
+|December 1, 2023
+|Fired<ref>{{Cite web |title=Nevada announces change in football leadership |url=https://nevadawolfpack.com/news/2023/12/1/football-nevada-announces-change-in-football-leadership.aspx|work = [[Nevada Wolf Pack]]|date=December 2023 }}</ref>
+|[[Jeff Choate]]<ref>{{Cite web |title=Jeff Choate named Nevada Football head coach |url=https://nevadawolfpack.com/news/2023/12/4/jeff-choate-named-nevada-football-head-coach.aspx|work = [[Nevada Wolf Pack]]|date=December 4, 2023 }}</ref>
+|[[Texas Longhorns football|Texas]] co-defensive coordinator and inside linebackers coach
+|-
+|[[Wyoming Cowboys football|Wyoming]]
+|[[Craig Bohl]]
+|December 6, 2023
+|Retired (effective at end of season)<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/39055577/wyoming-football-coach-craig-bohl-retiring-bowl-game|title=Wyoming football coach Craig Bohl retiring after bowl game|first=Adam|last=Rittenberg|date=December 6, 2023|access-date=December 6, 2023|website=Espn.com|publisher=ESPN}}</ref>
+|[[Jay Sawvel]]
+|[[Wyoming Cowboys football|Wyoming]] defensive coordinator and safeties coach
+|-
+|[[James Madison Dukes football|James Madison]]
+|[[Damian Wroblewski]] (interim)
+|December 7, 2023
+|Hired as Assistant Offensive Line Coach by Maryland<ref>{{cite web|url=https://jmusports.com/news/2023/12/7/bob-chesney-selected-to-lead-jmu-football-as-new-head-coach.aspx|title=Bob Chesney Selected to Lead JMU Football as New Head Coach|date=December 7, 2023|access-date=December 7, 2023|website=Jmusports.com|publisher=James Madison University Athletics}}</ref>
+|[[Bob Chesney]]
+|[[Holy Cross Crusaders football|Holy Cross]] head coach
+|-
+|[[Duke Blue Devils football|Duke]]
+|[[Trooper Taylor]] (interim)
+|December 7, 2023
+|Hired as Associate Head Coach/Running Backs Coach by Texas A&M<ref>{{cite web|url=https://goduke.com/news/2023/12/7/duke-names-manny-diaz-head-football-coach.aspx|title=Duke Names Manny Diaz Head Football Coach|date=December 7, 2023|access-date=December 8, 2023|website=Goduke.com|publisher=Duke University Athletics}}</ref>
+|[[Manny Diaz (American football)|Manny Diaz]]
+|[[Penn State Nittany Lions|Penn State]] defensive coordinator
+|-
+|[[Tulane Green Wave football|Tulane]]
+|[[Slade Nagle]] (interim)
+|December 8, 2023
+|Hired as Special teams/Tight Ends Coach by LSU<ref name="SumrallTulane" />
+|[[Jon Sumrall]]
+|[[Troy Trojans football|Troy]] head coach
+|-
+|[[Troy Trojans football|Troy]]
+|[[Greg Gasparato]] (interim)
+|December 18, 2023
+|Hired as Defensive Coordinator by Tulane<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/39140681/sources-troy-hire-notre-dame-oc-gerad-parker-head-coach |title=Troy Hires Notre Dame OC Gerad Parker as head coach|date=December 18, 2023|access-date=December 18, 2023|website=Espn.com|publisher=ESPN}}</ref>
+|[[Gerad Parker]]
+|[[Notre Dame Fighting Irish football|Notre Dame]] offensive coordinator and tight ends coach
+|-
+|[[New Mexico State Aggies football|New Mexico State]]
+|[[Jerry Kill]]
+|December 23, 2023
+|Hired as Consultant by Vanderbilt<ref>{{Cite news |last=Thamel |first=Pete |date=December 23, 2023 |title=Kill steps down, Sanchez named HC at NMSU |language=en |work=[[ESPN.com]] |url=https://www.espn.com/college-football/story/_/id/39174620/sources-new-mexico-st-head-coach-jerry-kill-stepping-down |access-date=December 23, 2023}}</ref>
+|[[Tony Sanchez (American football)|Tony Sanchez]]
+|[[New Mexico State Aggies football|New Mexico State]] wide receivers coach
+|-
+|| [[Alabama Crimson Tide football|Alabama]] || [[Nick Saban]] || January 10, 2024 || Retired<ref>{{cite web |publisher=University of Alabama |url=https://rolltide.com/news/2024/1/10/football-nick-saban-announces-retirement-after-17-seasons-at-alabama.aspx |title=Nick Saban Announces Retirement after 17 Seasons at Alabama |date=January 10, 2024 |access-date=January 10, 2024}}</ref> || [[Kalen DeBoer]] || [[Washington Huskies football|Washington]] head coach
+|-
+|| [[Washington Huskies football|Washington]] || [[Kalen DeBoer]] || January 12, 2024 || Hired by Alabama || [[Jedd Fisch]] || [[Arizona Wildcats football|Arizona]] head coach
+|-
+| [[Arizona Wildcats football|Arizona]] || [[Jedd Fisch]] || January 14, 2024 || Hired by Washington || [[Brent Brennan]]|| [[San Jose State Spartans football|San Jose State]] head coach
+|-
+| [[South Alabama Jaguars football|South Alabama]] || [[Kane Wommack]] || January 15, 2024 || Hired as co-defensive coordinator by Alabama<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/39318276/south-alabama-coach-kane-wommack-join-alabama-staff|title=Sources: South Alabama's Kane Wommack to join Alabama staff|website=[[ESPN]]|date=January 15, 2024|access-date=January 15, 2024}}</ref> || [[Major Applewhite]] || [[South Alabama Jaguars football|South Alabama]] offensive coordinator and quarterbacks coach
+|-
+| [[San Jose State Spartans football|San Jose State]]
+| [[Brent Brennan]]
+| January 16, 2024
+| Hired by Arizona
+| [[Ken Niumatalolo]]
+| [[UCLA Bruins football|UCLA]] tight ends coach
+|-
+| [[Buffalo Bulls football|Buffalo]]
+| [[Maurice Linguist]]
+| January 16, 2024
+| Hired as co-defensive coordinator by Alabama
+| [[Pete Lembo]]
+| [[South Carolina Gamecocks football|South Carolina]] associate head coach and special teams coordinator
+|-
+| [[Michigan Wolverines football|Michigan]]
+| [[Jim Harbaugh]]
+| January 24, 2024
+| Hired by [[Los Angeles Chargers]]<ref>{{cite web|url=https://www.espn.com/nfl/story/_/id/39380148/sources-jim-harbaugh-accepts-head-coaching-job-chargers|title=Sources: Jim Harbaugh accepts head coaching job with Chargers|website=[[ESPN]]|date=January 24, 2024|access-date=January 24, 2024}}</ref>
+| [[Sherrone Moore]]
+| [[Michigan Wolverines football|Michigan]] offensive coordinator and offensive line coach
+|-
+| [[Boston College Eagles football|Boston College]]
+| [[Jeff Hafley]]
+| January 31, 2024
+| Hired as defensive coordinator by [[Green Bay Packers]]<ref>{{cite web |title=Packers name Jeff Hafley defensive coordinator |url=https://www.packers.com/news/packers-name-jeff-hafley-defensive-coordinator |website=Packers.com |access-date=January 31, 2024 |language=en-US}}</ref>
+| [[Bill O'Brien (American football)|Bill O'Brien]]
+| [[New England Patriots]] offensive coordinator and quarterbacks coach
+|-
+| [[UCLA Bruins football|UCLA]]
+| [[Chip Kelly]]
+| February 9, 2024
+| Hired as offensive coordinator by [[Ohio State Buckeyes football|Ohio State]]<ref>{{cite web |title=Announcement on UCLA Football Leadership |url=https://uclabruins.com/news/2024/2/9/announcement-on-ucla-football-leadership |website=uclabruins.com |access-date=February 9, 2024 |language=en-US}}</ref>
+| [[DeShaun Foster]]
+| [[UCLA Bruins football|UCLA]] running backs coach
+|-
+| [[Georgia State Panthers football|Georgia State]]
+| [[Shawn Elliott (American football)|Shawn Elliott]]
+| February 15, 2024
+| Hired as tight ends coach by [[South Carolina Gamecocks football|South Carolina]]<ref>{{cite web |title=Georgia State HC Shawn Elliott joins South Carolina staff |url= https://www.espn.com/college-football/story/_/id/39531826/georgia-state-hc-shawn-elliott-joins-south-carolina-staff |website=espn.com |access-date=February 15, 2024 |language=en-US}}</ref>
+| [[Dell McGee]]
+| [[Georgia Bulldogs football|Georgia]] running backs coach
+|}

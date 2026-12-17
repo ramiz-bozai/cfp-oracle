@@ -1,0 +1,214 @@
+==Coaching changes==
+
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2017. For coaching changes that occurred earlier in 2017, see [[2016 NCAA Division I FBS football season#Coaching changes|2016 NCAA Division I FBS end-of-season coaching changes]].
+
+{| class="wikitable sortable"
+|-
+!School
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[Oklahoma Sooners football|Oklahoma]]
+| {{sortname|Bob|Stoops}}
+| {{dts|2017|6|07}}
+| Retired
+| {{sortname|Lincoln|Riley}}
+|-
+| [[Ole Miss Rebels football|Ole Miss]]
+| {{sortname|Hugh|Freeze}}
+| {{dts|2017|7|20}}
+| Resigned
+| {{sortname|Matt|Luke|dab=football coach}}{{efn|group="In-season coaching"|Interim for remainder of season; interim tag removed on November 26, 2017.<ref>{{cite news |last=Schlabach |first=Mark |author-link=Mark Schlabach |date=November 26, 2017 |title=Matt Luke named permanent head coach after Ole Miss finishes 6-6 |url=https://www.espn.com/college-football/story/_/id/21579852/ole-miss-rebels-remove-interim-tag-head-coach-matt-luke |access-date=November 26, 2017 |work=ESPN}}</ref>}}
+|-
+| [[Coastal Carolina Chanticleers football|Coastal Carolina]]
+| {{sortname|Joe|Moglia}}
+| {{dts|2017|7|28}}
+| Medical leave
+| {{sortname|Jamey|Chadwell}} (interim)
+|-
+| [[UTEP Miners football|UTEP]]
+| {{sortname|Sean|Kugler}}
+| {{dts|2017|10|1}}
+| Resigned
+| {{sortname|Mike|Price}} (interim)
+|-
+| [[Oregon State Beavers football|Oregon State]]
+| {{sortname|Gary|Andersen}}
+| {{dts|2017|10|9}}
+| Resigned
+| {{sortname|Cory|Hall}} (interim)
+|-
+| [[Georgia Southern Eagles football|Georgia Southern]] 
+| {{sortname|Tyson|Summers}}
+| {{dts|2017|10|22}}
+| Fired
+| {{sortname|Chad|Lunsford}}{{efn|group="In-season coaching"|Interim for remainder of season; interim tag removed on November 27, 2017.}}
+|-
+| [[Florida Gators football|Florida]] 
+| {{sortname|Jim|McElwain}}
+| {{dts|2017|10|29}}
+| Fired
+| {{sortname|Randy|Shannon}} (interim)
+|-
+| [[Tennessee Volunteers football|Tennessee]]
+| {{sortname|Butch|Jones}}
+| {{dts|2017|11|12}}
+| Fired
+| {{sortname|Brady|Hoke}} (Interim)
+|-
+| [[UCLA Bruins football|UCLA]]
+| {{sortname|Jim|Mora|Jim L. Mora}}
+| {{dts|2017|11|19}}
+| Fired
+| {{sortname|Jedd|Fisch}} (Interim)
+|}
+
+{{notelist|group="In-season coaching"}}
+
+=== End of season ===
+This list includes coaching changes announced during the season that did not take effect until the end of the season.
+
+{| class="wikitable sortable"
+|-
+!School
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[South Alabama Jaguars football|South Alabama]]
+| {{sortname|Joey|Jones|dab=American football}}
+| {{dts|2017|11|20}}
+| Resigned
+| {{sortname|Steve|Campbell|dab=American football}}
+|-
+| [[Kent State Golden Flashes football|Kent State]]
+| {{sortname|Paul|Haynes|dab=American football}}
+| {{dts|2017|11|22}}
+| Fired
+| {{sortname|Colin|Ferrell}} (Interim)
+|-
+| [[Arkansas Razorbacks football|Arkansas]]
+| {{sortname|Bret|Bielema}}
+| {{dts|2017|11|24}}
+| Fired
+| [[Chad Morris]]
+|-
+| [[UCLA Bruins football|UCLA]]
+| {{sortname|Jedd|Fisch}} (interim)
+| {{dts|2017|11|25}}
+| Permanent replacement
+| {{sortname|Chip|Kelly}}
+|-
+| [[Nebraska Cornhuskers football|Nebraska]]
+| {{sortname|Mike|Riley|dab=American football}}
+| {{dts|2017|11|25}}
+| Fired
+| {{sortname|Scott|Frost}}
+|-
+| [[Arizona State Sun Devils football|Arizona State]]
+| {{sortname|Todd|Graham}}
+| {{dts|2017|11|26}}
+| Agreed to part ways
+| {{sortname|Herm|Edwards}}
+|-
+| [[Florida Gators football|Florida]]
+| {{sortname|Randy|Shannon}} (interim)
+| {{dts|2017|11|26}}
+| Permanent replacement
+| {{sortname|Dan|Mullen}}
+|-
+|-
+| [[Mississippi State Bulldogs football|Mississippi State]]
+| {{sortname|Dan|Mullen}}
+| {{dts|2017|11|26}}
+| Hired by Florida
+| {{sortname|Joe|Moorhead}}
+|-
+| [[Rice Owls football|Rice]]
+| {{sortname|David|Bailiff}}
+| {{dts|2017|11|27}}
+| Fired
+| [[Mike Bloomgren]]
+|-
+| [[Texas A&M Aggies football|Texas A&M]]
+| {{sortname|Kevin|Sumlin}}
+| {{dts|2017|11|27}}
+| Fired
+| {{sortname|Jimbo|Fisher}}
+|-
+| [[Oregon State Beavers football|Oregon State]]
+| {{sortname|Cory|Hall}} (interim)
+| {{dts|2017|11|30}}
+| Permanent replacement
+| {{sortname|Jonathan|Smith|dab=American football coach}}
+|-
+| [[UCF Knights football|UCF]]
+| {{sortname|Scott|Frost}}
+| {{dts|2017|12|2}}
+| Hired by Nebraska
+| {{sortname|Josh|Heupel}}
+|-
+| [[Louisiana Ragin' Cajuns football|Louisiana]]
+| {{sortname|Mark|Hudspeth}}
+| {{dts|2017|12|2}}
+| Fired
+| [[Billy Napier]]
+|-
+| [[Florida State Seminoles football|Florida State]]
+| {{sortname|Odell|Haggins}} (interim)
+| {{dts|2017|12|5}}
+| Permanent replacement
+| {{sortname|Willie|Taggart}}
+|-
+| [[Oregon Ducks football|Oregon]]
+| {{sortname|Willie|Taggart}}
+| {{dts|2017|12|5}}
+| Hired by Florida State
+| [[Mario Cristobal]]
+|-
+| [[Arkansas Razorbacks football|Arkansas]]
+| {{sortname|Paul|Rhoads}} (Interim)
+| {{dts|2017|12|6}}
+| Permanent replacement
+| {{sortname|Chad|Morris}} 
+|-
+| [[UTEP Miners football|UTEP]]
+| {{sortname|Mike|Price}}
+| {{dts|2017|12|6}}
+| Permanent replacement
+| {{sortname|Dana|Dimel}}
+|-
+| [[Tennessee Volunteers football|Tennessee]]
+| {{sortname|Brady|Hoke}} (interim)
+| {{dts|2017|12|7}}
+| Permanent replacement
+| {{sortname|Jeremy|Pruitt}}
+|-
+| [[SMU Mustangs football|SMU]]
+| {{sortname|Jeff|Traylor}} (interim)
+| {{dts|2017|12|12}}
+| Permanent replacement
+| {{sortname|Sonny|Dykes}}
+|-
+| [[Kent State Golden Flashes football|Kent State]]
+| {{sortname|Colin|Ferrell}} (interim)
+| {{dts|2017|12|21}}
+| Permanent replacement
+| {{sortname|Sean|Lewis|dab=American football}}
+|-
+| [[Arizona Wildcats football|Arizona]]
+| {{sortname|Rich|Rodriguez}}
+| {{dts|2018|1|2}}
+| Fired
+| {{sortname|Kevin|Sumlin}}
+|-
+| [[Coastal Carolina Chanticleers football|Coastal Carolina]]
+| {{sortname|Jamey|Chadwell}} (interim)
+| {{dts|2018|1|5}}
+| Medical clearance of head coach
+| {{sortname|Joe|Moglia}}
+|}

@@ -1,0 +1,224 @@
+==Coaching changes==
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2024, and will include any changes announced after a team's last regularly scheduled game but before its bowl game. For coaching changes that occurred earlier in 2024, see [[2023 NCAA Division I FBS football season#End of season|2023 NCAA Division I FBS end-of-season coaching changes]].
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+|-
+|| [[Fresno State Bulldogs football|Fresno State]] || [[Jeff Tedford]] || July 15, 2024 || Resigned<ref>{{Cite web |last=Rittenberg |first=Adam |date=July 15, 2024 |title=Tedford steps down due to health issues |url=https://www.espn.com/college-football/story/_/id/40569660/fresno-state-coach-jeff-tedford-steps-due-health-issues |access-date=July 15, 2024 |publisher=[[ESPN]]}}</ref> || [[Tim Skipper (American football)|Tim Skipper]] (interim)
+|-
+|| [[Utah State Aggies football|Utah State]] || [[Blake Anderson (American football)|Blake Anderson]] || July 18, 2024 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/40593633/utah-state-fires-aggies-football-coach-blake-anderson|title=Utah State fires Aggies football coach Blake Anderson|publisher=[[ESPN]]|first=Adam|last=Rittenberg|date=July 18, 2024|access-date=August 13, 2024}}</ref> || [[Nate Dreiling]] (interim)
+|-
+|| [[East Carolina Pirates football|East Carolina]] || [[Mike Houston (American football)|Mike Houston]] || October 20, 2024 || Fired<ref>{{cite web|publisher=[[ESPN]]|first=Andrea|last=Adelson|date=October 20, 2024|access-date=October 20, 2024|title=East Carolina fires football coach Mike Houston amid 3-4 start|url=https://www.espn.com/college-football/story/_/id/41902706/east-carolina-fires-football-coach-mike-houston-amid-3-4-start}}</ref> || [[Blake Harrell]] (initially interim; named permanent on November 25)<ref>{{cite web|url=https://www.underdogdynasty.com/2024/11/25/24305973/east-carolina-promotes-interim-blake-harrell-to-head-coach-ecu-aac-defensive-coordinator-2024|title=East Carolina promotes interim Blake Harrell to head coach|website=[[SB Nation|underdogdynasty.com]]|first=Steve|last=Helwick|date=November 25, 2024|access-date=December 1, 2024}}</ref>
+|-
+|| [[Southern Miss Golden Eagles football|Southern Miss]] || [[Will Hall (American football)|Will Hall]] || October 20, 2024 || Fired<ref>{{cite web|url=https://247sports.com/article/southern-miss-firing-head-coach-will-hall-236737950/|title=Southern Miss firing head coach Will Hall|publisher=[[247Sports]]|first=Matt|last=Zenitz|date=October 20, 2024|access-date=October 20, 2024}}</ref> || [[Reed Stringer]] (interim)
+|-
+|| [[Rice Owls football|Rice]] || [[Mike Bloomgren]] || October 27, 2024 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42035636/sources-rice-fires-football-coach-mike-bloomgren|title=Sources: Rice fires football coach Mike Bloomgren|first=Pete|last=Thamel|date=October 27, 2024|accessdate=October 27, 2024|website=espn.com|publisher=ESPN}}</ref> || [[Pete Alamar]] (interim)
+|-
+|| [[Kennesaw State Owls football|Kennesaw State]] || [[Brian Bohannon]] || November 10, 2024 || Fired<ref>{{cite web|url=https://www.si.com/college/group-five/cusa/kennesaw-state-football-fires-head-coach-brian-bohannon-after-1-8-start-to-2024|title=Kennesaw State Football Fires Head Coach Brian Bohannon After 1-8 Start To 2024|date=November 10, 2024|accessdate=November 10, 2024|website=si.com|publisher=[[Sports Illustrated]]|author=Londergan, Joe}}</ref> || [[Chandler Burks]] (interim)
+|-
+|| [[Ball State Cardinals football|Ball State]] || [[Mike Neu]] || November 16, 2024 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42423498/sources-ball-state-fires-mike-neu-another-losing-season|title=Ball State fires Mike Neu after fourth-straight losing season|first=Pete|last=Thamel|date=November 16, 2024|accessdate=November 16, 2024|website=espn.com|publisher=ESPN}}</ref> || [[Colin Johnson (American football)|Colin Johnson]] (interim)
+|-
+|| [[Temple Owls football|Temple]] || [[Stan Drayton]] || November 17, 2024 || Fired<ref>{{cite web|url=https://owlsports.com/news/2024/11/17/temple-announces-football-leadership-change|title=Temple Announces Football Leadership Change|date=November 17, 2024|accessdate=November 17, 2024|website=owlsports.com|publisher=Temple University Athletics}}</ref> || [[Everett Withers]] (interim)
+|-
+|| [[UMass Minutemen football|UMass]] || [[Don Brown (American football coach)|Don Brown]] || November 18, 2024 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42466497/umass-fires-head-coach-don-brown-6-28-stint|title=UMass fires head coach Don Brown after 6-28 stint|first=Adam|last=Rittenberg|date=November 18, 2024|accessdate=November 18, 2024|website=espn.com|publisher=ESPN}}</ref> || [[Shane Montgomery]] (interim)
+|-
+| [[Florida Atlantic Owls football|Florida Atlantic]] || [[Tom Herman]] || November 18, 2024 || Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42468733/florida-atlantic-fires-coach-tom-herman-amid-5-game-losing-streak|title=FAU fires coach Tom Herman amid 5-game losing streak|first=Pete|last=Thamel|date=November 18, 2024|accessdate=November 18, 2024|website=espn.com|publisher=ESPN}}</ref> || [[Chad Lunsford]] (interim)
+|-
+| [[Charlotte 49ers football|Charlotte]] || [[Biff Poggi]] || November 18, 2024 || Fired<ref>{{Cite news |last=Vannini |first=Chris |date=2024-11-18 |title=Charlotte football fires coach Biff Poggi after less than 2 seasons |url=https://www.nytimes.com/athletic/5930916/2024/11/18/biff-poggi-charlotte-college-football-coach-fired/ |access-date=2024-11-18 |work=[[The Athletic]] |language=en-US |issn=0362-4331}}</ref> || [[Tim Brewster]] (interim)
+|-
+| [[Tulsa Golden Hurricane football|Tulsa]] || [[Kevin Wilson (American football)|Kevin Wilson]] || November 24, 2024 || Fired<ref>{{Cite news |last=Thamel |first=Pete |date=2024-11-24 |title=Sources: Tulsa to fire Wilson after latest blowout |url=https://www.espn.com/college-football/story/_/id/42581760/sources-tulsa-firing-kevin-wilson-latest-blowout-loss |access-date=2024-11-24 |work=[[ESPN.com]] |language=en}}</ref> || [[Ryan Switzer]] (interim)
+|-
+| [[North Carolina Tar Heels football|North Carolina]] || [[Mack Brown]] || November 26, 2024 || Fired<ref>{{Cite news |date=2024-11-26 |title=Football Coach Mack Brown Will Not Return After 2024 Season |url=https://goheels.com/news/2024/11/26/carolina-football-coach-mack-brown-will-not-return-after-this-season |access-date=2024-11-26 |work=University of North Carolina Athletics}}</ref> || [[Freddie Kitchens]] (interim, bowl) 
+|-
+| [[West Virginia Mountaineers football|West Virginia]] || [[Neal Brown]] || December 1, 2024 || Fired<ref>{{Cite news |last=Jeyarajah |first=Shehan |date=2024-12-01 |title=West Virginia to fire Neal Brown: Mountaineers coach led team to just two winning seasons across six years |url=https://www.cbssports.com/college-football/news/west-virginia-to-fire-neal-brown-mountaineers-coach-led-team-to-just-two-winning-seasons-across-six-years/ |access-date=2024-12-01 |work=[[CBS Sports]] |language=en}}</ref> || [[Chad Scott (American football coach)|Chad Scott]] (interim, bowl)
+|-
+| [[Sam Houston Bearkats football|Sam Houston]] || [[K. C. Keeler]] || December 1, 2024 || Hired by Temple<ref name="Keeler">{{Cite news |last=Low |first=Chris |date=2024-12-01 |title=Temple hires K.C. Keeler to be Owls' new head coach |url=https://www.espn.com/college-football/story/_/id/42724137/temple-hires-kc-keeler-owls-new-head-coach |access-date=2024-12-01 |work=ESPN |language=en}}</ref> || [[Brad Cornelsen]] (interim, bowl) 
+|-
+| [[Ohio Bobcats football|Ohio]]
+| [[Tim Albin]]
+| December 7, 2024
+| Hired by Charlotte<ref>{{Cite web |date=2024-12-18 |title=Brian Smith Named Ohio Football Head Coach |url=https://ohiobobcats.com/news/2024/12/18/brian-smith-named-ohio-football-head-coach.aspx |access-date=2024-12-18 |website=Ohio University |language=en}}</ref>
+| [[Brian Smith (long snapper)|Brian Smith]] (initially interim; named permanent on December 18)<ref>{{cite press release|url=https://ohiobobcats.com/news/2024/12/18/brian-smith-named-ohio-football-head-coach.aspx|title=Brian Smith Named Ohio Football Head Coach|publisher=Ohio Bobcats|date=December 18, 2024|access-date=December 18, 2024}}</ref>
+|-
+| [[Marshall Thundering Herd football|Marshall]]
+| [[Charles Huff (American football coach)|Charles Huff]]
+| December 8, 2024
+| Hired by Southern Miss<ref>{{cite press release|title=Charles Huff Named 23rd Head Football Coach |url=https://southernmiss.com/news/2024/12/8/charles-huff-named-23rd-head-football-coach |publisher=Southern Miss Golden Eagles |access-date=December 10, 2024 |date=December 8, 2024 }}</ref>
+| [[Telly Lockette]] (interim, bowl)
+|-
+| [[UNLV Rebels football|UNLV]]
+| [[Barry Odom]]
+| December 8, 2024
+| Hired by Purdue<ref name="Odom">{{cite press release|url=https://purduesports.com/news/2024/12/8/football-barry-odom-named-head-coach-of-the-purdue-boilermakers|title=Barry Odom Named Head Coach of the Purdue Boilermakers|publisher=Purdue Boilermakers|date=December 8, 2024|access-date=December 8, 2024}}</ref>
+| [[Del Alexander]] (interim, bowl)
+|-
+| [[Jacksonville State Gamecocks football|Jacksonville State]]
+| [[Rich Rodriguez]]
+| December 12, 2024
+| Hired by West Virginia<ref name=Rodriguez>{{cite web|url=https://wvusports.com/news/2024/12/12/rich-rodriguez-named-west-virginias-36th-football-coach.aspx|title=Rich Rodriguez Named West Virginia’s 36th Football Coach|first1=|last1=|first2=|last2=|first3=|last3=|date=December 12, 2024|accessdate=December 12, 2024|website=wvusports.com|publisher=}}</ref>
+| [[Rod Smith (American football coach)|Rod Smith]] (interim, bowl)
+|-
+| [[Washington State Cougars football|Washington State]]
+| [[Jake Dickert]]
+| December 18, 2024
+| Hired by Wake Forest<ref name="athletic20241218">{{Cite news |last=Feldman |first=Bruce |last2=Russo |first2=Ralph D. |date=2024-12-18 |title=Wake Forest hires Jake Dickert as coach after Dave Clawson’s unexpected exit |url=https://www.nytimes.com/athletic/6003493/2024/12/18/jake-dickert-wake-forest-hiring/ |access-date=2024-12-18 |work=[[The Athletic]] |language=en-US |issn=0362-4331}}</ref>
+| [[Pete Kaligis]] (interim, bowl)
+|}
+
+===End of season===
+The list includes coaching changes announced during the season that did not take effect until the end of the season.
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+! Previous position
+|-
+| [[Central Michigan Chippewas football|Central Michigan]] || [[Jim McElwain]] || November 20, 2024 || Retired<ref>{{Cite news |last=Dodd |first=Dennis |date=2024-11-20 |title=Jim McElwain retires: Central Michigan coach's 40-year career included stops at Florida, Colorado State |url=https://www.cbssports.com/college-football/news/jim-mcelwain-retires-central-michigan-coachs-40-year-career-included-stops-at-florida-colorado-state/ |access-date=2024-11-20 |work=[[CBS Sports]] |language=en}}</ref> || [[Matt Drinkall]]<ref>{{cite press release|url=https://cmuchippewas.com/news/2024/12/9/matt-drinkall-named-central-michigan-head-football-coach|title=Matt Drinkall Named Central Michigan Head Football Coach|publisher=Central Michigan Chippewas|first=Greg|last=Hotchkiss|date=December 9, 2024|access-date=December 9, 2024}}</ref> || [[Army Black Knights football|Army]] offensive line coach
+|-
+| [[Rice Owls football|Rice]] || [[Pete Alamar]] (interim) || November 26, 2024 || Permanent replacement || [[Scott Abell]]<ref>{{cite press release|url=https://riceowls.com/news/2024/11/26/abell-named-owls-new-head-football-coach|title=Abell Named Owls’ New Head Football Coach|publisher=Rice University Athletics|date=November 26, 2024|access-date=November 26, 2024}}</ref> || [[Davidson Wildcats football|Davidson]] head coach
+|-
+| [[UCF Knights football|UCF]] || [[Gus Malzahn]] || November 30, 2024 || Hired as offensive coordinator by [[Florida State Seminoles football|Florida State]]<ref>{{Cite news |last=Thamel |first=Pete |date=2024-11-30 |title=Sources: UCF's Malzahn to helm FSU's offense |url=https://www.espn.com/college-football/story/_/id/42700592/sources-ucf-gus-malzahn-joining-fsu-offensive-coordinator |access-date=2024-11-30 |work=[[ESPN.com]] |language=en}}</ref> || [[Scott Frost]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42840158/sources-ucf-set-bring-back-scott-frost-football-coach|title=Scott Frost returns as UCF head football coach on 5-year deal|website=[[ESPN]]|first=Max|last=Olson|date=December 7, 2024|access-date=December 7, 2024}}</ref> || [[Los Angeles Rams]] senior analyst
+|-
+| [[Purdue Boilermakers football|Purdue]] || [[Ryan Walters (American football)|Ryan Walters]] || December 1, 2024 || Fired<ref>{{cite web|url=https://www.cbssports.com/college-football/news/purdue-fires-ryan-walters-boilermakers-oust-coach-after-dismal-1-11-record-in-2024-season/|title=Purdue fires Ryan Walters: Boilermakers oust coach after dismal 1-11 record in 2024 season|first=Tom|last=Fornelli|date=December 1, 2024|accessdate=December 1, 2024|website=cbssports.com|publisher=[[CBS Sports]]}}</ref> || [[Barry Odom]]<ref name="Odom" /> || [[UNLV Rebels football|UNLV]] head coach
+|-
+| [[FIU Panthers football|FIU]] || [[Mike MacIntyre]] || December 1, 2024 || Fired<ref>{{Cite news |last=Peery |first=Wade |date=2024-12-01 |title=FIU fires head football coach Mike MacIntyre |url=https://www.on3.com/news/fiu-fires-head-football-coach-mike-macintyre/ |access-date=2024-12-01 |work=On3 |language=en}}</ref> || [[Willie Simmons (American football)|Willie Simmons]]<ref>{{cite web|url=https://www.miamiherald.com/sports/college/conference-usa/florida-international-university/article296727229.html|title=FIU football hires former FAMU coach Willie Simmons for vacant head coaching job|first=Walter|last=Villa|date=December 7, 2024|accessdate=December 7, 2024|website=miamiherald.com|publisher=[[Miami Herald]]}}</ref> || [[Duke Blue Devils football|Duke]] running backs coach
+|-
+| [[Kennesaw State Owls football|Kennesaw State]] || [[Chandler Burks]] (interim) || December 1, 2024 || Permanent replacement || [[Jerry Mack]]<ref>{{cite web|url=https://ksuowls.com/news/2024/12/1/mack-named-kennesaw-state-football-head-coach.aspx|title=Mack Named Kennesaw State Football Head Coach|date=December 1, 2024|accessdate=December 1, 2024|website=ksuowls.com|publisher=Kennesaw State University Athletics}}</ref> || [[Jacksonville Jaguars]] running backs coach
+|-
+| [[Temple Owls football|Temple]] || [[Everett Withers]] (interim) || December 1, 2024 || Permanent replacement || [[K. C. Keeler]]<ref name="Keeler" /> || [[Sam Houston Bearkats football|Sam Houston]] head coach
+|-
+| [[Appalachian State Mountaineers football|Appalachian State]] || [[Shawn Clark]] || December 2, 2024 || Fired<ref>{{Cite news|last=Gillenwater|first=Sam|date=2024-12-02|title=Appalachian State fires Shawn Clark|url=https://www.on3.com/college/appalachian-state-mountaineers/news/appalachian-state-fires-head-coach-shawn-clark/|access-date=2024-12-02|work=[[On3]]|language=en}}</ref> || [[Dowell Loggains]]<ref>{{cite press release|url=https://appstatesports.com/news/2024/12/7/loggains-tabbed-as-app-state-football-head-coach.aspx|title=Loggains Tabbed as App State Football Head Coach|publisher=Appalachian State Mountaineers|date=December 7, 2024|access-date=December 7, 2024}}</ref>|| [[South Carolina Gamecocks football|South Carolina]] offensive coordinator and quarterbacks coach
+|-
+| [[Florida Atlantic Owls football|Florida Atlantic]] || [[Chad Lunsford]] (interim) || December 2, 2024 || Permanent replacement|| [[Zach Kittley]]<ref>{{Cite news |last=Feldman |first=Bruce |date=2024-12-02 |title=Florida Atlantic hiring Texas Tech OC Zach Kittley to replace Tom Herman as coach|url=https://www.nytimes.com/athletic/5964064/2024/12/02/zach-kittley-florida-atlantic-football-coach/ |access-date=2024-12-02 |work=[[The Athletic]]}}</ref> || [[Texas Tech Red Raiders football|Texas Tech]] offensive coordinator and quarterbacks coach 
+|-
+| [[Ball State Cardinals football|Ball State]] || [[Colin Johnson (American football)|Colin Johnson]] (interim) || December 4, 2024 || Permanent replacement || [[Mike Uremovich]]<ref>{{Cite news |date=2024-12-04 |title=Mike Uremovich Named 19th Head Coach in Ball State Football History |url=https://getsomemaction.com/news/2024/12/4/mike-uremovich-named-19th-head-coach-in-ball-state-football-history.aspx |access-date=2024-12-04 |website=getsomemaction.com}}</ref> || [[Butler Bulldogs football|Butler]] head coach
+|-
+| [[UMass Minutemen football|UMass]] || [[Shane Montgomery]] (interim) || December 4, 2024 || Permanent replacement || [[Joe Harasymiak]]<ref>{{Cite news |last=Vannini |first=Chris |date=2024-12-04 |title=UMass hires Rutgers DC Joe Harasymiak as head coach|url=https://www.nytimes.com/athletic/5969140/2024/12/04/umass-football-joe-harasmyiak-head-coach/ |access-date=2024-12-04 |work=[[The Athletic]] |language=en-US |issn=0362-4331}}</ref> || [[Rutgers Scarlet Knights football|Rutgers]] defensive coordinator
+|-
+| [[Fresno State Bulldogs football|Fresno State]]
+| [[Tim Skipper (American football)|Tim Skipper]] (interim)
+| December 4, 2024
+| Permanent replacement 
+| [[Matt Entz]]<ref>{{cite press release|url=https://gobulldogs.com/news/2024/12/4/matt-entz-named-head-coach-of-fresno-state-football|title=Matt Entz named head coach of Fresno State Football|publisher=Fresno State Bulldogs|first=Savannah|last=Stoeckle|date=December 4, 2024|access-date=December 4, 2024}}</ref>
+| [[USC Trojans football|USC]] associate head coach and linebackers coach
+|-
+| [[Utah State Aggies football|Utah State]]
+| [[Nate Dreiling]] (interim)
+| December 6, 2024
+| Permanent replacement
+| [[Bronco Mendenhall]]<ref name="Mendenhall">{{cite web|url=https://www.espn.com/college-football/story/_/id/42807372/sources-mendenhall-set-leave-new-mexico-utah-state|title=Bronco Mendenhall hired by Utah State after year at New Mexico|date=December 6, 2024|accessdate=December 6, 2024|website=espn.com|publisher=ESPN}}</ref>
+| [[New Mexico Lobos football|New Mexico]] head coach
+|-
+| [[New Mexico Lobos football|New Mexico]]
+| [[Bronco Mendenhall]]
+| December 6, 2024
+| Hired by Utah State<ref name="Mendenhall" />
+| [[Jason Eck]]<ref>{{cite press release|title=Jason Eck Named 34th Head Football Coach|url=https://golobos.com/news/2024/12/14/jason-eck-named-34th-head-football-coach/|publisher=New Mexico Lobos|first=Frank|last=Mercogliano|date=December 14, 2024|access-date=December 14, 2024}}</ref>
+| [[Idaho Vandals football|Idaho]] head coach
+|-
+| [[Charlotte 49ers football|Charlotte]] 
+| [[Tim Brewster]] (interim)
+| December 7, 2024
+| Permanent replacement
+| [[Tim Albin]]<ref name="Albin">{{cite press release|url=https://charlotte49ers.com/news/2024/12/8/albin-named-charlotte-head-football-coach.aspx|title=Albin Named Charlotte Head Football Coach|date=December 7, 2024|accessdate=December 7, 2024|website=charlotte49ers.com|publisher=Charlotte 49ers}}</ref>
+| [[Ohio Bobcats football|Ohio]] head coach
+|-
+| [[Southern Miss Golden Eagles football|Southern Miss]]
+| [[Reed Stringer]] (interim)
+| December 8, 2024
+| Permanent replacement
+| [[Charles Huff (American football coach)|Charles Huff]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42851886/sources-last-place-southern-miss-targets-champ-marshall-coach|title=Last-place Southern Miss hires Marshall coach Charles Huff|first=Pete|last=Thamel|date=December 8, 2024|accessdate=December 8, 2024|website=espn.com|publisher=ESPN}}</ref>
+| [[Marshall Thundering Herd football|Marshall]] head coach
+|-
+| [[Marshall Thundering Herd football|Marshall]]
+| [[Telly Lockette]] (interim/bowl)
+| December 8, 2024
+| Permanent replacement
+| [[Tony Gibson (American football)|Tony Gibson]]<ref>{{cite press release|url=https://herdzone.com/news/2024/12/8/general-tony-gibson-named-as-marshalls-32nd-head-football-coach|title=Tony Gibson Named As Marshall’s 32nd Head Football Coach|publisher=Marshall Thundering Herd|date=December 8, 2024|access-date=December 8, 2024}}</ref>
+| [[NC State Wolfpack football|NC State]] defensive coordinator and linebackers coach
+|-
+| [[Tulsa Golden Hurricane football|Tulsa]]
+| [[Ryan Switzer]] (interim)
+| December 8, 2024
+| Permanent replacement
+| [[Tre Lamb]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42861981/tulsa-hires-tre-lamb-next-head-football-coach|title=Tulsa names East Tennessee State's Tre Lamb next football coach|website=[[ESPN]]|first=Pete|last=Thamel|date=December 8, 2024|access-date=December 8, 2024}}</ref>
+| [[East Tennessee State Buccaneers football|East Tennessee State]] head coach
+|-
+| [[North Carolina Tar Heels football|North Carolina]]
+| [[Freddie Kitchens]] (interim/bowl)
+| December 11, 2024
+| Permanent replacement
+| [[Bill Belichick]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/42917765/sources-bill-belichick-finalizing-deal-unc-coach|title=Bill Belichick reaches 5-year deal to coach North Carolina|first1=Pete|last1=Thamel|first2=Adam|last2=Schefter|first3=Chris|last3=Low|date=December 11, 2024|accessdate=December 11, 2024|website=espn.com|publisher=ESPN}}</ref>
+| [[New England Patriots]] head coach and de facto general manager
+|-
+| [[West Virginia Mountaineers football|West Virginia]]
+| [[Chad Scott (American football coach)|Chad Scott]] (interim/bowl)
+| December 12, 2024
+| Permanent replacement
+| [[Rich Rodriguez]]<ref name=Rodriguez/>
+| [[Jacksonville State Gamecocks football|Jacksonville State]] head coach
+|-
+| [[UNLV Rebels football|UNLV]]
+| [[Del Alexander]] (interim/bowl)
+| December 12, 2024
+| Permanent replacement
+| [[Dan Mullen]]<ref>{{cite press release|url=https://unlvrebels.com/news/2024/12/12/unlv-names-dan-mullen-head-football-coach.aspx|title=UNLV Names Dan Mullen Head Football Coach|publisher=UNLV Rebels|date=December 12, 2024|access-date=December 12, 2024}}</ref>
+| [[Florida Gators football|Florida]] head coach 
+|-
+| [[Wake Forest Demon Deacons football|Wake Forest]]
+| [[Dave Clawson]]
+| December 16, 2024
+| Resigned<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/43008306/sources-wake-forest-dave-clawson-stepping-coach|title=Wake Forest's Dave Clawson resigns as football coach|first=Pete|last=Thamel|date=December 16, 2024|accessdate=December 16, 2024|website=espn.com|publisher=ESPN}}</ref>
+| [[Jake Dickert]]<ref name="athletic20241218" />
+| [[Washington State Cougars football|Washington State]] head coach
+|-
+| [[Sam Houston Bearkats football|Sam Houston]]
+| [[Brad Cornelsen]] (interim/bowl)
+| December 18, 2024
+| Permanent replacement 
+| [[Phil Longo]]<ref>{{cite press release|url=https://gobearkats.com/news/2024/12/18/football-longo-hired-as-bearkat-head-coach.aspx|title=Longo hired as Bearkat head coach|publisher=Sam Houston Bearkats|date=December 18, 2024|access-date=December 18, 2024}}</ref>
+| [[Wisconsin Badgers football|Wisconsin]] offensive coordinator and quarterbacks coach
+|-
+| [[Jacksonville State Gamecocks football|Jacksonville State]]
+| [[Rod Smith (American football coach)|Rod Smith]] (interim/bowl)
+| December 20, 2024
+| Permanent replacement
+| [[Charles Kelly (American football)|Charles Kelly]]<ref>{{cite press release|url=https://jaxstatesports.com/news/2024/12/21/jax-state-names-charles-kelly-as-head-football-coach.aspx|title=Jax State Names Charles Kelly as Head Football Coach|date=December 21, 2024|accessdate=December 21, 2024|website=jaxstatesports.com|publisher=Jacksonville State Gamecocks}}</ref>
+| [[Auburn Tigers football|Auburn]] co-defensive coordinator and safeties coach
+|-
+| [[Washington State Cougars football|Washington State]]
+| [[Pete Kaligis]] (interim, bowl)
+| December 28, 2024
+| Permanent replacement
+| [[Jimmy Rogers (American football coach)|Jimmy Rogers]]<ref>{{cite press release|title=Jimmy Rogers Named Washington State Football Head Coach|url=https://wsucougars.com/news/2024/12/28/jimmy-rogers-named-washington-state-football-head-coach.aspx|publisher=Washington State Cougars|date=December 28, 2024|access-date=December 28, 2024}}</ref>
+| [[South Dakota State Jackrabbits football|South Dakota State]] head coach
+|-
+| [[Bowling Green Falcons football|Bowling Green]]
+| [[Scot Loeffler]]
+| February 28, 2025
+| Hired as QB coach by [[Philadelphia Eagles]]<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/44053182/bowling-green-head-coach-scot-loeffler-takes-qb-job-eagles|title=Bowling Green head coach Scot Loeffler takes QB job with Eagles|website=ESPN.com|first=Adam|last=Rittennerg|date=February 28, 2025|access-date=February 28, 2025}}</ref>
+|[[Eddie George]]<ref>{{cite web|url=https://www.cbssports.com/college-football/news/bowling-green-hires-eddie-george-ohio-state-legend-agrees-to-lead-falcons-take-next-step-in-coaching-career/|title=Bowling Green hires Eddie George: Ohio State legend agrees to lead Falcons, take next step in coaching career|first=Will|last=Backus|date=March 9, 2025|accessdate=March 9, 2025|website=cbssports.com|publisher=[[CBS Sports]]}}</ref>
+| [[Tennessee State Tigers football|Tennessee State]] head coach
+|-
+| [[Stanford Cardinal football|Stanford]]
+| [[Troy Taylor (American football)|Troy Taylor]]
+| March 25, 2025
+| Fired<ref>{{Cite news |last=Kamrani |first=Christopher |last2=Mandel |first2=Stewart |date=2025-03-25 |title=Stanford fires football coach Troy Taylor following investigations into bullying behavior |url=https://www.nytimes.com/athletic/6219705/2025/03/25/stanford-fires-troy-taylor-andrew-luck/ |access-date=2025-03-25 |work=[[The Athletic]] |language=en-US |issn=0362-4331}}</ref>
+| [[Frank Reich]] (interim)
+| [[Carolina Panthers]] head coach
+|-
+| [[Kent State Golden Flashes football|Kent State]]
+| [[Kenni Burns]]
+| April 11, 2025
+| Fired<ref>{{cite web|url=https://www.cbssports.com/college-football/news/kent-state-fires-kenni-burns-after-placing-coach-on-administrative-leave-will-run-with-interim-boss-for-2025/|title=Kent State fires Kenni Burns after placing coach on administrative leave, will run with interim boss for 2025|website=cbssports.com|first=Will|last=Backus|date=April 11, 2025|access-date=April 11, 2025}}</ref>
+| [[Mark Carney (American football)|Mark Carney]] (initially interim; named permanent on October 30)<ref>{{cite press release|url=https://kentstatesports.com/news/2025/10/30/kent-state-removes-interim-tag-names-mark-carney-as-24th-head-football-coach|title=Kent State Removes Interim Tag, Names Mark Carney as 24th Head Football Coach|publisher=Kent State Golden Flashes|date=October 30, 2025|access-date=October 30, 2025}}</ref>
+| Kent State offensive coordinator
+|}

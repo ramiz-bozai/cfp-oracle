@@ -1,0 +1,274 @@
+==Coaching changes==
+
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2022, and will include any changes announced after a team's last regularly scheduled game but before its bowl game. For coaching changes that occurred earlier in 2022, see [[2021 NCAA Division I FBS football season#End of season|2021 NCAA Division I FBS end-of-season coaching changes]].
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+|-
+| [[UAB Blazers football|UAB]]
+| {{sortname|Bill|Clark|dab=American football}}
+| June 24, 2022
+| Retired (effective August 1)<ref>{{cite web|url=https://www.cbssports.com/college-football/news/bill-clark-retires-uab-coach-who-guided-blazers-through-football-reinstatement-steps-down-for-health-reasons/|first=Barrett|last=Sallee|title=Bill Clark retires: UAB coach who guided Blazers through football reinstatement steps down for health reasons|website=CBSSports.com|date=June 24, 2022|access-date=June 24, 2022}}</ref>
+| {{sortname|Bryant|Vincent}} (interim, bowl)
+|-
+| [[Nebraska Cornhuskers football|Nebraska]]
+| {{sortname|Scott|Frost}}
+| September 11, 2022
+| Fired<ref>{{Cite web |title=Statement From Nebraska Director of Athletics Trev Alberts |url=https://huskers.com/news/2022/09/11/statement-from-director-of-athletics-trev-alberts |access-date=September 11, 2022 |website=University of Nebraska |language=en}}</ref>
+| {{sortname|Mickey|Joseph}} (interim)
+|-
+| [[Arizona State Sun Devils football|Arizona State]]
+| {{sortname|Herm|Edwards}}
+| September 18, 2022
+| Fired<ref>{{Cite news |last=Gardner |first=Michelle |date=September 18, 2022 |title=Herm Edwards out as Arizona State Sun Devils football coach |language=en-US |work=[[Arizona Republic]] |url=https://www.azcentral.com/story/sports/college/asu/2022/09/18/herm-edwards-out-arizona-state-sun-devils-football-coach/10420580002/ |access-date=September 18, 2022}}</ref>
+| {{sortname|Shaun|Aguano}} (interim)
+|-
+| [[Georgia Tech Yellow Jackets football|Georgia Tech]]
+| {{sortname|Geoff|Collins|dab=American football}}
+| September 25, 2022
+| Fired<ref>{{Cite news |last=Patterson |first=Chip |date=September 25, 2022 |title= Georgia Tech fires Geoff Collins after 1-3 start to fourth season with Yellow Jackets AD reportedly under fire |language=en-US |work=CBS Sports |url= https://www.cbssports.com/college-football/news/georgia-tech-fires-geoff-collins-after-1-3-start-to-fourth-season-with-yellow-jackets-ad-reportedly-under-fire/ |access-date=September 18, 2022}}</ref>
+| {{sortname|Brent|Key}} (named on November 30)
+|-
+| [[Colorado Buffaloes football|Colorado]]
+| {{sortname|Karl|Dorrell}}
+| October 2, 2022
+| Fired<ref>{{cite press release|url=https://cubuffs.com/news/2022/10/2/dorrell-dismissed-as-head-football-coach-at-colorado.aspx |title=Dorrell Dismissed as Head Football Coach at Colorado |publisher=Colorado Buffaloes |date=October 2, 2022 |access-date=October 2, 2022}}</ref>
+| {{sortname|Mike|Sanford Jr.|Mike Sanford Jr.}} (interim)
+|-
+| [[Wisconsin Badgers football|Wisconsin]]
+| {{sortname|Paul|Chryst}}
+| October 2, 2022
+| Fired<ref>{{cite press release|last=Rittenberg |first=Adam |url=https://www.espn.com/college-football/story/_/id/34714751/wisconsin-fires-football-coach-paul-chryst-sources-say |title=Wisconsin fires football coach Paul Chryst, names defensive coordinator Jim Leonhard interim coach |work=ESPN.com |date=October 2, 2022 |access-date=October 3, 2022}}</ref>
+| {{sortname|Jim|Leonhard}} (interim, bowl)
+|-
+| [[Charlotte 49ers football|Charlotte]]
+| {{sortname|Will|Healy}}
+| October 23, 2022
+| Fired<ref>{{Cite news |last=Bailey |first=Hunter |date=October 23, 2022 |title=Charlotte 49ers head football coach Will Healy fired as team languishes in FBS cellar |work=[[Charlotte Observer]] |url=https://www.charlotteobserver.com/sports/college/charlotte-49ers/article267747667.html |access-date=October 23, 2022}}</ref>
+| {{sortname|Peter|Rossomando}} (interim)
+|-
+| [[Auburn Tigers football|Auburn]]
+| {{sortname|Bryan|Harsin}}
+| October 31, 2022
+| Fired<ref>{{Cite news |last=Green |first=Tom |date=October 31, 2022 |title=Bryan Harsin fired as Auburn coach after 21 games, losing record |language=en |work=AL.com |url=https://www.al.com/auburnfootball/2022/10/bryan-harsin-fired-as-auburn-coach-after-21-games.html |access-date=October 31, 2022}}</ref>
+| {{sortname|Cadillac|Williams}} (interim)
+|-
+| [[South Florida Bulls football|South Florida]]
+| {{sortname|Jeff|Scott}}
+| November 6, 2022
+| Fired<ref>{{Cite web |date=November 6, 2022 |title=University of South Florida Makes Leadership Changes In Football Program |url=https://gousfbulls.com/news/2022/11/6/university-of-south-florida-makes-leadership-changes-in-football-program.aspx |access-date=November 6, 2022 |website=USF Athletics |language=en}}</ref>
+| {{sortname|Daniel|Da Prato}} (interim)
+|-
+| [[Cincinnati Bearcats football|Cincinnati]]
+| {{sortname|Luke|Fickell}}
+| November 27, 2022
+| Hired as head coach by Wisconsin
+| {{sortname|Kerry|Coombs}} (interim, bowl)
+|-
+| [[Liberty Flames football|Liberty]]
+| {{sortname|Hugh|Freeze}}
+| November 28, 2022
+| Hired as head coach by Auburn
+| {{sortname|Josh|Aldridge}} (interim, bowl)
+|-
+| [[Coastal Carolina Chanticleers football|Coastal Carolina]]
+| {{sortname|Jamey|Chadwell}}
+| December 4, 2022
+| Hired as head coach by Liberty
+| {{sortname|Chad|Staggs}} (interim, bowl)
+|-
+| [[North Texas Mean Green football|North Texas]]
+| {{sortname|Seth|Littrell}}
+| December 4, 2022
+| Fired<ref>{{Cite news |last=Cruz |first=Alex |date=December 4, 2022 |title=North Texas fires football coach Seth Littrell after seven seasons |language=en-US |work=[[WFAA]] |url=https://www.wfaa.com/article/sports/college/north-texas-unt-fires-football-coach-seth-littrell-after-seven-seasons/287-08bdd444-b62d-49a8-a3ba-149f7b00795a |access-date=2022-12-04}}</ref>
+| {{sortname|Phil|Bennett|dab=American football}} (interim, bowl)
+|-
+| [[Louisville Cardinals football|Louisville]]
+| {{sortname|Scott|Satterfield}}
+| December 5, 2022
+| Hired as head coach by Cincinnati
+| {{sortname|Deion|Branch}} (interim, bowl)
+|-
+| [[Purdue Boilermakers football|Purdue]]
+| {{sortname|Jeff|Brohm}}
+| December 7, 2022
+| Hired as head coach by Louisville
+| {{sortname|Brian|Brohm}} (interim, bowl)
+|-
+| [[Mississippi State Bulldogs football|Mississippi State]]
+| {{sortname|Mike|Leach|dab=American football coach}}
+| December 12, 2022
+| Died<ref>{{Cite news|url=https://www.washingtonpost.com/sports/2022/12/13/mike-leach-dies/|title=Mississippi State football coach Mike Leach dies at 61|newspaper=[[The Washington Post]]|access-date=2022-12-13|date=December 13, 2022|author1=Smith, Harrison|author2=Boren, Cindy}}</ref>
+| {{sortname|Zach|Arnett}} (named on December 14)
+|}
+
+===End of season===
+This list includes coaching changes announced during the season that did not take effect until the end of the season.
+{|class="wikitable sortable"
+|-
+! School
+! Outgoing coach
+! Date
+! Reason
+! Replacement
+! Previous position
+|-
+| [[Charlotte 49ers football|Charlotte]]
+| {{sortname|Peter|Rossomando}} (interim)
+| November 15, 2022
+| Permanent replacement
+| {{sortname|Biff|Poggi}}
+| [[Michigan Wolverines football|Michigan]] associate head coach (2020–22)
+|-
+| [[Nebraska Cornhuskers football|Nebraska]]
+| {{sortname|Mickey|Joseph}} (interim)
+| November 25, 2022
+| Permanent replacement
+| {{sortname|Matt|Rhule}}
+| [[Carolina Panthers]] head coach (2020–22)
+|-
+| [[Arizona State Sun Devils football|Arizona State]]
+| {{sortname|Shaun|Aguano}} (interim)
+| November 26, 2022
+| Permanent replacement
+| {{sortname|Kenny|Dillingham}}
+| [[Oregon Ducks football|Oregon]] offensive coordinator and quarterbacks coach (2022)
+|-
+| [[Florida Atlantic Owls football|Florida Atlantic]]
+| {{sortname|Willie|Taggart}}
+| November 26, 2022
+| Fired<ref>{{Cite web |last1=Rittenberg |first1=Adam |last2=Low |first2=Chris |date=November 27, 2022 |title=Florida Atlantic fires Taggart after three seasons |url=https://www.espn.com/college-football/story/_/id/35117207/florida-atlantic-fires-willie-taggart-3-seasons |access-date=November 27, 2022 |website=ESPN.com |language=en}}</ref>
+| {{sortname|Tom|Herman}}
+| [[Texas Longhorns football|Texas]] head coach (2017–20)
+|-
+| [[Stanford Cardinal football|Stanford]]
+| {{sortname|David|Shaw|dab=American football}}
+| November 27, 2022
+| Resigned<ref>{{cite news|url=https://gostanford.com/news/2022/11/27/david-shaw-steps-down-as-stanford-head-football-coach.aspx|title=David Shaw Steps Down as Stanford Head Football Coach|publisher=[[Stanford Cardinal]]|date=November 27, 2022}}</ref>
+| [[Troy Taylor (American football)|Troy Taylor]]
+| [[Sacramento State Hornets football|Sacramento State]] head coach (2019–22)
+|-
+| [[Wisconsin Badgers football|Wisconsin]]
+| {{sortname|Jim|Leonhard}} (interim)
+|November 27, 2022
+|Permanent replacement
+| {{sortname|Luke|Fickell}}
+| [[Cincinnati Bearcats football|Cincinnati]] head coach (2017–22)
+|-
+| [[Tulsa Golden Hurricane football|Tulsa]]
+| {{sortname|Philip|Montgomery}}
+|November 27, 2022
+| Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/35124718/tulsa-fires-coach-philip-montgomery-8-seasons-sources-confirm|title=Tulsa fires coach Philip Montgomery after 8 seasons|date=November 27, 2022|access-date=November 27, 2022|website=[[ESPN]]|publisher=ESPN}}</ref>
+| {{sortname|Kevin|Wilson|dab=American football}}
+| [[Ohio State Buckeyes football|Ohio State]] offensive coordinator (2017–22)
+|-
+| [[Texas State Bobcats football|Texas State]]
+| {{sortname|Jake|Spavital}}
+|November 27, 2022
+|Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/35121610/sources-texas-state-fires-jake-spavital-4-seasons|title=Texas State fires football coach Jake Spavital after 4 years|first=Adam|last=Rittenburg|date=November 27, 2022|access-date=November 27, 2022|website=[[ESPN]]|publisher=ESPN}}</ref>
+| {{sortname|G. J.|Kinne}}
+| [[Incarnate Word Cardinals football|Incarnate Word]] head coach (2022)
+|-
+| [[Western Michigan Broncos football|Western Michigan]]
+| {{sortname|Tim|Lester|dab=American football coach}}
+|November 28, 2022
+|Fired<ref>{{Cite news |last=Vannini |first=Chris |date=November 28, 2022 |title=WMU fires HC Lester after 6 seasons |language=en |work=[[The Athletic]] |url=https://www.nytimes.com/athletic/3944488/2022/11/28/western-michigan-tim-lester-fired/ |access-date=November 28, 2022}}</ref>
+| {{sortname|Lance|Taylor|dab=American football}}
+| [[Louisville Cardinals football|Louisville]] offensive coordinator (2022)
+|-
+| [[UNLV Rebels football|UNLV]]
+| {{sortname|Marcus|Arroyo}}
+| November 28, 2022
+|Fired<ref>{{Cite news |last=Yamashita |first=Andy |date=November 28, 2022  |title=UNLV athletic director discusses Arroyo dismissal...|language=en |work=[[Las Vegas Review-Journal]] |url=https://www.reviewjournal.com/sports/unlv/unlv-football/unlv-athletic-director-discusses-arroyo-dismissal-watch-live-2683863/|access-date=November 28, 2022}}</ref>
+| {{sortname|Barry|Odom}}
+| [[Arkansas Razorbacks football|Arkansas]] defensive coordinator (2020–2022)
+|-
+| [[Auburn Tigers football|Auburn]]
+| {{sortname|Cadillac|Williams}} (interim)
+|November 28, 2022
+|Permanent replacement
+| {{sortname|Hugh|Freeze}}
+| [[Liberty Flames football|Liberty]] head coach (2019–22)
+|-
+| [[UAB Blazers football|UAB]]
+| {{sortname|Bryant|Vincent}} (interim)
+| November 30, 2022
+| Permanent replacement
+| {{sortname|Trent|Dilfer}}
+| [[Lipscomb Academy]] head coach (2019–22)
+|-
+| [[Colorado Buffaloes football|Colorado]]
+| {{sortname|Mike|Sanford Jr.}} (interim)
+| December 3, 2022
+| Permanent replacement
+| {{sortname|Deion|Sanders}}
+| [[Jackson State Tigers football|Jackson State]] head coach (2020–22)
+|-
+| [[South Florida Bulls football|South Florida]]
+| {{sortname|Daniel|Da Prato}} (interim)
+| December 3, 2022
+| Permanent replacement
+| {{sortname|Alex|Golesh}}
+| [[Tennessee Volunteers football|Tennessee]] offensive coordinator (2021–22)
+|-
+| [[Liberty Flames football|Liberty]]
+| {{sortname|Josh|Aldridge}} (interim, bowl)
+| December 4, 2022
+| Permanent replacement
+| {{sortname|Jamey|Chadwell}}
+| [[Coastal Carolina Chanticleers football|Coastal Carolina]] head coach (2019–22)
+|-
+| [[Coastal Carolina Chanticleers football|Coastal Carolina]]
+| {{sortname|Chad|Staggs}} (interim, bowl)
+| December 4, 2022
+| Permanent replacement
+| {{sortname|Tim|Beck|dab=American football, born 1966}}
+| [[NC State Wolfpack football|NC State]] offensive coordinator (2020–22)
+|-
+| [[Cincinnati Bearcats football|Cincinnati]]
+| {{sortname|Kerry|Coombs}} (interim, bowl)
+| December 5, 2022
+| Permanent replacement
+| {{sortname|Scott|Satterfield}}
+| [[Louisville Cardinals football|Louisville]] head coach (2019–22)
+|-
+| [[Kent State Golden Flashes football|Kent State]]
+| {{sortname|Sean|Lewis|dab=American football}}
+| December 5, 2022
+| Hired as offensive coordinator by Colorado<ref>{{Cite news |last=Fortuna |first=Matt |date=2022-12-05 |title=Colorado adds Kent State coach Sean Lewis as OC |language=en |work=[[The Athletic]] |url=https://www.nytimes.com/athletic/3973252/2022/12/05/colorado-kent-state-sean-lewis/ |access-date=2022-12-05}}</ref>
+| {{sortname|Kenni|Burns}}
+| [[Minnesota Golden Gophers football|Minnesota]] RB coach and associate head coach (2017–2022)
+|-
+| [[Louisville Cardinals football|Louisville]]
+| {{sortname|Deion|Branch}} (interim, bowl)
+| December 7, 2022
+| Permanent replacement
+| {{sortname|Jeff|Brohm}}
+| [[Purdue Boilermakers football|Purdue]] head coach (2017–22)
+|-
+| [[Navy Midshipmen football|Navy]]
+| {{sortname|Ken|Niumatalolo}}
+| December 11, 2022
+| Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/35232562/ken-niumatalolo-navy-football-coach|title=Ken Niumatalolo out as Navy football coach|website=ESPN.com|first=Blake|last=Baumgartner|date=December 11, 2022|access-date=December 11, 2022}}</ref>
+| {{sortname|Brian|Newberry|Brian Newberry (American football)}}
+| [[Navy Midshipmen football|Navy]] defensive coordinator (2019–22)
+|-
+| [[Purdue Boilermakers football|Purdue]]
+| {{sortname|Brian|Brohm}} (interim, bowl)
+| December 13, 2022
+| Permanent replacement
+| {{sortname|Ryan|Walters|Ryan Walters (American football)}}
+| [[Illinois Fighting Illini football|Illinois]] defensive coordinator (2021–22)
+|-
+| [[North Texas Mean Green football|North Texas]]
+| {{sortname|Phil|Bennett|Phil Bennett (American football)}} (interim, bowl)
+| December 13, 2022
+| Permanent replacement<ref>{{Cite news |last=Barnett |first=Zach |date=December 13, 2022 |title=Eric Morris to be head coach at North Texas |language=en |work=Football Scoop |url=https://footballscoop.com/news/eric-morris-hired-north-texas|access-date=December 13, 2022}}</ref>
+| {{sortname|Eric|Morris|Eric Morris (American football)}}
+| [[Washington State Cougars football|Washington State]] offensive coordinator (2022)
+|}

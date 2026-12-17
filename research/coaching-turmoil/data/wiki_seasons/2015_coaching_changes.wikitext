@@ -1,0 +1,233 @@
+==Coaching changes==
+This is restricted to coaching changes taking place on or after May 1, 2015. For coaching changes that occurred earlier in 2015, see [[2014 NCAA Division I FBS football season#Coaching changes|2014 NCAA Division I FBS end-of-season coaching changes]].
+
+{| class="wikitable sortable"
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[Ball State Cardinals football|Ball State]]
+| [[Pete Lembo]]
+| December 22, 2015
+| Took job as special teams coordinator at Maryland
+| [[Mike Neu]]
+|-
+| [[Bowling Green Falcons football|Bowling Green]]
+| [[Dino Babers]]
+| December 5, 2015
+| Left for Syracuse
+| [[Mike Jinks]]
+|-
+| [[BYU Cougars football|BYU]]
+| [[Bronco Mendenhall]]
+| December 4, 2015
+| Left for Virginia
+| [[Kalani Sitake]]
+|-
+| [[East Carolina Pirates football|East Carolina]]
+| [[Ruffin McNeill]]
+| December 4, 2015
+| Fired
+| [[Scottie Montgomery]]
+
+|-
+| [[Georgia Bulldogs football|Georgia]]
+| [[Mark Richt]]
+| November 29, 2015
+| Fired<ref>{{cite news |url=https://www.espn.com/college-football/story?id=14249377&_slug_=mark-richt-fired-coach-georgia-bulldogs |title=Mark Richt fired by Georgia, per source |work=[[ESPN.com]] |date=November 29, 2015 |access-date=November 29, 2015}}</ref>
+| [[Kirby Smart]]
+|-
+| [[Georgia Southern Eagles football|Georgia Southern]]
+| [[Willie Fritz]]
+| December 11, 2015
+| Left for Tulane<ref>{{cite news |url=http://www.nola.com/tulane/index.ssf/2015/12/tulane_names_georgia_southerns.html#incart_river_home |archive-url=https://web.archive.org/web/20151213164743/http://www.nola.com/tulane/index.ssf/2015/12/tulane_names_georgia_southerns.html#incart_river_home |url-status=dead |archive-date=December 13, 2015 |title=Tulane names Georgia Southern's Willie Fritz as its new football coach, ESPN reports |work=[[ESPN.com]] |date=December 11, 2015 |access-date=December 11, 2015}}</ref>
+| [[Dell McGee]] (interim)
+|-
+| [[Georgia Southern Eagles football|Georgia Southern]]
+| [[Dell McGee]] (interim)
+| December 20, 2015
+| Permanent replacement<ref>{{cite news |url=https://www.espn.com/college-football/story/_/id/14408438/georgia-southern-tyson-summers-reach-verbal-agreement |title=Tyson Summers reaches verbal agreement with Georgia Southern |work=[[ESPN.com]] |date=December 20, 2015 |access-date=December 20, 2015}}</ref>
+| [[Tyson Summers]]
+|-
+| [[Hawaii Rainbow Warriors football|Hawaii]]
+| [[Norm Chow]]
+| November 1, 2015
+| Fired<ref>{{cite news |url=https://www.usatoday.com/story/sports/ncaaf/mwest/2015/11/01/norm-chow-ousted-hawaii/75008926/ |title=Norm Chow relieved of duties at Hawaii |work=[[USA Today]] |date=November 1, 2015 |access-date=November 1, 2015}}</ref>
+| [[Chris Naeole]]
+|-
+| [[Hawaii Rainbow Warriors football|Hawaii]]
+| [[Chris Naeole]]
+| November 27, 2015
+| Permanent replacement
+| [[Nick Rolovich]]
+|-
+| [[Illinois Fighting Illini football|Illinois]]
+| [[Tim Beckman]]
+| August 28, 2015
+| Fired<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/13533196/tim-beckman-fired-coach-illinois-fighting-illini|title=Illinois fires Tim Beckman one week before season amid external review|first1=Brian |last1=Bennett|work=ESPN.com|date=August 28, 2015 |access-date=August 28, 2015}}</ref>
+| [[Bill Cubit]]
+|-
+| [[Illinois Fighting Illini football|Illinois]]
+| [[Bill Cubit]]
+| March 5, 2016
+| Fired<ref>{{cite news|url=http://fightingillini.com/news/2016/3/5/cubit-dismissed-as-u-of-i-football-coach.aspx|title=CUBIT DISMISSED AS U OF I FOOTBALL COACH|publisher=fightinillini.com|date=March 5, 2016 |access-date=March 6, 2016}}</ref>
+| [[Lovie Smith]]
+|-
+| [[Iowa State Cyclones football|Iowa State]]
+| [[Paul Rhoads]]
+| November 22, 2015
+| Fired after the season<ref>{{cite web|last1=Rittenberg|first1=Adam|title=Iowa State fires coach Paul Rhoads|url=https://www.espn.com/college-football/story?id=14193004&_slug_=iowa-state-cyclones-fire-paul-rhoads|website=ESPN.go.com|date=November 22, 2015|access-date=November 23, 2015}}</ref>
+| [[Matt Campbell (American football coach)|Matt Campbell]]
+|-
+| [[Louisiana–Monroe Warhawks football|Louisiana–Monroe]]
+| [[Todd Berry]]
+| November 14, 2015
+|  Fired<ref>{{cite news|title=Todd Berry dismissed in sixth season at Louisiana-Monroe|url=https://www.espn.com/college-football/story/_/id/14131750/louisiana-monroe-warhawks-fire-coach-todd-berry|access-date=November 15, 2015|publisher=ESPN.go.com|date=November 14, 2015}}</ref>
+| [[John Mumford (American football)|John Mumford]] (interim)
+|-
+| [[Louisiana–Monroe Warhawks football|Louisiana–Monroe]]
+| [[John Mumford (American football)|John Mumford]] (interim)
+| December 14, 2015
+| Permanent replacement
+| [[Matt Viator]]
+|-
+| [[Maryland Terrapins football|Maryland]]
+| [[Randy Edsall]]
+| October 11, 2015
+| Fired<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/13861002/randy-edsall-fired-maryland-terrapins-coach|title=Randy Edsall fired by Maryland|work=ESPN.com|date=October 11, 2015 |access-date=October 11, 2015}}</ref>
+| [[Mike Locksley]] (interim)
+|-
+| [[Maryland Terrapins football|Maryland]]
+| [[Mike Locksley]] (interim)
+| December 2, 2015
+| Permanent replacement<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/14273967/dj-durkin-named-coach-maryland-terrapins|title=Source: D.J. Durkin to coach Maryland Terrapins|work=ESPN.com|date=December 2, 2015 |access-date=December 2, 2015}}</ref>
+| [[D. J. Durkin]]
+|-
+| [[Memphis Tigers football|Memphis]]
+| [[Justin Fuente]]
+| November 28, 2015
+| Left for Virginia Tech<ref>{{cite news|url=https://www.espn.com/college-football/story?id=14242704&_slug_=justin-fuente-become-virginia-tech-hokies-coach|title=Source: Virginia Tech to hire Memphis' Justin Fuente as coach|work=ESPN.com|date=November 28, 2015 |access-date=November 29, 2015}}</ref>
+| [[Mike Norvell]]
+|-
+| [[Miami Hurricanes football|Miami]]
+| [[Al Golden (American football)|Al Golden]]
+| October 25, 2015
+| Fired<ref>{{cite web|title=Golden Relieved of his Duties Effective Immediately|url=http://www.hurricanesports.com/ViewArticle.dbml?DB_OEM_ID=28700&ATCLID=210450744|website=hurricanesports.com|publisher=NeuLion|access-date=October 25, 2015|archive-date=December 26, 2016|archive-url=https://web.archive.org/web/20161226030313/http://www.hurricanesports.com/ViewArticle.dbml?DB_OEM_ID=28700&ATCLID=210450744|url-status=dead}}</ref>
+| [[Larry Scott (American football)|Larry Scott]] (interim)
+|-
+| [[Miami Hurricanes football|Miami]]
+| [[Larry Scott (American football)|Larry Scott]] (interim)
+| December 2, 2015
+| Permanent replacement<ref>{{cite web|title=Sources: Mark Richt to be named new Hurricanes coach|url=https://www.espn.com/college-football/story/_/id/14275799/miami-hurricanes-name-mark-richt-new-head-coach|work=ESPN.com|date=December 2, 2015|access-date=December 2, 2015}}</ref>
+| [[Mark Richt]]
+|-
+| [[Minnesota Golden Gophers football|Minnesota]]
+| [[Jerry Kill]]
+| October 28, 2015
+| Retired (health)<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/13990629/jerry-kill-retires-minnesota-golden-gophers-football-coach|title=Minnesota coach Jerry Kill retires, citing health|work=ESPN.com|date=October 28, 2015 |access-date=October 28, 2015}}</ref>
+| [[Tracy Claeys]]
+|-
+| [[Missouri Tigers football|Missouri]]
+| [[Gary Pinkel]]
+| November 13, 2015
+| Resigned after the season (health)<ref>{{cite web|title=Gary Pinkel to Resign Following 2015 Season Due to Health Issues|url=http://www.mutigers.com/news/2015/11/13/PinkelStatement.aspx|publisher=Missouri|access-date=November 13, 2015}}</ref>
+| [[Barry Odom]]
+|-
+| [[North Texas Mean Green football|North Texas]]
+| [[Dan McCarney]]
+| October 10, 2015
+| Fired<ref>{{cite web|title=Dan McCarney dismissed at North Texas|url=https://www.espn.com/college-football/story/_/id/13856676/dan-mccarney-fired-north-texas-mean-green-coach-embarrassing-loss|website=ESPN.com|access-date=October 10, 2015}}</ref>
+| [[Mike Canales]] (interim)
+|-
+| [[North Texas Mean Green football|North Texas]]
+| [[Mike Canales]] (interim)
+| December 5, 2015
+| Permanent replacement<ref>{{cite web|title=North Texas tabs UNC's Seth Littrell as new coach|url=https://www.espn.com/college-football/story/_/id/14294027/north-texas-mean-green-tabs-north-carolina-tar-heels-oc-seth-littrell-new-head-coach|website=ESPN.com|date=December 5, 2015|access-date=December 5, 2015}}</ref>
+| [[Seth Littrell]]
+|-
+| [[Rutgers Scarlet Knights football|Rutgers]]
+| [[Kyle Flood]]
+| November 29, 2015
+| Fired<ref>{{cite news |url=https://www.espn.com/college-football/story?id=14249652&_slug_=rutgers-scarlet-knights-fires-coach-kyle-flood-ad-julie-hermann|title=Rutgers fires Kyle Flood, AD Julie Hermann |work=[[ESPN.com]] |date=November 29, 2015 |access-date=November 29, 2015}}</ref>
+| [[Chris Ash]]
+|-
+| [[Southern Mississippi Golden Eagles football|Southern Mississippi]]
+| [[Todd Monken]]
+| January 24, 2016
+| Left for the [[Tampa Bay Buccaneers]] as offensive coordinator
+| [[Jay Hopson]]
+|-
+| [[South Carolina Gamecocks football|South Carolina]]
+| [[Steve Spurrier]]
+| October 12, 2015
+| Retired<ref>{{cite news|last=Evans|first=Thayer|title=South Carolina head coach Steve Spurrier to retire|url=https://www.si.com/college-football/2015/10/12/south-carolina-head-coach-steve-spurrier-retire|access-date=October 13, 2015|work=[[Sports Illustrated]]|publisher=[[Time Inc.]]|date=October 12, 2015}}</ref>
+| [[Shawn Elliott (American football)|Shawn Elliott]] (interim)
+|-
+| [[South Carolina Gamecocks football|South Carolina]]
+| [[Shawn Elliott (American football)|Shawn Elliott]] (interim)
+| December 6, 2015
+| Permanent replacement<ref>{{cite news|title=Auburn DC Will Muschamp to become South Carolina coach|url=https://www.espn.com/college-football/story/_/id/14300307/will-muschamp-accepts-south-carolina-gamecocks-head-coaching-job-report-says|access-date=December 6, 2015|work=[[ESPN.com]]|date=December 6, 2015}}</ref>
+| [[Will Muschamp]]
+|-
+| [[Syracuse Orange football|Syracuse]]
+| [[Scott Shafer]]
+| November 23, 2015
+| Fired after the season<ref>{{cite news |url=http://www.syracuse.com/axeman/index.ssf/2015/11/scott_shafer_fired_what_theyre_saying_about_the_change_for_syracuse_football.html |title=Scott Shafer fired: What they're saying about the change for Syracuse football |publisher=[[syracuse.com]] |date=November 23, 2015 |access-date=November 23, 2015}}</ref>
+| [[Dino Babers]]
+|-
+| [[Texas State Bobcats football|Texas State]]
+| [[Dennis Franchione]]
+| December 22, 2015
+| Retired
+| [[Everett Withers]]
+|-
+| [[Toledo Rockets football|Toledo]]
+| [[Matt Campbell (American football coach)|Matt Campbell]]
+| November 29, 2015
+| Left for Iowa State<ref>{{cite news|url=https://www.espn.com/college-football/story?id=14247653&_slug_=university-toledo-matt-campbell-become-iowa-state-cyclones-head-coach|title=Toledo's Matt Campbell to become Cyclones' next coach, sources say|work=ESPN.com|date=November 29, 2015 |access-date=November 29, 2015}}</ref>
+| [[Jason Candle]]
+|-
+| [[Tulane Green Wave football|Tulane]]
+| [[Curtis Johnson (American football coach)|Curtis Johnson]]
+| November 28, 2015
+| Fired<ref>{{cite news |url=https://www.espn.com/college-football/story?id=14241180&_slug_=curtis-johnson-fired-tulane-green-wave-football-coach |title=Tulane fires coach Curtis Johnson |work=[[ESPN.com]] |date=November 28, 2015 |access-date=November 29, 2015}}</ref>
+| [[Willie Fritz]]
+|-
+| [[UCF Knights football|UCF]]
+| [[George O'Leary]]
+| October 25, 2015
+|  Resigned/retired<ref>{{cite news|last1=Green|first1=Shannon|last2=Bianchi|first2=Mike|title=UCF football coach George O'Leary is retiring|work=Orlando Sentinel|date=October 25, 2015}}</ref>
+| [[Danny Barrett (American football)|Danny Barrett]] (interim)
+|-
+| [[UCF Knights football|UCF]]
+| [[Danny Barrett (American football)|Danny Barrett]] (interim)
+| December 1, 2015
+| Permanent replacement
+| [[Scott Frost]]
+|-
+| [[USC Trojans football|USC]]
+| [[Steve Sarkisian]]
+| October 12, 2015
+| Fired<ref>{{cite web|title=Steve Sarkisian fired by USC|url=https://www.espn.com/losangeles/college-football/story/_/id/13873288/steve-sarkisian-fired-usc-trojans-head-coach|website=ESPN.com|date=October 12, 2015|access-date=October 12, 2015}}</ref>
+| [[Clay Helton]] 
+|-
+| [[UTSA Roadrunners football|UTSA]]
+| [[Larry Coker]]
+| January 5, 2016
+| Resigned
+| [[Frank Wilson (American football)|Frank Wilson]]
+|-
+| [[Virginia Cavaliers football|Virginia]]
+| [[Mike London]]
+| November 29, 2015
+| Resigned<ref>{{cite web|title=Mike London resigns as football coach at Virginia|url=https://www.espn.com/college-football/story?id=14248699&_slug_=mike-london-resigns-football-coach-virginia-cavaliers|website=ESPN.com|access-date=November 29, 2015}}</ref>
+| [[Bronco Mendenhall]]
+|-
+| [[Virginia Tech Hokies football|Virginia Tech]]
+| [[Frank Beamer]]
+| November 1, 2015
+| Retired after the season<ref>{{cite news |last=Kalland |first=Robby |title=Virginia Tech coach Frank Beamer to retire at end of season |url=http://www.cbssports.com/collegefootball/eye-on-college-football/25360369/virginia-tech-coach-frank-beamer-to-retire-at-end-of-season |work=[[CBSSports.com]] |date=November 1, 2015 |access-date=November 1, 2015}}</ref>
+| [[Justin Fuente]]
+|}

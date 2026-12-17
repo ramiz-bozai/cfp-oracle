@@ -1,0 +1,167 @@
+==Coaching changes==
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2020, and will also include any changes announced after a team's last regularly scheduled game but before its bowl game. For coaching changes that occurred earlier in 2020, see [[2019 NCAA Division I FBS football season#End of season|2019 NCAA Division I FBS end-of-season coaching changes]].
+
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| rowspan=2|[[Southern Miss Golden Eagles football|Southern Miss]]
+| {{sortname|Jay|Hopson}}
+| {{dts|September 7, 2020}}
+| Resigned
+| {{sortname|Scotty|Walden}} (Interim)
+|-
+| {{sortname|Scotty|Walden}} (Interim)
+| {{dts|October 27, 2020}}
+| Hired by [[Austin Peay Governors football|Austin Peay]]
+| {{sortname|Tim|Billings}} (Interim)
+|-
+| [[Utah State Aggies football|Utah State]]
+| {{sortname|Gary|Andersen}}
+| {{dts|November 7, 2020}}
+| Resigned
+| {{sortname|Frank|Maile}} (Interim)
+|-
+| [[South Carolina Gamecocks football|South Carolina]]
+| {{sortname|Will|Muschamp}}
+| {{dts|November 15, 2020}}
+| Fired
+| {{sortname|Mike|Bobo}} (Interim)
+|-
+| [[Vanderbilt Commodores football|Vanderbilt]]
+| {{sortname|Derek|Mason}}
+| {{dts|November 29, 2020}}
+| Fired
+| [[Todd Fitch]] (Interim)
+|-
+| [[Illinois Fighting Illini football|Illinois]]
+| {{sortname|Lovie|Smith}}
+| {{dts|December 13, 2020}}<ref>{{cite web |url=https://www.espn.com/college-football/story/_/id/30511208/sources-lovie-smith-head-coach-illinois-fighting-illini-5-seasons|title=Sources: Smith out at Illinois after 5 seasons|website=ESPN.com|date=December 13, 2020 |access-date=13 December 2020}}</ref>
+| Fired
+| [[Rod Smith (American football coach)|Rod Smith]] (Interim)
+|-
+| [[Auburn Tigers football|Auburn]]
+| {{sortname|Gus|Malzahn}}
+| {{dts|December 13, 2020}}
+| Fired
+| [[Kevin Steele]] (Interim)
+|}
+
+===End of season===
+This list includes coaching changes announced during the season that did not take effect until the end of the season.
+
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[Southern Miss Golden Eagles football|Southern Miss]]
+| {{sortname|Tim|Billings}} (Interim)
+| {{dts|December 2, 2020}}
+| Permanent replacement
+| {{sortname|Will|Hall|dab=American football}}
+|-
+| [[South Carolina Gamecocks football|South Carolina]]
+| {{sortname|Mike|Bobo}} (Interim)
+| {{dts|December 6, 2020}}
+| Permanent replacement
+| {{sortname|Shane|Beamer}}
+|-
+| [[South Alabama Jaguars football|South Alabama]]
+| {{sortname|Steve|Campbell|Steve Campbell (American football)}}
+| {{dts|December 6, 2020}}
+| Fired
+| {{sortname|Kane|Wommack}}
+|-
+| [[Louisiana–Monroe Warhawks football|Louisiana–Monroe]]
+| {{sortname|Matt|Viator}}
+| {{dts|December 7, 2020}}
+| Fired
+| {{sortname|Terry|Bowden}}
+|-
+| [[Utah State Aggies football|Utah State]]
+| {{sortname|Frank|Maile}} (Interim)
+| {{dts|December 10, 2020}}
+| Permanent replacement
+| {{sortname|Blake|Anderson|dab=American football}}
+|-
+| [[Arkansas State Red Wolves football|Arkansas State]]
+| {{sortname|Blake|Anderson|dab=American football}}
+| {{dts|December 10, 2020}}
+| Hired by [[Utah State Aggies football|Utah State]]
+| {{sortname|Butch|Jones}} 
+|-
+| [[Arizona Wildcats football|Arizona]]
+| {{sortname|Kevin|Sumlin}}
+| {{dts|December 12, 2020}}
+| Fired
+| {{sortname|Jedd|Fisch}}
+|-
+| [[Vanderbilt Commodores football|Vanderbilt]]
+| {{sortname|Todd|Fitch}} (Interim)
+| {{dts|December 14, 2020}}
+| Permanent replacement
+| {{sortname|Clark|Lea}} 
+|-
+| [[Illinois Fighting Illini football|Illinois]]
+| {{sortname|Rod|Smith|dab=American football coach}} (Interim)
+| {{dts|December 19, 2020}}
+| Permanent replacement
+| {{sortname|Bret|Bielema}}
+|-
+| [[Auburn Tigers football|Auburn]]
+| {{sortname|Kevin|Steele}} (Interim)
+| {{dts|December 22, 2020}}
+| Permanent replacement
+| {{sortname|Bryan|Harsin}}
+|-
+| [[Boise State Broncos football|Boise State]]
+| {{sortname|Bryan|Harsin}}
+| {{dts|December 22, 2020}}
+| Hired by [[Auburn Tigers football|Auburn]]
+| {{sortname|Andy|Avalos}}
+|-
+| [[Texas Longhorns football|Texas]]
+| {{sortname|Tom|Herman}}
+| {{dts|January 2, 2021}}
+| Fired
+| {{sortname|Steve|Sarkisian}}
+|-
+| [[Marshall Thundering Herd football|Marshall]]
+| {{sortname|Doc|Holliday|dab=American football}}
+| {{dts|January 4, 2021}}
+| Contract not renewed
+| {{sortname|Charles|Huff|dab=American football coach}}
+|-
+| [[Tennessee Volunteers football|Tennessee]]
+| {{sortname|Jeremy|Pruitt}}
+| {{dts|January 18, 2021}}
+| Fired
+| {{sortname|Josh|Heupel}}
+|-
+| [[UCF Knights football|UCF]]
+| {{sortname|Josh|Heupel}}
+| {{dts|January 27, 2021}}
+| Hired by [[Tennessee Volunteers football|Tennessee]]
+| {{sortname|Gus|Malzahn}} 
+|-
+| [[Kansas Jayhawks football|Kansas]]
+| {{sortname|Les|Miles}}
+| {{dts|March 8, 2021}}
+| Mutually agreed to part ways
+| {{sortname|Lance|Leipold}}
+|-
+| [[Buffalo Bulls football|Buffalo]]
+| {{sortname|Lance|Leipold}}
+| {{dts|April 30, 2021}}
+| Hired by [[Kansas Jayhawks football|Kansas]]
+| {{sortname|Maurice|Linguist}}
+|}

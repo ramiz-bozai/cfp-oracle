@@ -1,0 +1,271 @@
+==Coaching changes==
+===Preseason and in-season===
+This is restricted to coaching changes taking place on or after May 1, 2018. For coaching changes that occurred earlier in 2018, see [[2017 NCAA Division I FBS football season#Coaching changes|2017 NCAA Division I FBS end-of-season coaching changes]].
+
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+| [[Bowling Green Falcons football|Bowling Green]]
+| [[Mike Jinks]]
+| October 14
+| Fired
+| [[Carl Pelini]] (interim)
+|-
+| [[Maryland Terrapins football|Maryland]]
+| [[D. J. Durkin]]
+| October 31
+| Fired
+| [[Matt Canada]] (interim)
+|-
+| [[Louisville Cardinals football|Louisville]]
+| [[Bobby Petrino]]
+| November 11
+| Fired
+| [[Lorenzo Ward]] (interim)
+|-
+| [[Colorado Buffaloes football|Colorado]]
+| [[Mike MacIntyre]]
+| November 18
+| Fired
+| [[Kurt Roper]] (interim)
+|-
+| [[Texas State Bobcats football|Texas State]]
+| [[Everett Withers]]
+| November 18
+| Fired
+| [[Chris Woods (American football coach)|Chris Woods]] (interim)
+|-
+| [[East Carolina Pirates football|East Carolina]]
+| [[Scottie Montgomery]]
+| November 29
+| Fired
+| [[David Blackwell (American football)|David Blackwell]] (interim)
+|-
+| [[Utah State Aggies football|Utah State]]
+| [[Matt Wells (American football coach)|Matt Wells]]
+| November 29
+| Hired as head coach by Texas Tech 
+| [[Frank Maile]] (interim, bowl)
+|-
+| [[Appalachian State Mountaineers football|Appalachian State]]
+| [[Scott Satterfield]]
+| December 4
+| Hired as head coach by Louisville
+| [[Mark Ivey]] (interim, bowl)
+|-
+| [[Temple Owls football|Temple]]
+| [[Geoff Collins (American football)|Geoff Collins]]
+| December 7
+| Hired as head coach by Georgia Tech
+| [[Ed Foley]] (interim, bowl)
+|}
+
+{{notelist|group="In–season coaching"}}
+
+===End of season===
+This list includes coaching changes announced during the season that did not take effect until the end of the season.
+
+{| class="wikitable season"
+|-
+!Team
+!Conf.
+!Outgoing coach
+!Date
+!Reason
+!Replacement
+|-
+|[[Kansas Jayhawks football|Kansas]]
+|[[Big 12 Conference|Big 12]]
+|[[David Beaty (American football)|David Beaty]]
+|November 4
+|Fired (effective at end of season)<ref>{{cite web|url=https://www.cbssports.com/college-football/news/kansas-fires-football-coach-david-beaty-who-went-6-39-and-will-finish-season-with-jayhawks/|title=Kansas fires football coach David Beaty, who went 6-39 and will finish season with Jayhawks|work=[[CBS Sports]]|date=4 November 2018|access-date=4 November 2018}}</ref>
+|[[Les Miles]]
+|-
+|[[Charlotte 49ers football|Charlotte]]
+|[[Conference USA|C-USA]]
+|[[Brad Lambert (American football)|Brad Lambert]]
+|November 18
+|Fired (effective at end of season)
+|[[Will Healy]]
+|-
+|[[UMass Minutemen football|UMass]]
+|[[NCAA Division I FBS independent schools|Independent]]
+|[[Mark Whipple]]
+|November 20
+|Agreed to part ways
+|[[Walt Bell]]<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/25445622/walt-bell-florida-state-seminoles-offensive-coordinator-new-umass-minutemen-coach |title=Walt Bell new UMass head coach after 1 year as FSU coordinator |first=Tom |last=VanHaaren |website=ESPN.com |date=December 3, 2018 |access-date=December 3, 2018}}</ref>
+|-
+|[[Central Michigan Chippewas football|Central Michigan]]
+|[[Mid-American Conference|MAC]]
+|[[John Bonamego]]
+|November 23
+|Fired
+|[[Jim McElwain]]<ref>{{cite news|url=https://www.espn.com/college-football/story/_/id/25432184/central-michigan-chippewas-hiring-jim-mcelwain-coach|title=Central Michigan hiring Jim McElwain as coach|website=ESPN.com|date=December 2, 2018|access-date=December 2, 2018}}</ref>
+|-
+|[[North Carolina Tar Heels football|North Carolina]]
+|[[Atlantic Coast Conference|ACC]]
+|[[Larry Fedora]]
+|November 25
+|Fired
+|[[Mack Brown]]
+|-
+| [[Texas Tech Red Raiders football|Texas Tech]]
+|[[Big 12 Conference|Big 12]]
+|[[Kliff Kingsbury]]
+|November 25
+|Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/25373953/kliff-kingsbury-fired-texas-tech-losing-season|title=Kliff Kingsbury fired after third straight losing season|work=Espn.com|date=25 November 2018|access-date=25 November 2018}}</ref>
+|[[Matt Wells (American football coach)|Matt Wells]]
+|-
+|[[Western Kentucky Hilltoppers football|Western Kentucky]]
+|[[Conference USA|C-USA]]
+|[[Mike Sanford Jr.|Mike Sanford]]
+|November 25
+|Fired
+|[[Tyson Helton]]
+|-
+|[[Bowling Green Falcons football|Bowling Green]]
+|[[Mid-American Conference|MAC]]
+|[[Carl Pelini]] (interim)
+|November 28
+|Permanent replacement
+|[[Scot Loeffler]]
+|-
+|[[Georgia Tech Yellow Jackets football|Georgia Tech]]
+|[[Atlantic Coast Conference|ACC]]
+|[[Paul Johnson (American football coach, born 1957)|Paul Johnson]]
+|November 28
+|Retired (effective after Georgia Tech's bowl game)<ref>{{Cite news|url=https://www.espn.com/college-football/story/_/id/25400591/paul-johnson-retire-coach-georgia-tech-yellow-jackets|title=Sources: Johnson to retire as Georgia Tech coach|work=ESPN.com|access-date=2018-11-28|language=en}}</ref>
+|[[Geoff Collins (American football)|Geoff Collins]]
+|-
+|[[Texas State Bobcats football|Texas State]]
+|[[Sun Belt Conference|Sun Belt]]
+|[[Chris Woods (American football coach)|Chris Woods]] (interim)
+|November 28
+|Permanent replacement
+|[[Jake Spavital]]
+|-
+|[[Kansas State Wildcats football|Kansas State]]
+|[[Big 12 Conference|Big 12]]
+|[[Bill Snyder]]
+|December 2
+|Retired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/25432801/kansas-state-coach-bill-snyder-announce-retirement|title=Kansas State's Bill Snyder to retire after 27 seasons|work=ESPN.com|date=2 December 2018|access-date=2 December 2018}}</ref>
+|[[Chris Klieman]] 
+|-
+|[[Akron Zips football|Akron]]
+|[[Mid-American Conference|MAC]]
+|[[Terry Bowden]]
+|December 2
+|Fired<ref>{{cite web|url=https://www.espn.com/college-football/story/_/id/25434221/terry-bowden-fired-head-coach-akron-zips|title=Terry Bowden fired by Akron after seven seasons with Zips|work=ESPN.com|date=2 December 2018|access-date=2 December 2018}}</ref>
+|[[Tom Arth]]
+|-
+|[[East Carolina Pirates football|East Carolina]]
+|[[American Athletic Conference|American]]
+|[[David Blackwell (American football)|David Blackwell]] (interim)
+|December 3
+|Permanent replacement
+|[[Mike Houston (American football)|Mike Houston]]
+|-
+|[[Liberty Flames football|Liberty]]
+|[[NCAA Division I FBS independent schools|Independent]]
+|[[Turner Gill]]
+|December 3
+|Retired
+|[[Hugh Freeze]]
+|-
+|[[Ohio State Buckeyes football|Ohio State]]
+|[[Big Ten Conference|Big Ten]]
+|[[Urban Meyer]] 
+|December 4
+|Retired (effective at end of season)
+|[[Ryan Day]]
+|-
+| [[Louisville Cardinals football|Louisville]]
+| [[Atlantic Coast Conference|ACC]]
+| [[Lorenzo Ward]] (interim)
+| December 4
+| Permanent replacement
+| [[Scott Satterfield]]
+|-
+|[[Maryland Terrapins football|Maryland]]
+|[[Big Ten Conference|Big Ten]]
+|[[Matt Canada]] (interim)
+|December 4
+|Permanent replacement
+|[[Mike Locksley]]
+|-
+|[[Colorado Buffaloes football|Colorado]]
+|[[Pac-12 Conference|Pac-12]]
+|[[Kurt Roper]] (interim)
+|December 5
+|Permanent replacement
+|[[Mel Tucker]]
+|-
+|[[Utah State Aggies football|Utah State]]
+|[[Mountain West Conference|MW]]
+|Frank Maile (interim)
+|December 9
+|Permanent replacement
+|[[Gary Andersen]]
+|-
+|[[Appalachian State Mountaineers football|Appalachian State]]
+|[[Sun Belt Conference|Sun Belt]]
+|Mark Ivey (interim)
+|December 13
+|Permanent replacement
+|[[Eliah Drinkwitz]]
+|-
+|[[Temple Owls football|Temple]]
+|[[American Athletic Conference|American]]
+|[[Ed Foley]] (interim)
+|December 13
+|Permanent replacement
+|[[Rod Carey]]
+|-
+|[[Houston Cougars football|Houston]]
+|[[American Athletic Conference|American]]
+|[[Major Applewhite]]
+|December 30
+|Fired
+|[[Dana Holgorsen]]
+|-
+|[[Miami Hurricanes football|Miami]]
+|[[Atlantic Coast Conference|ACC]]
+|[[Mark Richt]]
+|December 30
+|Retired
+|[[Manny Diaz (American football)|Manny Diaz]]
+|-
+|[[West Virginia Mountaineers football|West Virginia]]
+|[[Big 12 Conference|Big 12]]
+|[[Dana Holgorsen]]
+|January 1
+|Hired as head coach by [[Houston Cougars football|Houston]]
+|[[Neal Brown]]
+|-
+|[[Troy Trojans football|Troy]]
+|[[Sun Belt Conference|Sun Belt]]
+|[[Neal Brown]]
+|January 4
+|Hired as head coach by [[West Virginia Mountaineers football|West Virginia]]
+|[[Chip Lindsey]]
+|-
+|[[Northern Illinois Huskies football|Northern Illinois]]
+|[[Mid-American Conference|MAC]]
+|[[Rod Carey]]
+|January 10
+|Hired as head coach by [[Temple Owls football|Temple]]
+|[[Thomas Hammock]]
+|-
+|[[Coastal Carolina Chanticleers football|Coastal Carolina]]
+|[[Sun Belt Conference|Sun Belt]]
+|[[Joe Moglia]]
+|January 18
+|Resigned
+|[[Jamey Chadwell]]
+|}
+{{notelist|group="In–season coaching"}}
