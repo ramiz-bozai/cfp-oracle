@@ -1,0 +1,4554 @@
+{
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "qb_id": "4685578",
+      "qb_name": "Gunner Stockton",
+      "last_game": "TEX VS UGA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4685578",
+        "name": "Gunner Stockton",
+        "displayValue": "20/25, 255 YDS, 1 TD"
+      },
+      "career_starts": 31,
+      "log1p_starts": 3.4657,
+      "career_gp": 35,
+      "career_att": 763,
+      "career_seasons": 4
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "qb_id": "5105849",
+      "qb_name": "Devon Dampier",
+      "last_game": "TTU VS UTAH (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5105849",
+        "name": "Devon Dampier",
+        "displayValue": "23/40, 401 YDS, 4 TD, 1 INT"
+      },
+      "career_starts": 39,
+      "log1p_starts": 3.6889,
+      "career_gp": 46,
+      "career_att": 1155,
+      "career_seasons": 4
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "qb_id": "5079369",
+      "qb_name": "CJ Carr",
+      "last_game": "ND @ SYR (2026-11-28)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5079369",
+        "name": "CJ Carr",
+        "displayValue": "15/23, 269 YDS, 3 TD, 1 INT"
+      },
+      "career_starts": 23,
+      "log1p_starts": 3.1781,
+      "career_gp": 24,
+      "career_att": 635,
+      "career_seasons": 2
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "qb_id": "4920227",
+      "qb_name": "Gio Lopez",
+      "last_game": "WAKE VS MIA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4920227",
+        "name": "Gio Lopez",
+        "displayValue": "13/19, 206 YDS, 2 TD, 1 INT"
+      },
+      "career_starts": 37,
+      "log1p_starts": 3.6376,
+      "career_gp": 39,
+      "career_att": 950,
+      "career_seasons": 4
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "qb_id": "4870906",
+      "qb_name": "Arch Manning",
+      "last_game": "TEX VS UGA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4870906",
+        "name": "Arch Manning",
+        "displayValue": "20/36, 194 YDS, 1 TD, 1 INT"
+      },
+      "career_starts": 29,
+      "log1p_starts": 3.4012,
+      "career_gp": 37,
+      "career_att": 883,
+      "career_seasons": 4
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "qb_id": "5141571",
+      "qb_name": "George MacIntyre",
+      "last_game": "TENN @ VAN (2026-11-29)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5141571",
+        "name": "George MacIntyre",
+        "displayValue": "19/29, 165 YDS, 2 TD, 1 INT"
+      },
+      "career_starts": 8,
+      "log1p_starts": 2.1972,
+      "career_gp": 12,
+      "career_att": 193,
+      "career_seasons": 2
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "qb_id": "5121169",
+      "qb_name": "Darian Mensah",
+      "last_game": "WAKE VS MIA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5121169",
+        "name": "Darian Mensah",
+        "displayValue": "28/32, 222 YDS, 2 TD"
+      },
+      "career_starts": 40,
+      "log1p_starts": 3.7136,
+      "career_gp": 40,
+      "career_att": 1213,
+      "career_seasons": 3
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "qb_id": "5141367",
+      "qb_name": "Bear Bachmeier",
+      "last_game": "CIN @ BYU (2026-11-28)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5141367",
+        "name": "Bear Bachmeier",
+        "displayValue": "21/28, 332 YDS, 3 TD"
+      },
+      "career_starts": 26,
+      "log1p_starts": 3.2958,
+      "career_gp": 26,
+      "career_att": 714,
+      "career_seasons": 2
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "qb_id": "4685401",
+      "qb_name": "Josh Hoover",
+      "last_game": "UCLA VS IU (2026-12-06)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4685401",
+        "name": "Josh Hoover",
+        "displayValue": "8/13, 115 YDS, 2 TD"
+      },
+      "career_starts": 44,
+      "log1p_starts": 3.8067,
+      "career_gp": 46,
+      "career_att": 1437,
+      "career_seasons": 5
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "qb_id": "4773919",
+      "qb_name": "Thomas Castellanos",
+      "last_game": "TTU VS UTAH (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4773919",
+        "name": "Thomas Castellanos",
+        "displayValue": "17/33, 206 YDS, 3 TD"
+      },
+      "career_starts": 39,
+      "log1p_starts": 3.6889,
+      "career_gp": 48,
+      "career_att": 969,
+      "career_seasons": 5
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "qb_id": "5089314",
+      "qb_name": "Hank Brown",
+      "last_game": "NEB @ IOWA (2026-11-27)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5089314",
+        "name": "Hank Brown",
+        "displayValue": "13/18, 173 YDS, 1 TD"
+      },
+      "career_starts": 14,
+      "log1p_starts": 2.7081,
+      "career_gp": 18,
+      "career_att": 336,
+      "career_seasons": 4
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "qb_id": "4870513",
+      "qb_name": "Maddux Madsen",
+      "last_game": "SDSU @ BOIS (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4870513",
+        "name": "Maddux Madsen",
+        "displayValue": "15/29, 183 YDS, 1 INT"
+      },
+      "career_starts": 42,
+      "log1p_starts": 3.7612,
+      "career_gp": 47,
+      "career_att": 1179,
+      "career_seasons": 5
+    }
+  },
+  "gamelogs": {
+    "4685578": {
+      "athlete_id": "4685578",
+      "seasons_queried": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401520154",
+          "gameDate": "2023-09-02T22:00:00.000+00:00",
+          "season": 2023,
+          "att": 5,
+          "cmp": 3,
+          "yds": 29,
+          "car": 2,
+          "ryds": 18
+        },
+        {
+          "eventId": "401520191",
+          "gameDate": "2023-09-09T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 1,
+          "cmp": 1,
+          "yds": 4,
+          "car": 1,
+          "ryds": -10
+        },
+        {
+          "eventId": "401520252",
+          "gameDate": "2023-09-23T23:30:00.000+00:00",
+          "season": 2023,
+          "att": 3,
+          "cmp": 2,
+          "yds": 19,
+          "car": 1,
+          "ryds": 9
+        },
+        {
+          "eventId": "401551773",
+          "gameDate": "2023-12-30T21:00:00.000+00:00",
+          "season": 2023,
+          "att": 10,
+          "cmp": 6,
+          "yds": 96,
+          "car": 7,
+          "ryds": 46
+        },
+        {
+          "eventId": "401628339",
+          "gameDate": "2024-09-07T18:00:00.000+00:00",
+          "season": 2024,
+          "att": 12,
+          "cmp": 10,
+          "yds": 90,
+          "car": 3,
+          "ryds": 2
+        },
+        {
+          "eventId": "401628430",
+          "gameDate": "2024-11-23T17:45:00.000+00:00",
+          "season": 2024,
+          "att": 4,
+          "cmp": 3,
+          "yds": 45,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401673469",
+          "gameDate": "2024-12-07T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 16,
+          "cmp": 12,
+          "yds": 71,
+          "car": 8,
+          "ryds": 8
+        },
+        {
+          "eventId": "401677184",
+          "gameDate": "2025-01-02T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 32,
+          "cmp": 20,
+          "yds": 234,
+          "car": 10,
+          "ryds": -23
+        },
+        {
+          "eventId": "401752669",
+          "gameDate": "2025-08-30T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 24,
+          "cmp": 14,
+          "yds": 190,
+          "car": 10,
+          "ryds": 73
+        },
+        {
+          "eventId": "401752685",
+          "gameDate": "2025-09-06T18:28:00.000+00:00",
+          "season": 2025,
+          "att": 34,
+          "cmp": 26,
+          "yds": 227,
+          "car": 5,
+          "ryds": 13
+        },
+        {
+          "eventId": "401752705",
+          "gameDate": "2025-09-13T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 23,
+          "yds": 304,
+          "car": 13,
+          "ryds": 38
+        },
+        {
+          "eventId": "401752718",
+          "gameDate": "2025-09-27T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 20,
+          "cmp": 13,
+          "yds": 130,
+          "car": 5,
+          "ryds": 22
+        },
+        {
+          "eventId": "401752728",
+          "gameDate": "2025-10-04T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 23,
+          "cmp": 15,
+          "yds": 196,
+          "car": 6,
+          "ryds": 48
+        },
+        {
+          "eventId": "401752731",
+          "gameDate": "2025-10-11T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 37,
+          "cmp": 24,
+          "yds": 217,
+          "car": 9,
+          "ryds": 26
+        },
+        {
+          "eventId": "401752742",
+          "gameDate": "2025-10-18T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 26,
+          "yds": 289,
+          "car": 10,
+          "ryds": 59
+        },
+        {
+          "eventId": "401752755",
+          "gameDate": "2025-11-01T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 29,
+          "cmp": 20,
+          "yds": 223,
+          "car": 13,
+          "ryds": 11
+        },
+        {
+          "eventId": "401752762",
+          "gameDate": "2025-11-08T17:00:00.000+00:00",
+          "season": 2025,
+          "att": 29,
+          "cmp": 18,
+          "yds": 264,
+          "car": 6,
+          "ryds": 31
+        },
+        {
+          "eventId": "401752766",
+          "gameDate": "2025-11-16T00:30:00.000+00:00",
+          "season": 2025,
+          "att": 29,
+          "cmp": 24,
+          "yds": 229,
+          "car": 6,
+          "ryds": 29
+        },
+        {
+          "eventId": "401752776",
+          "gameDate": "2025-11-22T17:45:00.000+00:00",
+          "season": 2025,
+          "att": 21,
+          "cmp": 17,
+          "yds": 196,
+          "car": 5,
+          "ryds": 11
+        },
+        {
+          "eventId": "401752786",
+          "gameDate": "2025-11-28T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 21,
+          "cmp": 11,
+          "yds": 70,
+          "car": 15,
+          "ryds": 42
+        },
+        {
+          "eventId": "401777351",
+          "gameDate": "2025-12-06T21:00:00.000+00:00",
+          "season": 2025,
+          "att": 26,
+          "cmp": 20,
+          "yds": 156,
+          "car": 13,
+          "ryds": 39
+        },
+        {
+          "eventId": "401769073",
+          "gameDate": "2026-01-02T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 18,
+          "yds": 203,
+          "car": 13,
+          "ryds": 20
+        },
+        {
+          "eventId": "401856658",
+          "gameDate": "2026-09-05T19:00:00.000+00:00",
+          "season": 2026,
+          "att": 16,
+          "cmp": 15,
+          "yds": 202,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401856673",
+          "gameDate": "2026-09-12T16:45:00.000+00:00",
+          "season": 2026,
+          "att": 16,
+          "cmp": 13,
+          "yds": 234,
+          "car": 1,
+          "ryds": 3
+        },
+        {
+          "eventId": "401856686",
+          "gameDate": "2026-09-19T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 13,
+          "cmp": 10,
+          "yds": 147,
+          "car": 7,
+          "ryds": 97
+        },
+        {
+          "eventId": "401856700",
+          "gameDate": "2026-09-26T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 25,
+          "cmp": 14,
+          "yds": 171,
+          "car": 5,
+          "ryds": 0
+        },
+        {
+          "eventId": "401856705",
+          "gameDate": "2026-10-03T16:45:00.000+00:00",
+          "season": 2026,
+          "att": 32,
+          "cmp": 25,
+          "yds": 295,
+          "car": 7,
+          "ryds": 22
+        },
+        {
+          "eventId": "401856712",
+          "gameDate": "2026-10-10T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 22,
+          "cmp": 18,
+          "yds": 249,
+          "car": 6,
+          "ryds": 12
+        },
+        {
+          "eventId": "401856719",
+          "gameDate": "2026-10-17T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 34,
+          "cmp": 22,
+          "yds": 272,
+          "car": 9,
+          "ryds": 26
+        },
+        {
+          "eventId": "401856734",
+          "gameDate": "2026-10-31T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 13,
+          "yds": 101,
+          "car": 12,
+          "ryds": 45
+        },
+        {
+          "eventId": "401856741",
+          "gameDate": "2026-11-08T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 15,
+          "cmp": 9,
+          "yds": 186,
+          "car": 6,
+          "ryds": 28
+        },
+        {
+          "eventId": "401856883",
+          "gameDate": "2026-11-14T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 18,
+          "yds": 252,
+          "car": 3,
+          "ryds": 6
+        },
+        {
+          "eventId": "401856753",
+          "gameDate": "2026-11-22T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 19,
+          "yds": 281,
+          "car": 5,
+          "ryds": 1
+        },
+        {
+          "eventId": "401856760",
+          "gameDate": "2026-11-28T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 26,
+          "cmp": 20,
+          "yds": 233,
+          "car": 2,
+          "ryds": 16
+        },
+        {
+          "eventId": "401869545",
+          "gameDate": "2026-12-05T21:00:00.000+00:00",
+          "season": 2026,
+          "att": 25,
+          "cmp": 20,
+          "yds": 255,
+          "car": 10,
+          "ryds": 43
+        }
+      ]
+    },
+    "5105849": {
+      "athlete_id": "5105849",
+      "seasons_queried": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401532577",
+          "gameDate": "2023-09-10T00:00:00.000+00:00",
+          "season": 2023,
+          "att": 2,
+          "cmp": 2,
+          "yds": 18,
+          "car": 3,
+          "ryds": 14
+        },
+        {
+          "eventId": "401532588",
+          "gameDate": "2023-09-30T20:00:00.000+00:00",
+          "season": 2023,
+          "att": 6,
+          "cmp": 4,
+          "yds": 41,
+          "car": 6,
+          "ryds": 71
+        },
+        {
+          "eventId": "401532596",
+          "gameDate": "2023-10-14T22:00:00.000+00:00",
+          "season": 2023,
+          "att": 6,
+          "cmp": 5,
+          "yds": 75,
+          "car": 5,
+          "ryds": 29
+        },
+        {
+          "eventId": "401532600",
+          "gameDate": "2023-10-21T22:00:00.000+00:00",
+          "season": 2023,
+          "att": 1,
+          "cmp": 0,
+          "yds": 0,
+          "car": 5,
+          "ryds": 43
+        },
+        {
+          "eventId": "401532604",
+          "gameDate": "2023-10-29T02:30:00.000+00:00",
+          "season": 2023,
+          "att": 6,
+          "cmp": 3,
+          "yds": 46,
+          "car": 4,
+          "ryds": 15
+        },
+        {
+          "eventId": "401532611",
+          "gameDate": "2023-11-04T22:00:00.000+00:00",
+          "season": 2023,
+          "att": 2,
+          "cmp": 2,
+          "yds": 9,
+          "car": 4,
+          "ryds": 32
+        },
+        {
+          "eventId": "401532616",
+          "gameDate": "2023-11-12T03:00:00.000+00:00",
+          "season": 2023,
+          "att": 26,
+          "cmp": 17,
+          "yds": 200,
+          "car": 13,
+          "ryds": 48
+        },
+        {
+          "eventId": "401532622",
+          "gameDate": "2023-11-19T03:30:00.000+00:00",
+          "season": 2023,
+          "att": 3,
+          "cmp": 2,
+          "yds": 59,
+          "car": 11,
+          "ryds": 40
+        },
+        {
+          "eventId": "401532629",
+          "gameDate": "2023-11-24T20:30:00.000+00:00",
+          "season": 2023,
+          "att": 12,
+          "cmp": 5,
+          "yds": 77,
+          "car": 8,
+          "ryds": 36
+        },
+        {
+          "eventId": "401643697",
+          "gameDate": "2024-08-24T20:00:00.000+00:00",
+          "season": 2024,
+          "att": 26,
+          "cmp": 18,
+          "yds": 172,
+          "car": 3,
+          "ryds": 34
+        },
+        {
+          "eventId": "401636608",
+          "gameDate": "2024-09-01T02:30:00.000+00:00",
+          "season": 2024,
+          "att": 42,
+          "cmp": 24,
+          "yds": 260,
+          "car": 15,
+          "ryds": 130
+        },
+        {
+          "eventId": "401628352",
+          "gameDate": "2024-09-14T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 44,
+          "cmp": 22,
+          "yds": 291,
+          "car": 5,
+          "ryds": 31
+        },
+        {
+          "eventId": "401643711",
+          "gameDate": "2024-09-22T00:30:00.000+00:00",
+          "season": 2024,
+          "att": 53,
+          "cmp": 33,
+          "yds": 338,
+          "car": 9,
+          "ryds": 67
+        },
+        {
+          "eventId": "401641035",
+          "gameDate": "2024-09-29T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 28,
+          "cmp": 13,
+          "yds": 248,
+          "car": 8,
+          "ryds": 70
+        },
+        {
+          "eventId": "401643727",
+          "gameDate": "2024-10-12T23:00:00.000+00:00",
+          "season": 2024,
+          "att": 19,
+          "cmp": 14,
+          "yds": 179,
+          "car": 11,
+          "ryds": 50
+        },
+        {
+          "eventId": "401643737",
+          "gameDate": "2024-10-19T20:00:00.000+00:00",
+          "season": 2024,
+          "att": 27,
+          "cmp": 17,
+          "yds": 272,
+          "car": 15,
+          "ryds": 105
+        },
+        {
+          "eventId": "401643741",
+          "gameDate": "2024-10-26T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 40,
+          "cmp": 23,
+          "yds": 319,
+          "car": 15,
+          "ryds": 51
+        },
+        {
+          "eventId": "401643750",
+          "gameDate": "2024-11-02T20:00:00.000+00:00",
+          "season": 2024,
+          "att": 31,
+          "cmp": 16,
+          "yds": 164,
+          "car": 12,
+          "ryds": 207
+        },
+        {
+          "eventId": "401643754",
+          "gameDate": "2024-11-09T03:30:00.000+00:00",
+          "season": 2024,
+          "att": 24,
+          "cmp": 16,
+          "yds": 175,
+          "car": 17,
+          "ryds": 127
+        },
+        {
+          "eventId": "401643761",
+          "gameDate": "2024-11-17T02:30:00.000+00:00",
+          "season": 2024,
+          "att": 25,
+          "cmp": 11,
+          "yds": 174,
+          "car": 28,
+          "ryds": 193
+        },
+        {
+          "eventId": "401643771",
+          "gameDate": "2024-12-01T04:00:00.000+00:00",
+          "season": 2024,
+          "att": 31,
+          "cmp": 19,
+          "yds": 176,
+          "car": 17,
+          "ryds": 101
+        },
+        {
+          "eventId": "401752800",
+          "gameDate": "2025-08-31T03:00:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 21,
+          "yds": 206,
+          "car": 16,
+          "ryds": 87
+        },
+        {
+          "eventId": "401756887",
+          "gameDate": "2025-09-06T22:00:00.000+00:00",
+          "season": 2025,
+          "att": 23,
+          "cmp": 17,
+          "yds": 192,
+          "car": 4,
+          "ryds": 25
+        },
+        {
+          "eventId": "401756895",
+          "gameDate": "2025-09-14T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 41,
+          "cmp": 27,
+          "yds": 230,
+          "car": 13,
+          "ryds": 86
+        },
+        {
+          "eventId": "401756901",
+          "gameDate": "2025-09-20T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 38,
+          "cmp": 25,
+          "yds": 162,
+          "car": 11,
+          "ryds": 27
+        },
+        {
+          "eventId": "401756908",
+          "gameDate": "2025-09-27T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 26,
+          "cmp": 21,
+          "yds": 237,
+          "car": 11,
+          "ryds": 33
+        },
+        {
+          "eventId": "401756922",
+          "gameDate": "2025-10-12T02:25:00.000+00:00",
+          "season": 2025,
+          "att": 12,
+          "cmp": 7,
+          "yds": 104,
+          "car": 10,
+          "ryds": 120
+        },
+        {
+          "eventId": "401756924",
+          "gameDate": "2025-10-19T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 36,
+          "cmp": 20,
+          "yds": 244,
+          "car": 15,
+          "ryds": 64
+        },
+        {
+          "eventId": "401756942",
+          "gameDate": "2025-11-02T02:15:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 16,
+          "yds": 213,
+          "car": 14,
+          "ryds": 78
+        },
+        {
+          "eventId": "401756949",
+          "gameDate": "2025-11-16T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 13,
+          "cmp": 6,
+          "yds": 80,
+          "car": 8,
+          "ryds": 23
+        },
+        {
+          "eventId": "401756960",
+          "gameDate": "2025-11-22T21:00:00.000+00:00",
+          "season": 2025,
+          "att": 33,
+          "cmp": 18,
+          "yds": 259,
+          "car": 14,
+          "ryds": 94
+        },
+        {
+          "eventId": "401756964",
+          "gameDate": "2025-11-28T17:00:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 15,
+          "yds": 253,
+          "car": 11,
+          "ryds": 50
+        },
+        {
+          "eventId": "401778331",
+          "gameDate": "2025-12-31T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 19,
+          "yds": 310,
+          "car": 19,
+          "ryds": 148
+        },
+        {
+          "eventId": "401856768",
+          "gameDate": "2026-09-04T01:00:00.000+00:00",
+          "season": 2026,
+          "att": 18,
+          "cmp": 13,
+          "yds": 176,
+          "car": 6,
+          "ryds": 31
+        },
+        {
+          "eventId": "401856670",
+          "gameDate": "2026-09-13T02:30:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 18,
+          "yds": 261,
+          "car": 11,
+          "ryds": 49
+        },
+        {
+          "eventId": "401856801",
+          "gameDate": "2026-09-19T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 32,
+          "cmp": 22,
+          "yds": 253,
+          "car": 10,
+          "ryds": 34
+        },
+        {
+          "eventId": "401856816",
+          "gameDate": "2026-09-26T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 18,
+          "yds": 206,
+          "car": 7,
+          "ryds": 21
+        },
+        {
+          "eventId": "401856827",
+          "gameDate": "2026-10-11T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 30,
+          "cmp": 23,
+          "yds": 238,
+          "car": 17,
+          "ryds": 71
+        },
+        {
+          "eventId": "401856833",
+          "gameDate": "2026-10-18T02:15:00.000+00:00",
+          "season": 2026,
+          "att": 41,
+          "cmp": 24,
+          "yds": 278,
+          "car": 8,
+          "ryds": -8
+        },
+        {
+          "eventId": "401856837",
+          "gameDate": "2026-10-25T02:15:00.000+00:00",
+          "season": 2026,
+          "att": 26,
+          "cmp": 18,
+          "yds": 204,
+          "car": 15,
+          "ryds": 150
+        },
+        {
+          "eventId": "401856848",
+          "gameDate": "2026-10-31T19:45:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 22,
+          "yds": 260,
+          "car": 9,
+          "ryds": 45
+        },
+        {
+          "eventId": "401856849",
+          "gameDate": "2026-11-07T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 26,
+          "cmp": 14,
+          "yds": 177,
+          "car": 20,
+          "ryds": 89
+        },
+        {
+          "eventId": "401856864",
+          "gameDate": "2026-11-15T03:30:00.000+00:00",
+          "season": 2026,
+          "att": 25,
+          "cmp": 13,
+          "yds": 204,
+          "car": 14,
+          "ryds": 100
+        },
+        {
+          "eventId": "401856872",
+          "gameDate": "2026-11-22T02:00:00.000+00:00",
+          "season": 2026,
+          "att": 28,
+          "cmp": 18,
+          "yds": 278,
+          "car": 21,
+          "ryds": 62
+        },
+        {
+          "eventId": "401856880",
+          "gameDate": "2026-11-28T02:00:00.000+00:00",
+          "season": 2026,
+          "att": 21,
+          "cmp": 17,
+          "yds": 393,
+          "car": 8,
+          "ryds": 29
+        },
+        {
+          "eventId": "401869533",
+          "gameDate": "2026-12-05T01:00:00.000+00:00",
+          "season": 2026,
+          "att": 40,
+          "cmp": 23,
+          "yds": 401,
+          "car": 25,
+          "ryds": 94
+        }
+      ]
+    },
+    "5079369": {
+      "athlete_id": "5079369",
+      "seasons_queried": [
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401754522",
+          "gameDate": "2025-08-31T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 30,
+          "cmp": 19,
+          "yds": 221,
+          "car": 11,
+          "ryds": 16
+        },
+        {
+          "eventId": "401752707",
+          "gameDate": "2025-09-13T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 32,
+          "cmp": 20,
+          "yds": 293,
+          "car": 3,
+          "ryds": -15
+        },
+        {
+          "eventId": "401752848",
+          "gameDate": "2025-09-20T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 12,
+          "cmp": 10,
+          "yds": 223,
+          "car": 2,
+          "ryds": 0
+        },
+        {
+          "eventId": "401752717",
+          "gameDate": "2025-09-27T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 30,
+          "cmp": 22,
+          "yds": 354,
+          "car": 2,
+          "ryds": 0
+        },
+        {
+          "eventId": "401757165",
+          "gameDate": "2025-10-04T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 23,
+          "cmp": 15,
+          "yds": 189,
+          "car": 3,
+          "ryds": 25
+        },
+        {
+          "eventId": "401754562",
+          "gameDate": "2025-10-11T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 19,
+          "yds": 342,
+          "car": 3,
+          "ryds": -10
+        },
+        {
+          "eventId": "401752871",
+          "gameDate": "2025-10-18T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 26,
+          "cmp": 16,
+          "yds": 136,
+          "car": 5,
+          "ryds": -7
+        },
+        {
+          "eventId": "401754583",
+          "gameDate": "2025-11-01T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 18,
+          "yds": 299,
+          "car": 2,
+          "ryds": 12
+        },
+        {
+          "eventId": "401757166",
+          "gameDate": "2025-11-09T00:30:00.000+00:00",
+          "season": 2025,
+          "att": 16,
+          "cmp": 13,
+          "yds": 218,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401754597",
+          "gameDate": "2025-11-15T17:00:00.000+00:00",
+          "season": 2025,
+          "att": 32,
+          "cmp": 21,
+          "yds": 212,
+          "car": 5,
+          "ryds": 7
+        },
+        {
+          "eventId": "401754604",
+          "gameDate": "2025-11-22T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 9,
+          "cmp": 5,
+          "yds": 49,
+          "car": 1,
+          "ryds": -10
+        },
+        {
+          "eventId": "401754614",
+          "gameDate": "2025-11-30T03:30:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 17,
+          "yds": 205,
+          "car": 4,
+          "ryds": 15
+        },
+        {
+          "eventId": "401858438",
+          "gameDate": "2026-09-06T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 19,
+          "yds": 239,
+          "car": 2,
+          "ryds": -6
+        },
+        {
+          "eventId": "401859184",
+          "gameDate": "2026-09-12T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 20,
+          "cmp": 16,
+          "yds": 253,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401858453",
+          "gameDate": "2026-09-19T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 18,
+          "yds": 234,
+          "car": 3,
+          "ryds": 9
+        },
+        {
+          "eventId": "401858467",
+          "gameDate": "2026-09-26T18:00:00.000+00:00",
+          "season": 2026,
+          "att": 22,
+          "cmp": 14,
+          "yds": 237,
+          "car": 3,
+          "ryds": 10
+        },
+        {
+          "eventId": "401858250",
+          "gameDate": "2026-10-03T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 21,
+          "yds": 234,
+          "car": 4,
+          "ryds": 15
+        },
+        {
+          "eventId": "401858257",
+          "gameDate": "2026-10-10T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 20,
+          "cmp": 14,
+          "yds": 181,
+          "car": 5,
+          "ryds": 41
+        },
+        {
+          "eventId": "401856809",
+          "gameDate": "2026-10-17T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 49,
+          "cmp": 27,
+          "yds": 261,
+          "car": 6,
+          "ryds": 13
+        },
+        {
+          "eventId": "401859185",
+          "gameDate": "2026-10-31T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 19,
+          "yds": 210,
+          "car": 2,
+          "ryds": 4
+        },
+        {
+          "eventId": "401858291",
+          "gameDate": "2026-11-08T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 40,
+          "cmp": 29,
+          "yds": 319,
+          "car": 1,
+          "ryds": 3
+        },
+        {
+          "eventId": "401858294",
+          "gameDate": "2026-11-14T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 28,
+          "cmp": 20,
+          "yds": 217,
+          "car": 3,
+          "ryds": -7
+        },
+        {
+          "eventId": "401858307",
+          "gameDate": "2026-11-22T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 19,
+          "yds": 312,
+          "car": 4,
+          "ryds": 5
+        },
+        {
+          "eventId": "401858314",
+          "gameDate": "2026-11-28T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 15,
+          "yds": 269,
+          "car": 2,
+          "ryds": 13
+        }
+      ]
+    },
+    "4920227": {
+      "athlete_id": "4920227",
+      "seasons_queried": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401531844",
+          "gameDate": "2023-09-09T21:00:00.000+00:00",
+          "season": 2023,
+          "att": 1,
+          "cmp": 1,
+          "yds": 3,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401531885",
+          "gameDate": "2023-10-07T23:00:00.000+00:00",
+          "season": 2023,
+          "att": 10,
+          "cmp": 7,
+          "yds": 84,
+          "car": 1,
+          "ryds": 7
+        },
+        {
+          "eventId": "401531892",
+          "gameDate": "2023-10-17T23:30:00.000+00:00",
+          "season": 2023,
+          "att": 4,
+          "cmp": 2,
+          "yds": 41,
+          "car": 1,
+          "ryds": 20
+        },
+        {
+          "eventId": "401531904",
+          "gameDate": "2023-11-02T23:30:00.000+00:00",
+          "season": 2023,
+          "att": 27,
+          "cmp": 17,
+          "yds": 155,
+          "car": 9,
+          "ryds": 39
+        },
+        {
+          "eventId": "401551755",
+          "gameDate": "2023-12-24T00:00:00.000+00:00",
+          "season": 2023,
+          "att": 19,
+          "cmp": 14,
+          "yds": 192,
+          "car": 7,
+          "ryds": 88
+        },
+        {
+          "eventId": "401643775",
+          "gameDate": "2024-08-31T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 49,
+          "cmp": 26,
+          "yds": 432,
+          "car": 13,
+          "ryds": 62
+        },
+        {
+          "eventId": "401643788",
+          "gameDate": "2024-09-12T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 19,
+          "cmp": 15,
+          "yds": 257,
+          "car": 1,
+          "ryds": 4
+        },
+        {
+          "eventId": "401643790",
+          "gameDate": "2024-09-19T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 24,
+          "cmp": 16,
+          "yds": 154,
+          "car": 7,
+          "ryds": 105
+        },
+        {
+          "eventId": "401628376",
+          "gameDate": "2024-09-28T23:45:00.000+00:00",
+          "season": 2024,
+          "att": 23,
+          "cmp": 17,
+          "yds": 173,
+          "car": 10,
+          "ryds": 33
+        },
+        {
+          "eventId": "401643800",
+          "gameDate": "2024-10-05T23:00:00.000+00:00",
+          "season": 2024,
+          "att": 35,
+          "cmp": 21,
+          "yds": 292,
+          "car": 10,
+          "ryds": 54
+        },
+        {
+          "eventId": "401643809",
+          "gameDate": "2024-10-15T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 21,
+          "cmp": 16,
+          "yds": 158,
+          "car": 12,
+          "ryds": 67
+        },
+        {
+          "eventId": "401643819",
+          "gameDate": "2024-10-26T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 30,
+          "cmp": 18,
+          "yds": 168,
+          "car": 3,
+          "ryds": 25
+        },
+        {
+          "eventId": "401643823",
+          "gameDate": "2024-11-02T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 30,
+          "cmp": 22,
+          "yds": 257,
+          "car": 7,
+          "ryds": 43
+        },
+        {
+          "eventId": "401643834",
+          "gameDate": "2024-11-17T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 34,
+          "cmp": 24,
+          "yds": 285,
+          "car": 8,
+          "ryds": 34
+        },
+        {
+          "eventId": "401643841",
+          "gameDate": "2024-11-23T20:00:00.000+00:00",
+          "season": 2024,
+          "att": 24,
+          "cmp": 15,
+          "yds": 193,
+          "car": 5,
+          "ryds": 9
+        },
+        {
+          "eventId": "401643843",
+          "gameDate": "2024-11-29T20:30:00.000+00:00",
+          "season": 2024,
+          "att": 23,
+          "cmp": 16,
+          "yds": 190,
+          "car": 7,
+          "ryds": 29
+        },
+        {
+          "eventId": "401754523",
+          "gameDate": "2025-09-02T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 10,
+          "cmp": 4,
+          "yds": 69,
+          "car": 7,
+          "ryds": -10
+        },
+        {
+          "eventId": "401754527",
+          "gameDate": "2025-09-06T23:00:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 17,
+          "yds": 155,
+          "car": 9,
+          "ryds": 44
+        },
+        {
+          "eventId": "401754639",
+          "gameDate": "2025-09-13T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 18,
+          "cmp": 10,
+          "yds": 119,
+          "car": 11,
+          "ryds": 40
+        },
+        {
+          "eventId": "401754640",
+          "gameDate": "2025-09-20T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 14,
+          "cmp": 11,
+          "yds": 87,
+          "car": 6,
+          "ryds": -5
+        },
+        {
+          "eventId": "401754371",
+          "gameDate": "2025-10-18T02:30:00.000+00:00",
+          "season": 2025,
+          "att": 35,
+          "cmp": 19,
+          "yds": 167,
+          "car": 5,
+          "ryds": 11
+        },
+        {
+          "eventId": "401754573",
+          "gameDate": "2025-10-25T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 36,
+          "cmp": 23,
+          "yds": 208,
+          "car": 13,
+          "ryds": 12
+        },
+        {
+          "eventId": "401754575",
+          "gameDate": "2025-10-31T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 19,
+          "cmp": 15,
+          "yds": 216,
+          "car": 6,
+          "ryds": 33
+        },
+        {
+          "eventId": "401754588",
+          "gameDate": "2025-11-08T21:30:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 18,
+          "yds": 203,
+          "car": 7,
+          "ryds": -6
+        },
+        {
+          "eventId": "401754596",
+          "gameDate": "2025-11-15T21:30:00.000+00:00",
+          "season": 2025,
+          "att": 36,
+          "cmp": 21,
+          "yds": 201,
+          "car": 5,
+          "ryds": 2
+        },
+        {
+          "eventId": "401754600",
+          "gameDate": "2025-11-22T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 21,
+          "yds": 204,
+          "car": 9,
+          "ryds": 20
+        },
+        {
+          "eventId": "401754612",
+          "gameDate": "2025-11-30T00:30:00.000+00:00",
+          "season": 2025,
+          "att": 16,
+          "cmp": 11,
+          "yds": 118,
+          "car": 8,
+          "ryds": -8
+        },
+        {
+          "eventId": "401858204",
+          "gameDate": "2026-09-03T23:00:00.000+00:00",
+          "season": 2026,
+          "att": 32,
+          "cmp": 21,
+          "yds": 350,
+          "car": 7,
+          "ryds": 39
+        },
+        {
+          "eventId": "401858224",
+          "gameDate": "2026-09-12T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 16,
+          "yds": 225,
+          "car": 14,
+          "ryds": 58
+        },
+        {
+          "eventId": "401858226",
+          "gameDate": "2026-09-18T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 46,
+          "cmp": 29,
+          "yds": 312,
+          "car": 7,
+          "ryds": -8
+        },
+        {
+          "eventId": "401858243",
+          "gameDate": "2026-09-26T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 19,
+          "cmp": 12,
+          "yds": 225,
+          "car": 8,
+          "ryds": 15
+        },
+        {
+          "eventId": "401858251",
+          "gameDate": "2026-10-03T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 20,
+          "yds": 265,
+          "car": 12,
+          "ryds": 88
+        },
+        {
+          "eventId": "401858260",
+          "gameDate": "2026-10-10T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 33,
+          "cmp": 26,
+          "yds": 303,
+          "car": 8,
+          "ryds": 10
+        },
+        {
+          "eventId": "401858269",
+          "gameDate": "2026-10-18T02:30:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 16,
+          "yds": 267,
+          "car": 8,
+          "ryds": 51
+        },
+        {
+          "eventId": "401858284",
+          "gameDate": "2026-10-31T19:45:00.000+00:00",
+          "season": 2026,
+          "att": 21,
+          "cmp": 13,
+          "yds": 229,
+          "car": 13,
+          "ryds": 64
+        },
+        {
+          "eventId": "401858301",
+          "gameDate": "2026-11-14T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 25,
+          "cmp": 14,
+          "yds": 201,
+          "car": 8,
+          "ryds": 34
+        },
+        {
+          "eventId": "401858310",
+          "gameDate": "2026-11-21T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 22,
+          "cmp": 17,
+          "yds": 324,
+          "car": 5,
+          "ryds": 18
+        },
+        {
+          "eventId": "401858312",
+          "gameDate": "2026-11-28T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 22,
+          "cmp": 13,
+          "yds": 216,
+          "car": 12,
+          "ryds": 39
+        },
+        {
+          "eventId": "401858318",
+          "gameDate": "2026-12-05T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 19,
+          "cmp": 13,
+          "yds": 206,
+          "car": 16,
+          "ryds": 82
+        }
+      ]
+    },
+    "4870906": {
+      "athlete_id": "4870906",
+      "seasons_queried": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401525901",
+          "gameDate": "2023-11-25T00:30:00.000+00:00",
+          "season": 2023,
+          "att": 5,
+          "cmp": 2,
+          "yds": 30,
+          "car": 3,
+          "ryds": 7
+        },
+        {
+          "eventId": "401628331",
+          "gameDate": "2024-08-31T19:30:00.000+00:00",
+          "season": 2024,
+          "att": 6,
+          "cmp": 5,
+          "yds": 95,
+          "car": 3,
+          "ryds": 0
+        },
+        {
+          "eventId": "401628361",
+          "gameDate": "2024-09-14T23:00:00.000+00:00",
+          "season": 2024,
+          "att": 12,
+          "cmp": 9,
+          "yds": 223,
+          "car": 3,
+          "ryds": 53
+        },
+        {
+          "eventId": "401628371",
+          "gameDate": "2024-09-22T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 29,
+          "cmp": 15,
+          "yds": 258,
+          "car": 1,
+          "ryds": -4
+        },
+        {
+          "eventId": "401628378",
+          "gameDate": "2024-09-28T20:15:00.000+00:00",
+          "season": 2024,
+          "att": 31,
+          "cmp": 26,
+          "yds": 325,
+          "car": 6,
+          "ryds": 33
+        },
+        {
+          "eventId": "401628398",
+          "gameDate": "2024-10-19T23:49:00.000+00:00",
+          "season": 2024,
+          "att": 6,
+          "cmp": 3,
+          "yds": 19,
+          "car": 4,
+          "ryds": -1
+        },
+        {
+          "eventId": "401628417",
+          "gameDate": "2024-11-09T17:00:00.000+00:00",
+          "season": 2024,
+          "att": 6,
+          "cmp": 3,
+          "yds": 19,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401628445",
+          "gameDate": "2024-12-01T00:30:00.000+00:00",
+          "season": 2024,
+          "att": 0,
+          "cmp": 0,
+          "yds": 0,
+          "car": 3,
+          "ryds": 14
+        },
+        {
+          "eventId": "401673469",
+          "gameDate": "2024-12-07T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 0,
+          "cmp": 0,
+          "yds": 0,
+          "car": 1,
+          "ryds": 5
+        },
+        {
+          "eventId": "401677176",
+          "gameDate": "2024-12-21T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 0,
+          "cmp": 0,
+          "yds": 0,
+          "car": 3,
+          "ryds": 0
+        },
+        {
+          "eventId": "401677191",
+          "gameDate": "2025-01-11T00:30:00.000+00:00",
+          "season": 2024,
+          "att": 0,
+          "cmp": 0,
+          "yds": 0,
+          "car": 1,
+          "ryds": 8
+        },
+        {
+          "eventId": "401752677",
+          "gameDate": "2025-08-30T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 30,
+          "cmp": 17,
+          "yds": 170,
+          "car": 10,
+          "ryds": 38
+        },
+        {
+          "eventId": "401752693",
+          "gameDate": "2025-09-06T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 30,
+          "cmp": 19,
+          "yds": 295,
+          "car": 4,
+          "ryds": 23
+        },
+        {
+          "eventId": "401752706",
+          "gameDate": "2025-09-13T20:15:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 11,
+          "yds": 114,
+          "car": 9,
+          "ryds": 51
+        },
+        {
+          "eventId": "401752723",
+          "gameDate": "2025-09-21T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 21,
+          "cmp": 18,
+          "yds": 309,
+          "car": 5,
+          "ryds": 11
+        },
+        {
+          "eventId": "401752727",
+          "gameDate": "2025-10-04T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 29,
+          "cmp": 16,
+          "yds": 263,
+          "car": 15,
+          "ryds": 37
+        },
+        {
+          "eventId": "401752736",
+          "gameDate": "2025-10-11T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 21,
+          "yds": 166,
+          "car": 4,
+          "ryds": 34
+        },
+        {
+          "eventId": "401752743",
+          "gameDate": "2025-10-18T23:00:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 12,
+          "yds": 132,
+          "car": 11,
+          "ryds": -1
+        },
+        {
+          "eventId": "401752749",
+          "gameDate": "2025-10-25T20:15:00.000+00:00",
+          "season": 2025,
+          "att": 46,
+          "cmp": 29,
+          "yds": 346,
+          "car": 10,
+          "ryds": 6
+        },
+        {
+          "eventId": "401752758",
+          "gameDate": "2025-11-01T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 33,
+          "cmp": 25,
+          "yds": 328,
+          "car": 1,
+          "ryds": 4
+        },
+        {
+          "eventId": "401752766",
+          "gameDate": "2025-11-16T00:30:00.000+00:00",
+          "season": 2025,
+          "att": 43,
+          "cmp": 27,
+          "yds": 251,
+          "car": 5,
+          "ryds": -17
+        },
+        {
+          "eventId": "401752780",
+          "gameDate": "2025-11-22T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 30,
+          "cmp": 18,
+          "yds": 389,
+          "car": 2,
+          "ryds": 5
+        },
+        {
+          "eventId": "401752792",
+          "gameDate": "2025-11-29T00:30:00.000+00:00",
+          "season": 2025,
+          "att": 29,
+          "cmp": 14,
+          "yds": 179,
+          "car": 7,
+          "ryds": 53
+        },
+        {
+          "eventId": "401778330",
+          "gameDate": "2025-12-31T20:00:00.000+00:00",
+          "season": 2025,
+          "att": 34,
+          "cmp": 21,
+          "yds": 221,
+          "car": 9,
+          "ryds": 155
+        },
+        {
+          "eventId": "401856667",
+          "gameDate": "2026-09-05T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 20,
+          "yds": 305,
+          "car": 3,
+          "ryds": 6
+        },
+        {
+          "eventId": "401856682",
+          "gameDate": "2026-09-12T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 37,
+          "cmp": 23,
+          "yds": 195,
+          "car": 8,
+          "ryds": 24
+        },
+        {
+          "eventId": "401856693",
+          "gameDate": "2026-09-20T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 32,
+          "cmp": 16,
+          "yds": 161,
+          "car": 10,
+          "ryds": 53
+        },
+        {
+          "eventId": "401856704",
+          "gameDate": "2026-09-26T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 19,
+          "cmp": 14,
+          "yds": 201,
+          "car": 11,
+          "ryds": -1
+        },
+        {
+          "eventId": "401856717",
+          "gameDate": "2026-10-10T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 31,
+          "cmp": 19,
+          "yds": 260,
+          "car": 7,
+          "ryds": 20
+        },
+        {
+          "eventId": "401856724",
+          "gameDate": "2026-10-17T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 20,
+          "cmp": 14,
+          "yds": 173,
+          "car": 10,
+          "ryds": 6
+        },
+        {
+          "eventId": "401856732",
+          "gameDate": "2026-10-24T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 30,
+          "cmp": 18,
+          "yds": 212,
+          "car": 8,
+          "ryds": 2
+        },
+        {
+          "eventId": "401856737",
+          "gameDate": "2026-10-31T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 20,
+          "cmp": 16,
+          "yds": 220,
+          "car": 13,
+          "ryds": 10
+        },
+        {
+          "eventId": "401856743",
+          "gameDate": "2026-11-07T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 38,
+          "cmp": 28,
+          "yds": 297,
+          "car": 6,
+          "ryds": -1
+        },
+        {
+          "eventId": "401856885",
+          "gameDate": "2026-11-15T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 35,
+          "cmp": 19,
+          "yds": 174,
+          "car": 12,
+          "ryds": 35
+        },
+        {
+          "eventId": "401856755",
+          "gameDate": "2026-11-21T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 25,
+          "cmp": 21,
+          "yds": 287,
+          "car": 5,
+          "ryds": 16
+        },
+        {
+          "eventId": "401856756",
+          "gameDate": "2026-11-28T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 34,
+          "cmp": 18,
+          "yds": 143,
+          "car": 8,
+          "ryds": 28
+        },
+        {
+          "eventId": "401869545",
+          "gameDate": "2026-12-05T21:00:00.000+00:00",
+          "season": 2026,
+          "att": 36,
+          "cmp": 20,
+          "yds": 194,
+          "car": 8,
+          "ryds": 21
+        }
+      ]
+    },
+    "5141571": {
+      "athlete_id": "5141571",
+      "seasons_queried": [
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401752692",
+          "gameDate": "2025-09-06T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 7,
+          "cmp": 6,
+          "yds": 52,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401752771",
+          "gameDate": "2025-11-15T21:15:00.000+00:00",
+          "season": 2025,
+          "att": 2,
+          "cmp": 1,
+          "yds": 17,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401856666",
+          "gameDate": "2026-09-05T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 7,
+          "cmp": 5,
+          "yds": 56,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401856704",
+          "gameDate": "2026-09-26T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 3,
+          "cmp": 1,
+          "yds": 6,
+          "car": 1,
+          "ryds": 1
+        },
+        {
+          "eventId": "401856710",
+          "gameDate": "2026-10-03T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 10,
+          "cmp": 8,
+          "yds": 86,
+          "car": 1,
+          "ryds": -1
+        },
+        {
+          "eventId": "401856713",
+          "gameDate": "2026-10-10T20:15:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 18,
+          "yds": 247,
+          "car": 2,
+          "ryds": -6
+        },
+        {
+          "eventId": "401856723",
+          "gameDate": "2026-10-17T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 31,
+          "cmp": 21,
+          "yds": 197,
+          "car": 2,
+          "ryds": -4
+        },
+        {
+          "eventId": "401856731",
+          "gameDate": "2026-10-24T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 16,
+          "yds": 136,
+          "car": 7,
+          "ryds": 9
+        },
+        {
+          "eventId": "401856745",
+          "gameDate": "2026-11-07T23:15:00.000+00:00",
+          "season": 2026,
+          "att": 14,
+          "cmp": 9,
+          "yds": 125,
+          "car": 2,
+          "ryds": 1
+        },
+        {
+          "eventId": "401856888",
+          "gameDate": "2026-11-14T20:00:00.000+00:00",
+          "season": 2026,
+          "att": 17,
+          "cmp": 13,
+          "yds": 109,
+          "car": 3,
+          "ryds": -16
+        },
+        {
+          "eventId": "401856754",
+          "gameDate": "2026-11-21T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 21,
+          "cmp": 12,
+          "yds": 79,
+          "car": 3,
+          "ryds": -15
+        },
+        {
+          "eventId": "401856765",
+          "gameDate": "2026-11-29T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 19,
+          "yds": 165,
+          "car": 1,
+          "ryds": 5
+        }
+      ]
+    },
+    "5121169": {
+      "athlete_id": "5121169",
+      "seasons_queried": [
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401645317",
+          "gameDate": "2024-08-30T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 12,
+          "cmp": 10,
+          "yds": 205,
+          "car": 2,
+          "ryds": 14
+        },
+        {
+          "eventId": "401636616",
+          "gameDate": "2024-09-07T16:00:00.000+00:00",
+          "season": 2024,
+          "att": 29,
+          "cmp": 19,
+          "yds": 342,
+          "car": 8,
+          "ryds": -9
+        },
+        {
+          "eventId": "401628358",
+          "gameDate": "2024-09-14T19:30:00.000+00:00",
+          "season": 2024,
+          "att": 32,
+          "cmp": 14,
+          "yds": 166,
+          "car": 6,
+          "ryds": -7
+        },
+        {
+          "eventId": "401643791",
+          "gameDate": "2024-09-21T16:00:00.000+00:00",
+          "season": 2024,
+          "att": 17,
+          "cmp": 11,
+          "yds": 83,
+          "car": 3,
+          "ryds": 17
+        },
+        {
+          "eventId": "401645337",
+          "gameDate": "2024-09-28T16:00:00.000+00:00",
+          "season": 2024,
+          "att": 22,
+          "cmp": 18,
+          "yds": 326,
+          "car": 2,
+          "ryds": 17
+        },
+        {
+          "eventId": "401645338",
+          "gameDate": "2024-10-05T17:00:00.000+00:00",
+          "season": 2024,
+          "att": 15,
+          "cmp": 12,
+          "yds": 134,
+          "car": 3,
+          "ryds": 8
+        },
+        {
+          "eventId": "401645350",
+          "gameDate": "2024-10-19T19:30:00.000+00:00",
+          "season": 2024,
+          "att": 25,
+          "cmp": 12,
+          "yds": 152,
+          "car": 5,
+          "ryds": -11
+        },
+        {
+          "eventId": "401645354",
+          "gameDate": "2024-10-26T16:00:00.000+00:00",
+          "season": 2024,
+          "att": 13,
+          "cmp": 10,
+          "yds": 175,
+          "car": 2,
+          "ryds": -3
+        },
+        {
+          "eventId": "401645356",
+          "gameDate": "2024-10-31T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 29,
+          "cmp": 21,
+          "yds": 214,
+          "car": 3,
+          "ryds": -5
+        },
+        {
+          "eventId": "401645364",
+          "gameDate": "2024-11-09T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 21,
+          "cmp": 14,
+          "yds": 262,
+          "car": 3,
+          "ryds": 5
+        },
+        {
+          "eventId": "401645370",
+          "gameDate": "2024-11-16T17:00:00.000+00:00",
+          "season": 2024,
+          "att": 14,
+          "cmp": 10,
+          "yds": 138,
+          "car": 8,
+          "ryds": 57
+        },
+        {
+          "eventId": "401645376",
+          "gameDate": "2024-11-29T00:30:00.000+00:00",
+          "season": 2024,
+          "att": 33,
+          "cmp": 21,
+          "yds": 317,
+          "car": 5,
+          "ryds": 8
+        },
+        {
+          "eventId": "401673462",
+          "gameDate": "2024-12-07T01:00:00.000+00:00",
+          "season": 2024,
+          "att": 25,
+          "cmp": 17,
+          "yds": 209,
+          "car": 10,
+          "ryds": 41
+        },
+        {
+          "eventId": "401754517",
+          "gameDate": "2025-08-28T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 34,
+          "cmp": 27,
+          "yds": 389,
+          "car": 4,
+          "ryds": -10
+        },
+        {
+          "eventId": "401752825",
+          "gameDate": "2025-09-06T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 34,
+          "cmp": 23,
+          "yds": 334,
+          "car": 7,
+          "ryds": 2
+        },
+        {
+          "eventId": "401754534",
+          "gameDate": "2025-09-14T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 51,
+          "cmp": 30,
+          "yds": 313,
+          "car": 1,
+          "ryds": 2
+        },
+        {
+          "eventId": "401754538",
+          "gameDate": "2025-09-20T20:00:00.000+00:00",
+          "season": 2025,
+          "att": 28,
+          "cmp": 19,
+          "yds": 269,
+          "car": 5,
+          "ryds": -2
+        },
+        {
+          "eventId": "401754545",
+          "gameDate": "2025-09-27T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 28,
+          "cmp": 22,
+          "yds": 268,
+          "car": 4,
+          "ryds": -22
+        },
+        {
+          "eventId": "401754551",
+          "gameDate": "2025-10-05T02:30:00.000+00:00",
+          "season": 2025,
+          "att": 30,
+          "cmp": 22,
+          "yds": 265,
+          "car": 2,
+          "ryds": -18
+        },
+        {
+          "eventId": "401754566",
+          "gameDate": "2025-10-18T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 44,
+          "cmp": 32,
+          "yds": 373,
+          "car": 4,
+          "ryds": -13
+        },
+        {
+          "eventId": "401754577",
+          "gameDate": "2025-11-01T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 41,
+          "cmp": 27,
+          "yds": 361,
+          "car": 4,
+          "ryds": -6
+        },
+        {
+          "eventId": "401754590",
+          "gameDate": "2025-11-08T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 22,
+          "yds": 222,
+          "car": 5,
+          "ryds": 3
+        },
+        {
+          "eventId": "401754593",
+          "gameDate": "2025-11-15T20:35:00.000+00:00",
+          "season": 2025,
+          "att": 35,
+          "cmp": 18,
+          "yds": 213,
+          "car": 8,
+          "ryds": -4
+        },
+        {
+          "eventId": "401754600",
+          "gameDate": "2025-11-22T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 33,
+          "cmp": 20,
+          "yds": 175,
+          "car": 3,
+          "ryds": 27
+        },
+        {
+          "eventId": "401754610",
+          "gameDate": "2025-11-29T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 35,
+          "cmp": 24,
+          "yds": 268,
+          "car": 3,
+          "ryds": -12
+        },
+        {
+          "eventId": "401777328",
+          "gameDate": "2025-12-07T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 19,
+          "yds": 196,
+          "car": 5,
+          "ryds": 0
+        },
+        {
+          "eventId": "401778329",
+          "gameDate": "2025-12-31T19:00:00.000+00:00",
+          "season": 2025,
+          "att": 51,
+          "cmp": 29,
+          "yds": 327,
+          "car": 4,
+          "ryds": 21
+        },
+        {
+          "eventId": "401858206",
+          "gameDate": "2026-09-05T01:00:00.000+00:00",
+          "season": 2026,
+          "att": 30,
+          "cmp": 27,
+          "yds": 401,
+          "car": 1,
+          "ryds": 5
+        },
+        {
+          "eventId": "401858213",
+          "gameDate": "2026-09-11T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 15,
+          "cmp": 14,
+          "yds": 252,
+          "car": 2,
+          "ryds": 21
+        },
+        {
+          "eventId": "401858226",
+          "gameDate": "2026-09-18T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 34,
+          "cmp": 30,
+          "yds": 220,
+          "car": 2,
+          "ryds": 5
+        },
+        {
+          "eventId": "401858238",
+          "gameDate": "2026-09-26T22:30:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 23,
+          "yds": 338,
+          "car": 4,
+          "ryds": 21
+        },
+        {
+          "eventId": "401858249",
+          "gameDate": "2026-10-03T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 18,
+          "yds": 227,
+          "car": 3,
+          "ryds": 27
+        },
+        {
+          "eventId": "401858263",
+          "gameDate": "2026-10-17T23:00:00.000+00:00",
+          "season": 2026,
+          "att": 34,
+          "cmp": 23,
+          "yds": 326,
+          "car": 3,
+          "ryds": 6
+        },
+        {
+          "eventId": "401858274",
+          "gameDate": "2026-10-24T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 37,
+          "cmp": 31,
+          "yds": 387,
+          "car": 5,
+          "ryds": -12
+        },
+        {
+          "eventId": "401858282",
+          "gameDate": "2026-10-31T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 22,
+          "yds": 274,
+          "car": 4,
+          "ryds": 36
+        },
+        {
+          "eventId": "401858291",
+          "gameDate": "2026-11-08T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 43,
+          "cmp": 24,
+          "yds": 269,
+          "car": 11,
+          "ryds": 28
+        },
+        {
+          "eventId": "401858296",
+          "gameDate": "2026-11-14T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 41,
+          "cmp": 30,
+          "yds": 382,
+          "car": 4,
+          "ryds": 7
+        },
+        {
+          "eventId": "401858302",
+          "gameDate": "2026-11-22T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 37,
+          "cmp": 25,
+          "yds": 241,
+          "car": 7,
+          "ryds": 24
+        },
+        {
+          "eventId": "401858311",
+          "gameDate": "2026-11-28T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 40,
+          "cmp": 29,
+          "yds": 431,
+          "car": 2,
+          "ryds": -4
+        },
+        {
+          "eventId": "401858318",
+          "gameDate": "2026-12-05T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 32,
+          "cmp": 28,
+          "yds": 222,
+          "car": 7,
+          "ryds": 28
+        }
+      ]
+    },
+    "5141367": {
+      "athlete_id": "5141367",
+      "seasons_queried": [
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401756851",
+          "gameDate": "2025-08-31T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 11,
+          "cmp": 7,
+          "yds": 97,
+          "car": 5,
+          "ryds": 32
+        },
+        {
+          "eventId": "401754526",
+          "gameDate": "2025-09-07T02:15:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 17,
+          "yds": 175,
+          "car": 12,
+          "ryds": 7
+        },
+        {
+          "eventId": "401756898",
+          "gameDate": "2025-09-20T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 18,
+          "yds": 246,
+          "car": 5,
+          "ryds": 26
+        },
+        {
+          "eventId": "401756903",
+          "gameDate": "2025-09-28T02:15:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 19,
+          "yds": 179,
+          "car": 15,
+          "ryds": 98
+        },
+        {
+          "eventId": "401756909",
+          "gameDate": "2025-10-04T02:30:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 18,
+          "yds": 351,
+          "car": 12,
+          "ryds": 43
+        },
+        {
+          "eventId": "401756916",
+          "gameDate": "2025-10-12T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 29,
+          "cmp": 12,
+          "yds": 172,
+          "car": 22,
+          "ryds": 89
+        },
+        {
+          "eventId": "401756924",
+          "gameDate": "2025-10-19T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 22,
+          "cmp": 13,
+          "yds": 166,
+          "car": 11,
+          "ryds": 64
+        },
+        {
+          "eventId": "401756931",
+          "gameDate": "2025-10-25T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 35,
+          "cmp": 22,
+          "yds": 307,
+          "car": 12,
+          "ryds": 49
+        },
+        {
+          "eventId": "401756945",
+          "gameDate": "2025-11-08T17:00:00.000+00:00",
+          "season": 2025,
+          "att": 38,
+          "cmp": 23,
+          "yds": 188,
+          "car": 11,
+          "ryds": 12
+        },
+        {
+          "eventId": "401756950",
+          "gameDate": "2025-11-16T03:15:00.000+00:00",
+          "season": 2025,
+          "att": 33,
+          "cmp": 23,
+          "yds": 296,
+          "car": 10,
+          "ryds": 59
+        },
+        {
+          "eventId": "401756955",
+          "gameDate": "2025-11-23T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 15,
+          "yds": 127,
+          "car": 13,
+          "ryds": 46
+        },
+        {
+          "eventId": "401756963",
+          "gameDate": "2025-11-29T18:00:00.000+00:00",
+          "season": 2025,
+          "att": 25,
+          "cmp": 21,
+          "yds": 289,
+          "car": 9,
+          "ryds": 4
+        },
+        {
+          "eventId": "401777327",
+          "gameDate": "2025-12-06T17:00:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 16,
+          "yds": 115,
+          "car": 9,
+          "ryds": -2
+        },
+        {
+          "eventId": "401778319",
+          "gameDate": "2025-12-27T20:40:00.000+00:00",
+          "season": 2025,
+          "att": 38,
+          "cmp": 27,
+          "yds": 325,
+          "car": 1,
+          "ryds": 0
+        },
+        {
+          "eventId": "401856775",
+          "gameDate": "2026-09-06T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 20,
+          "cmp": 16,
+          "yds": 198,
+          "car": 4,
+          "ryds": 30
+        },
+        {
+          "eventId": "401856810",
+          "gameDate": "2026-09-12T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 26,
+          "cmp": 16,
+          "yds": 217,
+          "car": 6,
+          "ryds": 37
+        },
+        {
+          "eventId": "401856795",
+          "gameDate": "2026-09-20T00:15:00.000+00:00",
+          "season": 2026,
+          "att": 16,
+          "cmp": 12,
+          "yds": 227,
+          "car": 2,
+          "ryds": -3
+        },
+        {
+          "eventId": "401856818",
+          "gameDate": "2026-10-03T23:00:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 11,
+          "yds": 62,
+          "car": 15,
+          "ryds": 66
+        },
+        {
+          "eventId": "401856826",
+          "gameDate": "2026-10-10T02:30:00.000+00:00",
+          "season": 2026,
+          "att": 30,
+          "cmp": 22,
+          "yds": 329,
+          "car": 9,
+          "ryds": 109
+        },
+        {
+          "eventId": "401856809",
+          "gameDate": "2026-10-17T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 36,
+          "cmp": 23,
+          "yds": 224,
+          "car": 13,
+          "ryds": 45
+        },
+        {
+          "eventId": "401856835",
+          "gameDate": "2026-10-24T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 32,
+          "cmp": 16,
+          "yds": 257,
+          "car": 15,
+          "ryds": 37
+        },
+        {
+          "eventId": "401856843",
+          "gameDate": "2026-10-31T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 30,
+          "cmp": 19,
+          "yds": 236,
+          "car": 16,
+          "ryds": 15
+        },
+        {
+          "eventId": "401856849",
+          "gameDate": "2026-11-07T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 35,
+          "cmp": 21,
+          "yds": 272,
+          "car": 8,
+          "ryds": 59
+        },
+        {
+          "eventId": "401856858",
+          "gameDate": "2026-11-15T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 14,
+          "yds": 104,
+          "car": 15,
+          "ryds": 54
+        },
+        {
+          "eventId": "401856866",
+          "gameDate": "2026-11-21T17:00:00.000+00:00",
+          "season": 2026,
+          "att": 26,
+          "cmp": 15,
+          "yds": 173,
+          "car": 18,
+          "ryds": 59
+        },
+        {
+          "eventId": "401856876",
+          "gameDate": "2026-11-28T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 28,
+          "cmp": 21,
+          "yds": 332,
+          "car": 9,
+          "ryds": 61
+        }
+      ]
+    },
+    "4685401": {
+      "athlete_id": "4685401",
+      "seasons_queried": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401404067",
+          "gameDate": "2022-09-11T00:00:00.000+00:00",
+          "season": 2022,
+          "att": 1,
+          "cmp": 1,
+          "yds": 2,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401525832",
+          "gameDate": "2023-09-10T00:00:00.000+00:00",
+          "season": 2023,
+          "att": 3,
+          "cmp": 2,
+          "yds": 50,
+          "car": 1,
+          "ryds": -6
+        },
+        {
+          "eventId": "401525859",
+          "gameDate": "2023-10-08T00:00:00.000+00:00",
+          "season": 2023,
+          "att": 19,
+          "cmp": 11,
+          "yds": 119,
+          "car": 2,
+          "ryds": -16
+        },
+        {
+          "eventId": "401525865",
+          "gameDate": "2023-10-14T19:30:00.000+00:00",
+          "season": 2023,
+          "att": 58,
+          "cmp": 37,
+          "yds": 439,
+          "car": 1,
+          "ryds": 26
+        },
+        {
+          "eventId": "401525870",
+          "gameDate": "2023-10-21T23:00:00.000+00:00",
+          "season": 2023,
+          "att": 43,
+          "cmp": 23,
+          "yds": 187,
+          "car": 3,
+          "ryds": -12
+        },
+        {
+          "eventId": "401525879",
+          "gameDate": "2023-11-02T23:00:00.000+00:00",
+          "season": 2023,
+          "att": 52,
+          "cmp": 32,
+          "yds": 353,
+          "car": 4,
+          "ryds": 15
+        },
+        {
+          "eventId": "401525891",
+          "gameDate": "2023-11-12T00:30:00.000+00:00",
+          "season": 2023,
+          "att": 36,
+          "cmp": 24,
+          "yds": 302,
+          "car": 3,
+          "ryds": -24
+        },
+        {
+          "eventId": "401525897",
+          "gameDate": "2023-11-18T20:30:00.000+00:00",
+          "season": 2023,
+          "att": 29,
+          "cmp": 24,
+          "yds": 412,
+          "car": 3,
+          "ryds": 22
+        },
+        {
+          "eventId": "401525900",
+          "gameDate": "2023-11-24T17:00:00.000+00:00",
+          "season": 2023,
+          "att": 58,
+          "cmp": 32,
+          "yds": 344,
+          "car": 3,
+          "ryds": 0
+        },
+        {
+          "eventId": "401634300",
+          "gameDate": "2024-08-31T02:30:00.000+00:00",
+          "season": 2024,
+          "att": 42,
+          "cmp": 28,
+          "yds": 353,
+          "car": 5,
+          "ryds": -3
+        },
+        {
+          "eventId": "401636615",
+          "gameDate": "2024-09-08T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 25,
+          "cmp": 20,
+          "yds": 267,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401636866",
+          "gameDate": "2024-09-14T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 52,
+          "cmp": 35,
+          "yds": 402,
+          "car": 1,
+          "ryds": 10
+        },
+        {
+          "eventId": "401635557",
+          "gameDate": "2024-09-21T21:00:00.000+00:00",
+          "season": 2024,
+          "att": 43,
+          "cmp": 28,
+          "yds": 396,
+          "car": 4,
+          "ryds": -7
+        },
+        {
+          "eventId": "401636882",
+          "gameDate": "2024-09-28T19:30:00.000+00:00",
+          "season": 2024,
+          "att": 37,
+          "cmp": 28,
+          "yds": 356,
+          "car": 3,
+          "ryds": -6
+        },
+        {
+          "eventId": "401636891",
+          "gameDate": "2024-10-04T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 37,
+          "cmp": 23,
+          "yds": 233,
+          "car": 5,
+          "ryds": -14
+        },
+        {
+          "eventId": "401636903",
+          "gameDate": "2024-10-20T02:30:00.000+00:00",
+          "season": 2024,
+          "att": 41,
+          "cmp": 22,
+          "yds": 263,
+          "car": 3,
+          "ryds": 7
+        },
+        {
+          "eventId": "401636910",
+          "gameDate": "2024-10-26T19:30:00.000+00:00",
+          "season": 2024,
+          "att": 32,
+          "cmp": 21,
+          "yds": 344,
+          "car": 5,
+          "ryds": -1
+        },
+        {
+          "eventId": "401636912",
+          "gameDate": "2024-11-03T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 34,
+          "cmp": 25,
+          "yds": 333,
+          "car": 7,
+          "ryds": 7
+        },
+        {
+          "eventId": "401636920",
+          "gameDate": "2024-11-10T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 35,
+          "cmp": 26,
+          "yds": 286,
+          "car": 3,
+          "ryds": 1
+        },
+        {
+          "eventId": "401636935",
+          "gameDate": "2024-11-23T20:00:00.000+00:00",
+          "season": 2024,
+          "att": 26,
+          "cmp": 19,
+          "yds": 252,
+          "car": 5,
+          "ryds": -18
+        },
+        {
+          "eventId": "401636943",
+          "gameDate": "2024-11-30T23:00:00.000+00:00",
+          "season": 2024,
+          "att": 35,
+          "cmp": 18,
+          "yds": 212,
+          "car": 2,
+          "ryds": 9
+        },
+        {
+          "eventId": "401677096",
+          "gameDate": "2024-12-28T19:15:00.000+00:00",
+          "season": 2024,
+          "att": 32,
+          "cmp": 20,
+          "yds": 252,
+          "car": 4,
+          "ryds": -4
+        },
+        {
+          "eventId": "401754523",
+          "gameDate": "2025-09-02T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 36,
+          "cmp": 27,
+          "yds": 284,
+          "car": 1,
+          "ryds": 3
+        },
+        {
+          "eventId": "401756894",
+          "gameDate": "2025-09-14T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 27,
+          "cmp": 21,
+          "yds": 337,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401754636",
+          "gameDate": "2025-09-20T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 40,
+          "cmp": 22,
+          "yds": 379,
+          "car": 8,
+          "ryds": 27
+        },
+        {
+          "eventId": "401756902",
+          "gameDate": "2025-09-27T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 32,
+          "cmp": 20,
+          "yds": 242,
+          "car": 9,
+          "ryds": -38
+        },
+        {
+          "eventId": "401756914",
+          "gameDate": "2025-10-04T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 33,
+          "cmp": 23,
+          "yds": 275,
+          "car": 8,
+          "ryds": 20
+        },
+        {
+          "eventId": "401756919",
+          "gameDate": "2025-10-11T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 47,
+          "cmp": 26,
+          "yds": 376,
+          "car": 5,
+          "ryds": -3
+        },
+        {
+          "eventId": "401756927",
+          "gameDate": "2025-10-18T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 22,
+          "yds": 231,
+          "car": 2,
+          "ryds": -2
+        },
+        {
+          "eventId": "401756935",
+          "gameDate": "2025-10-25T22:00:00.000+00:00",
+          "season": 2025,
+          "att": 39,
+          "cmp": 24,
+          "yds": 247,
+          "car": 2,
+          "ryds": -3
+        },
+        {
+          "eventId": "401756944",
+          "gameDate": "2025-11-08T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 50,
+          "cmp": 34,
+          "yds": 319,
+          "car": 1,
+          "ryds": 11
+        },
+        {
+          "eventId": "401756950",
+          "gameDate": "2025-11-16T03:15:00.000+00:00",
+          "season": 2025,
+          "att": 23,
+          "cmp": 10,
+          "yds": 183,
+          "car": 11,
+          "ryds": -6
+        },
+        {
+          "eventId": "401756957",
+          "gameDate": "2025-11-22T21:00:00.000+00:00",
+          "season": 2025,
+          "att": 33,
+          "cmp": 24,
+          "yds": 293,
+          "car": 4,
+          "ryds": -2
+        },
+        {
+          "eventId": "401756967",
+          "gameDate": "2025-11-29T20:30:00.000+00:00",
+          "season": 2025,
+          "att": 22,
+          "cmp": 19,
+          "yds": 306,
+          "car": 4,
+          "ryds": -3
+        },
+        {
+          "eventId": "401858425",
+          "gameDate": "2026-09-05T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 16,
+          "cmp": 13,
+          "yds": 231,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401858439",
+          "gameDate": "2026-09-12T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 11,
+          "cmp": 6,
+          "yds": 145,
+          "car": 6,
+          "ryds": 18
+        },
+        {
+          "eventId": "401858449",
+          "gameDate": "2026-09-19T20:00:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 18,
+          "yds": 273,
+          "car": 2,
+          "ryds": 2
+        },
+        {
+          "eventId": "401858461",
+          "gameDate": "2026-09-26T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 19,
+          "yds": 201,
+          "car": 6,
+          "ryds": 1
+        },
+        {
+          "eventId": "401858477",
+          "gameDate": "2026-10-04T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 20,
+          "yds": 251,
+          "car": 3,
+          "ryds": -3
+        },
+        {
+          "eventId": "401858481",
+          "gameDate": "2026-10-10T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 22,
+          "cmp": 12,
+          "yds": 263,
+          "car": 5,
+          "ryds": 24
+        },
+        {
+          "eventId": "401858488",
+          "gameDate": "2026-10-17T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 40,
+          "cmp": 20,
+          "yds": 296,
+          "car": 4,
+          "ryds": 3
+        },
+        {
+          "eventId": "401858496",
+          "gameDate": "2026-10-24T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 18,
+          "cmp": 8,
+          "yds": 81,
+          "car": 4,
+          "ryds": 7
+        },
+        {
+          "eventId": "401858501",
+          "gameDate": "2026-10-31T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 19,
+          "cmp": 8,
+          "yds": 119,
+          "car": 3,
+          "ryds": 2
+        },
+        {
+          "eventId": "401858535",
+          "gameDate": "2026-11-21T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 13,
+          "cmp": 7,
+          "yds": 121,
+          "car": 4,
+          "ryds": 17
+        },
+        {
+          "eventId": "401858538",
+          "gameDate": "2026-11-29T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 22,
+          "cmp": 17,
+          "yds": 284,
+          "car": 7,
+          "ryds": 9
+        },
+        {
+          "eventId": "401869534",
+          "gameDate": "2026-12-06T01:00:00.000+00:00",
+          "season": 2026,
+          "att": 13,
+          "cmp": 8,
+          "yds": 115,
+          "car": 5,
+          "ryds": -28
+        }
+      ]
+    },
+    "4773919": {
+      "athlete_id": "4773919",
+      "seasons_queried": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401415610",
+          "gameDate": "2022-09-01T23:00:00.000+00:00",
+          "season": 2022,
+          "att": 1,
+          "cmp": 0,
+          "yds": 0,
+          "car": 2,
+          "ryds": 32
+        },
+        {
+          "eventId": "401426555",
+          "gameDate": "2022-09-17T23:30:00.000+00:00",
+          "season": 2022,
+          "att": 0,
+          "cmp": 0,
+          "yds": 0,
+          "car": 1,
+          "ryds": 6
+        },
+        {
+          "eventId": "401415629",
+          "gameDate": "2022-10-05T23:00:00.000+00:00",
+          "season": 2022,
+          "att": 1,
+          "cmp": 1,
+          "yds": 8,
+          "car": 1,
+          "ryds": 2
+        },
+        {
+          "eventId": "401415634",
+          "gameDate": "2022-10-13T23:00:00.000+00:00",
+          "season": 2022,
+          "att": 6,
+          "cmp": 6,
+          "yds": 60,
+          "car": 3,
+          "ryds": 88
+        },
+        {
+          "eventId": "401437008",
+          "gameDate": "2022-12-03T21:00:00.000+00:00",
+          "season": 2022,
+          "att": 8,
+          "cmp": 2,
+          "yds": 7,
+          "car": 7,
+          "ryds": -8
+        },
+        {
+          "eventId": "401525464",
+          "gameDate": "2023-09-02T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 28,
+          "cmp": 13,
+          "yds": 138,
+          "car": 9,
+          "ryds": 67
+        },
+        {
+          "eventId": "401525490",
+          "gameDate": "2023-09-09T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 23,
+          "cmp": 17,
+          "yds": 201,
+          "car": 16,
+          "ryds": 69
+        },
+        {
+          "eventId": "401525500",
+          "gameDate": "2023-09-16T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 33,
+          "cmp": 20,
+          "yds": 305,
+          "car": 16,
+          "ryds": 95
+        },
+        {
+          "eventId": "401525506",
+          "gameDate": "2023-09-23T19:30:00.000+00:00",
+          "season": 2023,
+          "att": 33,
+          "cmp": 17,
+          "yds": 265,
+          "car": 10,
+          "ryds": 49
+        },
+        {
+          "eventId": "401525513",
+          "gameDate": "2023-09-30T18:00:00.000+00:00",
+          "season": 2023,
+          "att": 26,
+          "cmp": 16,
+          "yds": 183,
+          "car": 16,
+          "ryds": 78
+        },
+        {
+          "eventId": "401520298",
+          "gameDate": "2023-10-07T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 9,
+          "cmp": 4,
+          "yds": 51,
+          "car": 31,
+          "ryds": 142
+        },
+        {
+          "eventId": "401525528",
+          "gameDate": "2023-10-21T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 29,
+          "cmp": 17,
+          "yds": 255,
+          "car": 13,
+          "ryds": 128
+        },
+        {
+          "eventId": "401520351",
+          "gameDate": "2023-10-28T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 24,
+          "cmp": 16,
+          "yds": 151,
+          "car": 14,
+          "ryds": 45
+        },
+        {
+          "eventId": "401525540",
+          "gameDate": "2023-11-03T23:30:00.000+00:00",
+          "season": 2023,
+          "att": 37,
+          "cmp": 20,
+          "yds": 165,
+          "car": 22,
+          "ryds": 87
+        },
+        {
+          "eventId": "401525547",
+          "gameDate": "2023-11-11T17:00:00.000+00:00",
+          "season": 2023,
+          "att": 20,
+          "cmp": 10,
+          "yds": 110,
+          "car": 11,
+          "ryds": 46
+        },
+        {
+          "eventId": "401525553",
+          "gameDate": "2023-11-17T00:00:00.000+00:00",
+          "season": 2023,
+          "att": 25,
+          "cmp": 13,
+          "yds": 171,
+          "car": 17,
+          "ryds": 21
+        },
+        {
+          "eventId": "401525560",
+          "gameDate": "2023-11-24T17:00:00.000+00:00",
+          "season": 2023,
+          "att": 25,
+          "cmp": 15,
+          "yds": 151,
+          "car": 19,
+          "ryds": 130
+        },
+        {
+          "eventId": "401551750",
+          "gameDate": "2023-12-28T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 18,
+          "cmp": 11,
+          "yds": 102,
+          "car": 21,
+          "ryds": 156
+        },
+        {
+          "eventId": "401634306",
+          "gameDate": "2024-09-02T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 16,
+          "cmp": 10,
+          "yds": 106,
+          "car": 14,
+          "ryds": 73
+        },
+        {
+          "eventId": "401635531",
+          "gameDate": "2024-09-07T19:30:00.000+00:00",
+          "season": 2024,
+          "att": 10,
+          "cmp": 9,
+          "yds": 234,
+          "car": 1,
+          "ryds": 8
+        },
+        {
+          "eventId": "401628357",
+          "gameDate": "2024-09-14T16:45:00.000+00:00",
+          "season": 2024,
+          "att": 28,
+          "cmp": 16,
+          "yds": 249,
+          "car": 13,
+          "ryds": 16
+        },
+        {
+          "eventId": "401628490",
+          "gameDate": "2024-09-22T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 16,
+          "cmp": 10,
+          "yds": 140,
+          "car": 15,
+          "ryds": 15
+        },
+        {
+          "eventId": "401635567",
+          "gameDate": "2024-10-05T16:00:00.000+00:00",
+          "season": 2024,
+          "att": 30,
+          "cmp": 22,
+          "yds": 254,
+          "car": 10,
+          "ryds": -9
+        },
+        {
+          "eventId": "401634768",
+          "gameDate": "2024-10-17T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 26,
+          "cmp": 17,
+          "yds": 205,
+          "car": 20,
+          "ryds": 58
+        },
+        {
+          "eventId": "401634771",
+          "gameDate": "2024-10-25T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 28,
+          "cmp": 13,
+          "yds": 164,
+          "car": 15,
+          "ryds": 43
+        },
+        {
+          "eventId": "401635606",
+          "gameDate": "2024-11-09T17:00:00.000+00:00",
+          "season": 2024,
+          "att": 7,
+          "cmp": 2,
+          "yds": 14,
+          "car": 5,
+          "ryds": -10
+        },
+        {
+          "eventId": "401752665",
+          "gameDate": "2025-08-30T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 14,
+          "cmp": 9,
+          "yds": 152,
+          "car": 16,
+          "ryds": 78
+        },
+        {
+          "eventId": "401754621",
+          "gameDate": "2025-09-06T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 11,
+          "cmp": 8,
+          "yds": 237,
+          "car": 4,
+          "ryds": 7
+        },
+        {
+          "eventId": "401754541",
+          "gameDate": "2025-09-20T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 13,
+          "cmp": 10,
+          "yds": 205,
+          "car": 7,
+          "ryds": 54
+        },
+        {
+          "eventId": "401754543",
+          "gameDate": "2025-09-26T23:00:00.000+00:00",
+          "season": 2025,
+          "att": 32,
+          "cmp": 18,
+          "yds": 254,
+          "car": 14,
+          "ryds": 78
+        },
+        {
+          "eventId": "401754553",
+          "gameDate": "2025-10-04T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 45,
+          "cmp": 25,
+          "yds": 272,
+          "car": 16,
+          "ryds": 57
+        },
+        {
+          "eventId": "401754559",
+          "gameDate": "2025-10-11T16:00:00.000+00:00",
+          "season": 2025,
+          "att": 23,
+          "cmp": 16,
+          "yds": 245,
+          "car": 8,
+          "ryds": 12
+        },
+        {
+          "eventId": "401754567",
+          "gameDate": "2025-10-19T02:30:00.000+00:00",
+          "season": 2025,
+          "att": 28,
+          "cmp": 14,
+          "yds": 242,
+          "car": 14,
+          "ryds": 33
+        },
+        {
+          "eventId": "401754578",
+          "gameDate": "2025-11-01T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 16,
+          "cmp": 12,
+          "yds": 271,
+          "car": 10,
+          "ryds": 9
+        },
+        {
+          "eventId": "401754586",
+          "gameDate": "2025-11-09T00:00:00.000+00:00",
+          "season": 2025,
+          "att": 43,
+          "cmp": 23,
+          "yds": 250,
+          "car": 11,
+          "ryds": 31
+        },
+        {
+          "eventId": "401754594",
+          "gameDate": "2025-11-16T00:30:00.000+00:00",
+          "season": 2025,
+          "att": 24,
+          "cmp": 12,
+          "yds": 189,
+          "car": 7,
+          "ryds": 45
+        },
+        {
+          "eventId": "401754598",
+          "gameDate": "2025-11-22T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 32,
+          "cmp": 16,
+          "yds": 203,
+          "car": 11,
+          "ryds": 76
+        },
+        {
+          "eventId": "401752785",
+          "gameDate": "2025-11-29T21:30:00.000+00:00",
+          "season": 2025,
+          "att": 28,
+          "cmp": 17,
+          "yds": 240,
+          "car": 19,
+          "ryds": 77
+        },
+        {
+          "eventId": "401856783",
+          "gameDate": "2026-09-12T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 1,
+          "cmp": 1,
+          "yds": 8,
+          "car": 5,
+          "ryds": 15
+        },
+        {
+          "eventId": "401856811",
+          "gameDate": "2026-09-19T00:00:00.000+00:00",
+          "season": 2026,
+          "att": 1,
+          "cmp": 0,
+          "yds": 0,
+          "car": 1,
+          "ryds": 3
+        },
+        {
+          "eventId": "401856805",
+          "gameDate": "2026-09-26T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 2,
+          "cmp": 1,
+          "yds": 27,
+          "car": 4,
+          "ryds": 26
+        },
+        {
+          "eventId": "401856828",
+          "gameDate": "2026-10-17T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 1,
+          "cmp": 1,
+          "yds": 10,
+          "car": 5,
+          "ryds": 21
+        },
+        {
+          "eventId": "401856842",
+          "gameDate": "2026-10-31T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 11,
+          "yds": 144,
+          "car": 19,
+          "ryds": 117
+        },
+        {
+          "eventId": "401856856",
+          "gameDate": "2026-11-08T02:30:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 18,
+          "yds": 362,
+          "car": 23,
+          "ryds": 102
+        },
+        {
+          "eventId": "401856863",
+          "gameDate": "2026-11-15T02:30:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 12,
+          "yds": 263,
+          "car": 11,
+          "ryds": 38
+        },
+        {
+          "eventId": "401856871",
+          "gameDate": "2026-11-21T20:30:00.000+00:00",
+          "season": 2026,
+          "att": 16,
+          "cmp": 10,
+          "yds": 171,
+          "car": 18,
+          "ryds": 92
+        },
+        {
+          "eventId": "401856879",
+          "gameDate": "2026-11-27T01:00:00.000+00:00",
+          "season": 2026,
+          "att": 25,
+          "cmp": 20,
+          "yds": 374,
+          "car": 7,
+          "ryds": 9
+        },
+        {
+          "eventId": "401869533",
+          "gameDate": "2026-12-05T01:00:00.000+00:00",
+          "season": 2026,
+          "att": 33,
+          "cmp": 17,
+          "yds": 206,
+          "car": 17,
+          "ryds": 77
+        }
+      ]
+    },
+    "5089314": {
+      "athlete_id": "5089314",
+      "seasons_queried": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401551770",
+          "gameDate": "2023-12-30T19:00:00.000+00:00",
+          "season": 2023,
+          "att": 9,
+          "cmp": 7,
+          "yds": 132,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401628321",
+          "gameDate": "2024-08-31T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 5,
+          "cmp": 3,
+          "yds": 96,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401628352",
+          "gameDate": "2024-09-14T23:30:00.000+00:00",
+          "season": 2024,
+          "att": 25,
+          "cmp": 17,
+          "yds": 235,
+          "car": 1,
+          "ryds": -2
+        },
+        {
+          "eventId": "401628363",
+          "gameDate": "2024-09-21T19:30:00.000+00:00",
+          "season": 2024,
+          "att": 13,
+          "cmp": 7,
+          "yds": 72,
+          "car": 2,
+          "ryds": 12
+        },
+        {
+          "eventId": "401752799",
+          "gameDate": "2025-08-30T22:00:00.000+00:00",
+          "season": 2025,
+          "att": 1,
+          "cmp": 1,
+          "yds": 4,
+          "car": 3,
+          "ryds": -3
+        },
+        {
+          "eventId": "401752830",
+          "gameDate": "2025-09-13T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 7,
+          "cmp": 5,
+          "yds": 55,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401752853",
+          "gameDate": "2025-09-27T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 13,
+          "cmp": 5,
+          "yds": 48,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401858426",
+          "gameDate": "2026-09-05T20:15:00.000+00:00",
+          "season": 2026,
+          "att": 20,
+          "cmp": 12,
+          "yds": 129,
+          "car": 2,
+          "ryds": 12
+        },
+        {
+          "eventId": "401856788",
+          "gameDate": "2026-09-12T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 30,
+          "cmp": 21,
+          "yds": 191,
+          "car": 8,
+          "ryds": 22
+        },
+        {
+          "eventId": "401858471",
+          "gameDate": "2026-09-19T20:00:00.000+00:00",
+          "season": 2026,
+          "att": 12,
+          "cmp": 12,
+          "yds": 153,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401858463",
+          "gameDate": "2026-09-26T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 35,
+          "cmp": 21,
+          "yds": 227,
+          "car": 3,
+          "ryds": -4
+        },
+        {
+          "eventId": "401858473",
+          "gameDate": "2026-10-03T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 12,
+          "yds": 132,
+          "car": 4,
+          "ryds": -14
+        },
+        {
+          "eventId": "401858497",
+          "gameDate": "2026-10-24T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 21,
+          "cmp": 11,
+          "yds": 136,
+          "car": 3,
+          "ryds": 6
+        },
+        {
+          "eventId": "401858502",
+          "gameDate": "2026-10-31T16:00:00.000+00:00",
+          "season": 2026,
+          "att": 24,
+          "cmp": 20,
+          "yds": 222,
+          "car": 4,
+          "ryds": 11
+        },
+        {
+          "eventId": "401858513",
+          "gameDate": "2026-11-08T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 21,
+          "cmp": 16,
+          "yds": 126,
+          "car": 3,
+          "ryds": 18
+        },
+        {
+          "eventId": "401858519",
+          "gameDate": "2026-11-15T00:30:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 20,
+          "yds": 188,
+          "car": 10,
+          "ryds": 32
+        },
+        {
+          "eventId": "401858527",
+          "gameDate": "2026-11-21T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 26,
+          "cmp": 13,
+          "yds": 138,
+          "car": 8,
+          "ryds": 32
+        },
+        {
+          "eventId": "401858536",
+          "gameDate": "2026-11-27T17:08:00.000+00:00",
+          "season": 2026,
+          "att": 18,
+          "cmp": 13,
+          "yds": 173,
+          "car": 12,
+          "ryds": 48
+        }
+      ]
+    },
+    "4870513": {
+      "athlete_id": "4870513",
+      "seasons_queried": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "games": [
+        {
+          "eventId": "401415255",
+          "gameDate": "2022-11-13T03:30:00.000+00:00",
+          "season": 2022,
+          "att": 4,
+          "cmp": 3,
+          "yds": 43,
+          "car": 1,
+          "ryds": 1
+        },
+        {
+          "eventId": "401523997",
+          "gameDate": "2023-09-02T19:30:00.000+00:00",
+          "season": 2023,
+          "att": 7,
+          "cmp": 3,
+          "yds": 20,
+          "car": 3,
+          "ryds": 12
+        },
+        {
+          "eventId": "401525827",
+          "gameDate": "2023-09-09T23:00:00.000+00:00",
+          "season": 2023,
+          "att": 8,
+          "cmp": 5,
+          "yds": 67,
+          "car": 3,
+          "ryds": -11
+        },
+        {
+          "eventId": "401532582",
+          "gameDate": "2023-09-16T16:00:00.000+00:00",
+          "season": 2023,
+          "att": 3,
+          "cmp": 3,
+          "yds": 57,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401531429",
+          "gameDate": "2023-09-30T20:00:00.000+00:00",
+          "season": 2023,
+          "att": 14,
+          "cmp": 11,
+          "yds": 175,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401532592",
+          "gameDate": "2023-10-08T00:00:00.000+00:00",
+          "season": 2023,
+          "att": 16,
+          "cmp": 9,
+          "yds": 155,
+          "car": 8,
+          "ryds": 39
+        },
+        {
+          "eventId": "401532593",
+          "gameDate": "2023-10-15T02:00:00.000+00:00",
+          "season": 2023,
+          "att": 16,
+          "cmp": 10,
+          "yds": 110,
+          "car": 2,
+          "ryds": 1
+        },
+        {
+          "eventId": "401532607",
+          "gameDate": "2023-10-28T21:30:00.000+00:00",
+          "season": 2023,
+          "att": 15,
+          "cmp": 12,
+          "yds": 147,
+          "car": 5,
+          "ryds": 24
+        },
+        {
+          "eventId": "401532608",
+          "gameDate": "2023-11-05T02:00:00.000+00:00",
+          "season": 2023,
+          "att": 42,
+          "cmp": 22,
+          "yds": 258,
+          "car": 9,
+          "ryds": 61
+        },
+        {
+          "eventId": "401532616",
+          "gameDate": "2023-11-12T03:00:00.000+00:00",
+          "season": 2023,
+          "att": 11,
+          "cmp": 6,
+          "yds": 202,
+          "car": 3,
+          "ryds": -6
+        },
+        {
+          "eventId": "401643700",
+          "gameDate": "2024-08-31T20:00:00.000+00:00",
+          "season": 2024,
+          "att": 31,
+          "cmp": 22,
+          "yds": 280,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401628469",
+          "gameDate": "2024-09-08T02:00:00.000+00:00",
+          "season": 2024,
+          "att": 40,
+          "cmp": 17,
+          "yds": 148,
+          "car": 2,
+          "ryds": 7
+        },
+        {
+          "eventId": "401637162",
+          "gameDate": "2024-09-22T01:45:00.000+00:00",
+          "season": 2024,
+          "att": 18,
+          "cmp": 13,
+          "yds": 188,
+          "car": 2,
+          "ryds": 12
+        },
+        {
+          "eventId": "401643719",
+          "gameDate": "2024-09-29T02:00:00.000+00:00",
+          "season": 2024,
+          "att": 21,
+          "cmp": 12,
+          "yds": 184,
+          "car": 3,
+          "ryds": 20
+        },
+        {
+          "eventId": "401643723",
+          "gameDate": "2024-10-05T23:00:00.000+00:00",
+          "season": 2024,
+          "att": 25,
+          "cmp": 21,
+          "yds": 256,
+          "car": 2,
+          "ryds": -5
+        },
+        {
+          "eventId": "401643728",
+          "gameDate": "2024-10-13T03:00:00.000+00:00",
+          "season": 2024,
+          "att": 25,
+          "cmp": 17,
+          "yds": 217,
+          "car": 4,
+          "ryds": 4
+        },
+        {
+          "eventId": "401643740",
+          "gameDate": "2024-10-26T02:30:00.000+00:00",
+          "season": 2024,
+          "att": 33,
+          "cmp": 18,
+          "yds": 209,
+          "car": 3,
+          "ryds": 58
+        },
+        {
+          "eventId": "401643747",
+          "gameDate": "2024-11-02T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 32,
+          "cmp": 24,
+          "yds": 307,
+          "car": 4,
+          "ryds": 25
+        },
+        {
+          "eventId": "401643752",
+          "gameDate": "2024-11-10T01:00:00.000+00:00",
+          "season": 2024,
+          "att": 20,
+          "cmp": 9,
+          "yds": 119,
+          "car": 8,
+          "ryds": 58
+        },
+        {
+          "eventId": "401643758",
+          "gameDate": "2024-11-17T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 30,
+          "cmp": 22,
+          "yds": 286,
+          "car": 6,
+          "ryds": 5
+        },
+        {
+          "eventId": "401643764",
+          "gameDate": "2024-11-24T00:00:00.000+00:00",
+          "season": 2024,
+          "att": 26,
+          "cmp": 14,
+          "yds": 167,
+          "car": 5,
+          "ryds": -6
+        },
+        {
+          "eventId": "401643769",
+          "gameDate": "2024-11-29T17:00:00.000+00:00",
+          "season": 2024,
+          "att": 33,
+          "cmp": 17,
+          "yds": 195,
+          "car": 8,
+          "ryds": 37
+        },
+        {
+          "eventId": "401673468",
+          "gameDate": "2024-12-07T01:00:00.000+00:00",
+          "season": 2024,
+          "att": 27,
+          "cmp": 18,
+          "yds": 158,
+          "car": 3,
+          "ryds": 9
+        },
+        {
+          "eventId": "401677181",
+          "gameDate": "2025-01-01T00:30:00.000+00:00",
+          "season": 2024,
+          "att": 35,
+          "cmp": 23,
+          "yds": 304,
+          "car": 7,
+          "ryds": -3
+        },
+        {
+          "eventId": "401762522",
+          "gameDate": "2025-08-28T21:30:00.000+00:00",
+          "season": 2025,
+          "att": 46,
+          "cmp": 25,
+          "yds": 225,
+          "car": 11,
+          "ryds": 31
+        },
+        {
+          "eventId": "401760363",
+          "gameDate": "2025-09-06T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 26,
+          "cmp": 16,
+          "yds": 307,
+          "car": 4,
+          "ryds": 35
+        },
+        {
+          "eventId": "401760372",
+          "gameDate": "2025-09-20T23:00:00.000+00:00",
+          "season": 2025,
+          "att": 23,
+          "cmp": 13,
+          "yds": 276,
+          "car": 0,
+          "ryds": 0
+        },
+        {
+          "eventId": "401760379",
+          "gameDate": "2025-09-27T23:30:00.000+00:00",
+          "season": 2025,
+          "att": 37,
+          "cmp": 25,
+          "yds": 321,
+          "car": 2,
+          "ryds": -14
+        },
+        {
+          "eventId": "401757165",
+          "gameDate": "2025-10-04T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 37,
+          "cmp": 22,
+          "yds": 215,
+          "car": 13,
+          "ryds": 5
+        },
+        {
+          "eventId": "401760387",
+          "gameDate": "2025-10-12T01:45:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 21,
+          "yds": 226,
+          "car": 7,
+          "ryds": -19
+        },
+        {
+          "eventId": "401760393",
+          "gameDate": "2025-10-18T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 23,
+          "cmp": 14,
+          "yds": 253,
+          "car": 4,
+          "ryds": 23
+        },
+        {
+          "eventId": "401760397",
+          "gameDate": "2025-10-25T02:00:00.000+00:00",
+          "season": 2025,
+          "att": 28,
+          "cmp": 15,
+          "yds": 175,
+          "car": 8,
+          "ryds": 15
+        },
+        {
+          "eventId": "401760402",
+          "gameDate": "2025-11-01T19:30:00.000+00:00",
+          "season": 2025,
+          "att": 4,
+          "cmp": 1,
+          "yds": -4,
+          "car": 1,
+          "ryds": -6
+        },
+        {
+          "eventId": "401777326",
+          "gameDate": "2025-12-06T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 31,
+          "cmp": 17,
+          "yds": 289,
+          "car": 4,
+          "ryds": 10
+        },
+        {
+          "eventId": "401778302",
+          "gameDate": "2025-12-14T01:00:00.000+00:00",
+          "season": 2025,
+          "att": 16,
+          "cmp": 7,
+          "yds": 51,
+          "car": 3,
+          "ryds": 1
+        },
+        {
+          "eventId": "401858433",
+          "gameDate": "2026-09-05T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 15,
+          "yds": 181,
+          "car": 7,
+          "ryds": 5
+        },
+        {
+          "eventId": "401860881",
+          "gameDate": "2026-09-12T22:00:00.000+00:00",
+          "season": 2026,
+          "att": 28,
+          "cmp": 17,
+          "yds": 221,
+          "car": 3,
+          "ryds": 10
+        },
+        {
+          "eventId": "401860885",
+          "gameDate": "2026-09-20T02:00:00.000+00:00",
+          "season": 2026,
+          "att": 31,
+          "cmp": 22,
+          "yds": 208,
+          "car": 3,
+          "ryds": 19
+        },
+        {
+          "eventId": "401860897",
+          "gameDate": "2026-09-26T19:30:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 16,
+          "yds": 204,
+          "car": 4,
+          "ryds": 29
+        },
+        {
+          "eventId": "401860898",
+          "gameDate": "2026-10-03T23:30:00.000+00:00",
+          "season": 2026,
+          "att": 21,
+          "cmp": 17,
+          "yds": 244,
+          "car": 7,
+          "ryds": 42
+        },
+        {
+          "eventId": "401860901",
+          "gameDate": "2026-10-11T02:30:00.000+00:00",
+          "season": 2026,
+          "att": 34,
+          "cmp": 23,
+          "yds": 238,
+          "car": 5,
+          "ryds": 5
+        },
+        {
+          "eventId": "401860907",
+          "gameDate": "2026-10-24T22:00:00.000+00:00",
+          "season": 2026,
+          "att": 23,
+          "cmp": 14,
+          "yds": 149,
+          "car": 4,
+          "ryds": 34
+        },
+        {
+          "eventId": "401860908",
+          "gameDate": "2026-11-01T02:00:00.000+00:00",
+          "season": 2026,
+          "att": 33,
+          "cmp": 24,
+          "yds": 236,
+          "car": 7,
+          "ryds": -2
+        },
+        {
+          "eventId": "401860914",
+          "gameDate": "2026-11-14T23:00:00.000+00:00",
+          "season": 2026,
+          "att": 32,
+          "cmp": 23,
+          "yds": 371,
+          "car": 4,
+          "ryds": 18
+        },
+        {
+          "eventId": "401860925",
+          "gameDate": "2026-11-22T02:30:00.000+00:00",
+          "season": 2026,
+          "att": 35,
+          "cmp": 23,
+          "yds": 311,
+          "car": 5,
+          "ryds": 12
+        },
+        {
+          "eventId": "401860926",
+          "gameDate": "2026-11-28T23:00:00.000+00:00",
+          "season": 2026,
+          "att": 27,
+          "cmp": 20,
+          "yds": 301,
+          "car": 1,
+          "ryds": 1
+        },
+        {
+          "eventId": "401869542",
+          "gameDate": "2026-12-05T01:00:00.000+00:00",
+          "season": 2026,
+          "att": 29,
+          "cmp": 15,
+          "yds": 183,
+          "car": 5,
+          "ryds": 31
+        }
+      ]
+    }
+  }
+}

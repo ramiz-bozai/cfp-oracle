@@ -1,0 +1,313 @@
+{
+  "lens": "qb-experience",
+  "as_of": "2026-12-18T00:00:00Z",
+  "feature_definition": "x = log(1 + home_career_starts) - log(1 + away_career_starts), where career_starts is prior games with passingAttempts >= 10 or (passingAttempts + rushingAttempts) >= 15",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "qb_id": "4685578",
+      "qb_name": "Gunner Stockton",
+      "last_game": "TEX VS UGA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4685578",
+        "name": "Gunner Stockton",
+        "displayValue": "20/25, 255 YDS, 1 TD"
+      },
+      "career_starts": 31,
+      "log1p_starts": 3.4657,
+      "career_gp": 35,
+      "career_att": 763,
+      "career_seasons": 4
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "qb_id": "5105849",
+      "qb_name": "Devon Dampier",
+      "last_game": "TTU VS UTAH (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5105849",
+        "name": "Devon Dampier",
+        "displayValue": "23/40, 401 YDS, 4 TD, 1 INT"
+      },
+      "career_starts": 39,
+      "log1p_starts": 3.6889,
+      "career_gp": 46,
+      "career_att": 1155,
+      "career_seasons": 4
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "qb_id": "5079369",
+      "qb_name": "CJ Carr",
+      "last_game": "ND @ SYR (2026-11-28)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5079369",
+        "name": "CJ Carr",
+        "displayValue": "15/23, 269 YDS, 3 TD, 1 INT"
+      },
+      "career_starts": 23,
+      "log1p_starts": 3.1781,
+      "career_gp": 24,
+      "career_att": 635,
+      "career_seasons": 2
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "qb_id": "4920227",
+      "qb_name": "Gio Lopez",
+      "last_game": "WAKE VS MIA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4920227",
+        "name": "Gio Lopez",
+        "displayValue": "13/19, 206 YDS, 2 TD, 1 INT"
+      },
+      "career_starts": 37,
+      "log1p_starts": 3.6376,
+      "career_gp": 39,
+      "career_att": 950,
+      "career_seasons": 4
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "qb_id": "4870906",
+      "qb_name": "Arch Manning",
+      "last_game": "TEX VS UGA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4870906",
+        "name": "Arch Manning",
+        "displayValue": "20/36, 194 YDS, 1 TD, 1 INT"
+      },
+      "career_starts": 29,
+      "log1p_starts": 3.4012,
+      "career_gp": 37,
+      "career_att": 883,
+      "career_seasons": 4
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "qb_id": "5141571",
+      "qb_name": "George MacIntyre",
+      "last_game": "TENN @ VAN (2026-11-29)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5141571",
+        "name": "George MacIntyre",
+        "displayValue": "19/29, 165 YDS, 2 TD, 1 INT"
+      },
+      "career_starts": 8,
+      "log1p_starts": 2.1972,
+      "career_gp": 12,
+      "career_att": 193,
+      "career_seasons": 2
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "qb_id": "5121169",
+      "qb_name": "Darian Mensah",
+      "last_game": "WAKE VS MIA (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5121169",
+        "name": "Darian Mensah",
+        "displayValue": "28/32, 222 YDS, 2 TD"
+      },
+      "career_starts": 40,
+      "log1p_starts": 3.7136,
+      "career_gp": 40,
+      "career_att": 1213,
+      "career_seasons": 3
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "qb_id": "5141367",
+      "qb_name": "Bear Bachmeier",
+      "last_game": "CIN @ BYU (2026-11-28)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5141367",
+        "name": "Bear Bachmeier",
+        "displayValue": "21/28, 332 YDS, 3 TD"
+      },
+      "career_starts": 26,
+      "log1p_starts": 3.2958,
+      "career_gp": 26,
+      "career_att": 714,
+      "career_seasons": 2
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "qb_id": "4685401",
+      "qb_name": "Josh Hoover",
+      "last_game": "UCLA VS IU (2026-12-06)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4685401",
+        "name": "Josh Hoover",
+        "displayValue": "8/13, 115 YDS, 2 TD"
+      },
+      "career_starts": 44,
+      "log1p_starts": 3.8067,
+      "career_gp": 46,
+      "career_att": 1437,
+      "career_seasons": 5
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "qb_id": "4773919",
+      "qb_name": "Thomas Castellanos",
+      "last_game": "TTU VS UTAH (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4773919",
+        "name": "Thomas Castellanos",
+        "displayValue": "17/33, 206 YDS, 3 TD"
+      },
+      "career_starts": 39,
+      "log1p_starts": 3.6889,
+      "career_gp": 48,
+      "career_att": 969,
+      "career_seasons": 5
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "qb_id": "5089314",
+      "qb_name": "Hank Brown",
+      "last_game": "NEB @ IOWA (2026-11-27)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "5089314",
+        "name": "Hank Brown",
+        "displayValue": "13/18, 173 YDS, 1 TD"
+      },
+      "career_starts": 14,
+      "log1p_starts": 2.7081,
+      "career_gp": 18,
+      "career_att": 336,
+      "career_seasons": 4
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "qb_id": "4870513",
+      "qb_name": "Maddux Madsen",
+      "last_game": "SDSU @ BOIS (2026-12-05)",
+      "season_leader_matches": true,
+      "season_passing_leader": {
+        "id": "4870513",
+        "name": "Maddux Madsen",
+        "displayValue": "15/29, 183 YDS, 1 INT"
+      },
+      "career_starts": 42,
+      "log1p_starts": 3.7612,
+      "career_gp": 47,
+      "career_att": 1179,
+      "career_seasons": 5
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "kickoff": "2026-12-19T01:00:00Z",
+      "home_id": "252",
+      "home_name": "BYU",
+      "home_qb": "Bear Bachmeier",
+      "home_starts": 26,
+      "away_id": "84",
+      "away_name": "Indiana",
+      "away_qb": "Josh Hoover",
+      "away_starts": 44,
+      "x": -0.5108,
+      "favors": "Indiana",
+      "favors_id": "84"
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "home_id": "2633",
+      "home_name": "Tennessee",
+      "home_qb": "George MacIntyre",
+      "home_starts": 8,
+      "away_id": "2294",
+      "away_name": "Iowa",
+      "away_qb": "Hank Brown",
+      "away_starts": 14,
+      "x": -0.5108,
+      "favors": "Iowa",
+      "favors_id": "2294"
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "kickoff": "2026-12-19T20:30:00Z",
+      "home_id": "251",
+      "home_name": "Texas",
+      "home_qb": "Arch Manning",
+      "home_starts": 29,
+      "away_id": "68",
+      "away_name": "Boise State",
+      "away_qb": "Maddux Madsen",
+      "away_starts": 42,
+      "x": -0.36,
+      "favors": "Boise State",
+      "favors_id": "68"
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "kickoff": "2026-12-20T00:30:00Z",
+      "home_id": "2390",
+      "home_name": "Miami",
+      "home_qb": "Darian Mensah",
+      "home_starts": 40,
+      "away_id": "2641",
+      "away_name": "Texas Tech",
+      "away_qb": "Thomas Castellanos",
+      "away_starts": 39,
+      "x": 0.0247,
+      "favors": "Miami",
+      "favors_id": "2390"
+    }
+  ]
+}
