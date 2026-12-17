@@ -8,6 +8,8 @@ import { fetchMarkets, type Markets } from "./sources/markets";
 import { fetchNews, type NewsData } from "./sources/news";
 import { fetchGameWeather, fetchWinterClimate, type Weather } from "./sources/weather";
 import seed from "../data/seed.json";
+import bundledLedger from "../data/ledger.json";
+import type { Ledger } from "./ledger";
 
 export type TeamData = { stats: TeamStats; games: GameResult[]; climateF: number | null };
 export type Snapshot = {
@@ -127,4 +129,28 @@ export async function getSnapshot(): Promise<Snapshot> {
   await load();
   kick();
   return current!;
+}
+
+const LEDGER_URL = process.env.CFP_LEDGER_URL || "https://raw.githubusercontent.com/ramiz-bozai/cfp-oracle/main/src/data/ledger.json";
+const LEDGER_TTL = 2 * 60 * 1000;
+let ledger: { at: number; data: Ledger } | null = null;
+
+const newer = (a: Ledger, b: Ledger) => (a.updatedAt ?? "") >= (b.updatedAt ?? "");
+
+/** Locked picks and final scores. Read live from GitHub so game-day updates show up without a redeploy. */
+export async function getLedger(): Promise<Ledger> {
+  if (ledger && Date.now() - ledger.at < LEDGER_TTL) return ledger.data;
+  const local = bundledLedger as unknown as Ledger;
+  let data = ledger?.data ?? local;
+  try {
+    const res = await fetch(`${LEDGER_URL}?t=${Math.floor(Date.now() / LEDGER_TTL)}`, { cache: "no-store", signal: AbortSignal.timeout(4000) });
+    if (res.ok) {
+      const remote = (await res.json()) as Ledger;
+      data = newer(remote, local) ? remote : local;
+    }
+  } catch (e) {
+    console.warn("[data] ledger fetch failed:", (e as Error).message);
+  }
+  ledger = { at: Date.now(), data };
+  return data;
 }

@@ -99,3 +99,27 @@ export async function fetchOdds(eventId: string): Promise<Odds | null> {
   }
   return { provider: item.provider?.name ?? "Sportsbook", details: item.details ?? "", overUnder: item.overUnder ?? null, spreads, predictor };
 }
+
+export type GameStatus = { state: "pre" | "in" | "post"; completed: boolean; date: string; detail: string; teams: { id: string; score: number | null; winner: boolean }[] };
+
+type StatusResp = {
+  header: {
+    competitions: {
+      date: string;
+      status: { type: { state: "pre" | "in" | "post"; completed: boolean; detail?: string } };
+      competitors: { team: { id: string }; score?: string; winner?: boolean }[];
+    }[];
+  };
+};
+
+export async function fetchGameStatus(eventId: string): Promise<GameStatus> {
+  const d = await getJson<StatusResp>(`${SITE}/summary?event=${eventId}`);
+  const c = d.header.competitions[0];
+  return {
+    state: c.status.type.state,
+    completed: !!c.status.type.completed,
+    date: c.date,
+    detail: c.status.type.detail ?? "",
+    teams: c.competitors.map((x) => ({ id: x.team.id, score: num(x.score), winner: !!x.winner })),
+  };
+}

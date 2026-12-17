@@ -4,11 +4,14 @@ import { motion } from "framer-motion";
 import { useEffect } from "react";
 import type { GamePick, ModeId } from "@/lib/engines";
 import type { ViewData, ViewSlot, ViewTeam } from "@/lib/view";
+import type { Final, LockedPick } from "@/lib/ledger";
 import { MODES, vivid } from "./theme";
 
 type Props = {
   slot: ViewSlot;
   game: GamePick;
+  final?: Final;
+  lock?: LockedPick;
   teams: Record<string, ViewTeam>;
   mode: ModeId;
   quotes: ViewData["quotes"];
@@ -16,7 +19,7 @@ type Props = {
   onClose: () => void;
 };
 
-export default function GameDrawer({ slot, game, teams, mode, quotes, sentiment, onClose }: Props) {
+export default function GameDrawer({ slot, game, final, lock, teams, mode, quotes, sentiment, onClose }: Props) {
   const A = teams[game.a];
   const B = teams[game.b];
   const ca = vivid(A.color, A.alt);
@@ -52,13 +55,13 @@ export default function GameDrawer({ slot, game, teams, mode, quotes, sentiment,
           </div>
           <div className="d-teams">
             {[A, B].map((t, i) => (
-              <div key={t.id} className={`d-team ${game.winner === t.id ? "win" : ""}`}>
+              <div key={t.id} className={`d-team ${(final?.winner ?? game.winner) === t.id ? "win" : ""}`}>
                 <img src={t.logo} alt="" width={72} height={72} />
                 <div className="d-school">{t.school}</div>
                 <div className="d-meta">
                   #{t.seed} · {t.record} · {t.conf}
                 </div>
-                <div className="d-score">{i === 0 ? game.scoreA : game.scoreB}</div>
+                <div className="d-score">{final ? (t.id === final.a ? final.scoreA : final.scoreB) : i === 0 ? game.scoreA : game.scoreB}</div>
               </div>
             ))}
           </div>
@@ -68,6 +71,14 @@ export default function GameDrawer({ slot, game, teams, mode, quotes, sentiment,
             <span className="r">{Math.round((1 - game.pA) * 100)}%</span>
           </div>
           <p className="d-headline">“{game.headline}”</p>
+          {final && (
+            <div className={`d-result ${lock ? (lock.winner === final.winner ? "hit" : "miss") : ""}`}>
+              <b>Final.</b> {teams[final.winner].school} won.{" "}
+              {lock
+                ? `${MODES[mode].name} locked ${teams[lock.winner].school} at ${Math.round((lock.winner === final.a ? lock.pA : 1 - lock.pA) * 100)}% before kickoff: ${lock.winner === final.winner ? "called it." : "missed."}`
+                : "No pick was locked for this lens before kickoff."}
+            </div>
+          )}
         </div>
 
         <div className="d-section">
