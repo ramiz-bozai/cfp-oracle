@@ -25,7 +25,7 @@ export default function GameDrawer({ slot, game, final, lock, teams, mode, quote
   const ca = vivid(A.color, A.alt);
   const cb = vivid(B.color, B.alt);
   const maxPts = Math.max(4, ...game.factors.map((f) => Math.abs(f.pts)));
-  const winner = teams[game.winner];
+  const favored = teams[game.pA >= 0.5 ? game.a : game.b];
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -113,7 +113,7 @@ export default function GameDrawer({ slot, game, final, lock, teams, mode, quote
             );
           })}
           <div className="f-total">
-            Net edge: <strong>{winner.school} by {Math.abs(game.edge).toFixed(1)}</strong>
+            Net edge: <strong>{favored.school} by {Math.abs(game.edge).toFixed(1)}</strong>
           </div>
         </div>
 
