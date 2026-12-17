@@ -1,0 +1,261 @@
+{
+  "lens": "schedule-strength",
+  "season": 2026,
+  "cutoffUtc": "2026-12-19T01:00:00Z",
+  "feature": "sos_srs (SOS_home - SOS_away, points of mean opponent SRS)",
+  "fbsTeamsRated": 138,
+  "estimatedHfa2026": 3.01,
+  "fcsRating2026": -21.296,
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "conf": "SEC",
+      "record": "12-1",
+      "sos": 3.291,
+      "sosRankFbs": 24,
+      "srs": 23.458,
+      "rawMargin": 29.154,
+      "owp": 0.5433
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "conf": "Big 12",
+      "record": "13-0",
+      "sos": 2.04,
+      "sosRankFbs": 39,
+      "srs": 16.698,
+      "rawMargin": 18.385,
+      "owp": 0.5497
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "conf": "Independent",
+      "record": "11-1",
+      "sos": 1.78,
+      "sosRankFbs": 42,
+      "srs": 20.581,
+      "rawMargin": 26.083,
+      "owp": 0.5385
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "conf": "ACC",
+      "record": "12-1",
+      "sos": -0.237,
+      "sosRankFbs": 63,
+      "srs": 16.507,
+      "rawMargin": 25.923,
+      "owp": 0.5142
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "conf": "SEC",
+      "record": "10-3",
+      "sos": 8.867,
+      "sosRankFbs": 1,
+      "srs": 16.827,
+      "rawMargin": 12.231,
+      "owp": 0.6585
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "conf": "SEC",
+      "record": "10-2",
+      "sos": 2.921,
+      "sosRankFbs": 27,
+      "srs": 16.316,
+      "rawMargin": 16.583,
+      "owp": 0.5059
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "conf": "ACC",
+      "record": "11-2",
+      "sos": 2.193,
+      "sosRankFbs": 36,
+      "srs": 16.549,
+      "rawMargin": 21.692,
+      "owp": 0.619
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "conf": "Big 12",
+      "record": "10-2",
+      "sos": 2.711,
+      "sosRankFbs": 29,
+      "srs": 12.035,
+      "rawMargin": 13.0,
+      "owp": 0.5494
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "conf": "Big Ten",
+      "record": "11-2",
+      "sos": 1.483,
+      "sosRankFbs": 49,
+      "srs": 13.79,
+      "rawMargin": 17.538,
+      "owp": 0.5316
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "conf": "Big 12",
+      "record": "11-2",
+      "sos": 1.61,
+      "sosRankFbs": 43,
+      "srs": 13.618,
+      "rawMargin": 13.538,
+      "owp": 0.5421
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "conf": "Big Ten",
+      "record": "10-2",
+      "sos": 0.741,
+      "sosRankFbs": 54,
+      "srs": 13.104,
+      "rawMargin": 16.833,
+      "owp": 0.4888
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "conf": "Pac-12",
+      "record": "11-2",
+      "sos": -3.194,
+      "sosRankFbs": 83,
+      "srs": 8.473,
+      "rawMargin": 12.231,
+      "owp": 0.4764
+    }
+  },
+  "firstRound": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "matchup": "BYU vs Indiana",
+      "home": {
+        "id": "252",
+        "name": "BYU",
+        "sos": 2.711,
+        "srs": 12.035,
+        "owp": 0.5494
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana",
+        "sos": 1.483,
+        "srs": 13.79,
+        "owp": 0.5316
+      },
+      "x": 1.227,
+      "favors": "BYU",
+      "favorsId": "252",
+      "vegasLine": "IU -1.5"
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "matchup": "Tennessee vs Iowa",
+      "home": {
+        "id": "2633",
+        "name": "Tennessee",
+        "sos": 2.921,
+        "srs": 16.316,
+        "owp": 0.5059
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa",
+        "sos": 0.741,
+        "srs": 13.104,
+        "owp": 0.4888
+      },
+      "x": 2.18,
+      "favors": "Tennessee",
+      "favorsId": "2633",
+      "vegasLine": "TENN -4.5"
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "matchup": "Texas vs Boise State",
+      "home": {
+        "id": "251",
+        "name": "Texas",
+        "sos": 8.867,
+        "srs": 16.827,
+        "owp": 0.6585
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State",
+        "sos": -3.194,
+        "srs": 8.473,
+        "owp": 0.4764
+      },
+      "x": 12.062,
+      "favors": "Texas",
+      "favorsId": "251",
+      "vegasLine": "TEX -18.5"
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "matchup": "Miami vs Texas Tech",
+      "home": {
+        "id": "2390",
+        "name": "Miami",
+        "sos": 2.193,
+        "srs": 16.549,
+        "owp": 0.619
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech",
+        "sos": 1.61,
+        "srs": 13.618,
+        "owp": 0.5421
+      },
+      "x": 0.583,
+      "favors": "Miami",
+      "favorsId": "2390",
+      "vegasLine": "MIA -8.5"
+    }
+  ]
+}
