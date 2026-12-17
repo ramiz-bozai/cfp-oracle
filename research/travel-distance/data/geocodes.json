@@ -1,0 +1,1194 @@
+{
+  "Akron|OH|USA": {
+    "lat": 41.08144,
+    "lon": -81.51901,
+    "matched_name": "Akron",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Albuquerque|NM|USA": {
+    "lat": 35.08449,
+    "lon": -106.65114,
+    "matched_name": "Albuquerque",
+    "matched_admin1": "New Mexico",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Ames|IA|USA": {
+    "lat": 42.03471,
+    "lon": -93.61994,
+    "matched_name": "Ames",
+    "matched_admin1": "Iowa",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Ann Arbor|MI|USA": {
+    "lat": 42.27756,
+    "lon": -83.74088,
+    "matched_name": "Ann Arbor",
+    "matched_admin1": "Michigan",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Annapolis|MD|USA": {
+    "lat": 38.97859,
+    "lon": -76.49184,
+    "matched_name": "Annapolis",
+    "matched_admin1": "Maryland",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Arlington|TX|USA": {
+    "lat": 32.73569,
+    "lon": -97.10807,
+    "matched_name": "Arlington",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Athens|GA|USA": {
+    "lat": 33.96095,
+    "lon": -83.37794,
+    "matched_name": "Athens",
+    "matched_admin1": "Georgia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Athens|OH|USA": {
+    "lat": 39.32924,
+    "lon": -82.10126,
+    "matched_name": "Athens",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Atlanta|GA|USA": {
+    "lat": 33.749,
+    "lon": -84.38798,
+    "matched_name": "Atlanta",
+    "matched_admin1": "Georgia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Auburn|AL|USA": {
+    "lat": 32.60986,
+    "lon": -85.48078,
+    "matched_name": "Auburn",
+    "matched_admin1": "Alabama",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Austin|TX|USA": {
+    "lat": 30.26715,
+    "lon": -97.74306,
+    "matched_name": "Austin",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Baton Rouge|LA|USA": {
+    "lat": 30.44332,
+    "lon": -91.18747,
+    "matched_name": "Baton Rouge",
+    "matched_admin1": "Louisiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Berkeley|CA|USA": {
+    "lat": 37.87159,
+    "lon": -122.27275,
+    "matched_name": "Berkeley",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Birmingham|AL|USA": {
+    "lat": 33.52066,
+    "lon": -86.80249,
+    "matched_name": "Birmingham",
+    "matched_admin1": "Alabama",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Blacksburg|VA|USA": {
+    "lat": 37.22957,
+    "lon": -80.41394,
+    "matched_name": "Blacksburg",
+    "matched_admin1": "Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Bloomington|IN|USA": {
+    "lat": 39.16533,
+    "lon": -86.52639,
+    "matched_name": "Bloomington",
+    "matched_admin1": "Indiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Boca Raton|FL|USA": {
+    "lat": 26.35869,
+    "lon": -80.0831,
+    "matched_name": "Boca Raton",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Boise|ID|USA": {
+    "lat": 43.6135,
+    "lon": -116.20345,
+    "matched_name": "Boise",
+    "matched_admin1": "Idaho",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Boone|NC|USA": {
+    "lat": 36.21679,
+    "lon": -81.67455,
+    "matched_name": "Boone",
+    "matched_admin1": "North Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Boston|MA|USA": {
+    "lat": 42.35843,
+    "lon": -71.05977,
+    "matched_name": "Boston",
+    "matched_admin1": "Massachusetts",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Boulder|CO|USA": {
+    "lat": 40.01499,
+    "lon": -105.27055,
+    "matched_name": "Boulder",
+    "matched_admin1": "Colorado",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Bowling Green|KY|USA": {
+    "lat": 36.99032,
+    "lon": -86.4436,
+    "matched_name": "Bowling Green",
+    "matched_admin1": "Kentucky",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Bowling Green|OH|USA": {
+    "lat": 41.37477,
+    "lon": -83.65132,
+    "matched_name": "Bowling Green",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Bronx|NY|USA": {
+    "lat": 40.84665,
+    "lon": -73.87859,
+    "matched_name": "The Bronx, Bronx County, New York, United States",
+    "matched_admin1": "NY",
+    "matched_country": "USA",
+    "source": "nominatim"
+  },
+  "Buffalo|NY|USA": {
+    "lat": 42.88645,
+    "lon": -78.87837,
+    "matched_name": "Buffalo",
+    "matched_admin1": "New York",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Chapel Hill|NC|USA": {
+    "lat": 35.9132,
+    "lon": -79.05584,
+    "matched_name": "Chapel Hill",
+    "matched_admin1": "North Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Charlottesville|VA|USA": {
+    "lat": 38.02931,
+    "lon": -78.47668,
+    "matched_name": "Charlottesville",
+    "matched_admin1": "Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Charlotte|NC|USA": {
+    "lat": 35.22709,
+    "lon": -80.84313,
+    "matched_name": "Charlotte",
+    "matched_admin1": "North Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Chestnut Hill|MA|USA": {
+    "lat": 42.33065,
+    "lon": -71.16616,
+    "matched_name": "Chestnut Hill",
+    "matched_admin1": "Massachusetts",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Cincinnati|OH|USA": {
+    "lat": 39.12711,
+    "lon": -84.51439,
+    "matched_name": "Cincinnati",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Clemson|SC|USA": {
+    "lat": 34.68344,
+    "lon": -82.83737,
+    "matched_name": "Clemson",
+    "matched_admin1": "South Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "College Park|MD|USA": {
+    "lat": 38.98067,
+    "lon": -76.93692,
+    "matched_name": "College Park",
+    "matched_admin1": "Maryland",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "College Station|TX|USA": {
+    "lat": 30.62798,
+    "lon": -96.33441,
+    "matched_name": "College Station",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Columbia|MO|USA": {
+    "lat": 38.95171,
+    "lon": -92.33407,
+    "matched_name": "Columbia",
+    "matched_admin1": "Missouri",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Columbia|SC|USA": {
+    "lat": 34.00071,
+    "lon": -81.03481,
+    "matched_name": "Columbia",
+    "matched_admin1": "South Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Columbus|OH|USA": {
+    "lat": 39.96118,
+    "lon": -82.99879,
+    "matched_name": "Columbus",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Conway|SC|USA": {
+    "lat": 33.836,
+    "lon": -79.04781,
+    "matched_name": "Conway",
+    "matched_admin1": "South Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Corvallis|OR|USA": {
+    "lat": 44.56457,
+    "lon": -123.26204,
+    "matched_name": "Corvallis",
+    "matched_admin1": "Oregon",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Dallas|TX|USA": {
+    "lat": 32.78306,
+    "lon": -96.80667,
+    "matched_name": "Dallas",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Dekalb|IL|USA": {
+    "lat": 41.92947,
+    "lon": -88.75036,
+    "matched_name": "DeKalb",
+    "matched_admin1": "Illinois",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Denton|TX|USA": {
+    "lat": 33.21484,
+    "lon": -97.13307,
+    "matched_name": "Denton",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Detroit|MI|USA": {
+    "lat": 42.33143,
+    "lon": -83.04575,
+    "matched_name": "Detroit",
+    "matched_admin1": "Michigan",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Durham|NC|USA": {
+    "lat": 35.99403,
+    "lon": -78.89862,
+    "matched_name": "Durham",
+    "matched_admin1": "North Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "East Hartford|CT|USA": {
+    "lat": 41.78232,
+    "lon": -72.61203,
+    "matched_name": "East Hartford",
+    "matched_admin1": "Connecticut",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "East Lansing|MI|USA": {
+    "lat": 42.73698,
+    "lon": -84.48387,
+    "matched_name": "East Lansing",
+    "matched_admin1": "Michigan",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "El Paso|TX|USA": {
+    "lat": 31.75872,
+    "lon": -106.48693,
+    "matched_name": "El Paso",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Eugene|OR|USA": {
+    "lat": 44.05207,
+    "lon": -123.08675,
+    "matched_name": "Eugene",
+    "matched_admin1": "Oregon",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Evanston|IL|USA": {
+    "lat": 42.04114,
+    "lon": -87.69006,
+    "matched_name": "Evanston",
+    "matched_admin1": "Illinois",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Fayetteville|AR|USA": {
+    "lat": 36.06258,
+    "lon": -94.15743,
+    "matched_name": "Fayetteville",
+    "matched_admin1": "Arkansas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Fort Collins|CO|USA": {
+    "lat": 40.58526,
+    "lon": -105.08442,
+    "matched_name": "Fort Collins",
+    "matched_admin1": "Colorado",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Fort Worth|TX|USA": {
+    "lat": 32.72541,
+    "lon": -97.32085,
+    "matched_name": "Fort Worth",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Fresno|CA|USA": {
+    "lat": 36.74773,
+    "lon": -119.77237,
+    "matched_name": "Fresno",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Frisco|TX|USA": {
+    "lat": 33.15067,
+    "lon": -96.82361,
+    "matched_name": "Frisco",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Gainesville|FL|USA": {
+    "lat": 29.65163,
+    "lon": -82.32483,
+    "matched_name": "Gainesville",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Glendale|AZ|USA": {
+    "lat": 33.53865,
+    "lon": -112.18599,
+    "matched_name": "Glendale",
+    "matched_admin1": "Arizona",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Greenville|NC|USA": {
+    "lat": 35.61266,
+    "lon": -77.36635,
+    "matched_name": "Greenville",
+    "matched_admin1": "North Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Harrisonburg|VA|USA": {
+    "lat": 38.44957,
+    "lon": -78.86892,
+    "matched_name": "Harrisonburg",
+    "matched_admin1": "Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Hattiesburg|MS|USA": {
+    "lat": 31.32712,
+    "lon": -89.29034,
+    "matched_name": "Hattiesburg",
+    "matched_admin1": "Mississippi",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Honolulu|HI|USA": {
+    "lat": 21.30694,
+    "lon": -157.85834,
+    "matched_name": "Honolulu",
+    "matched_admin1": "Hawaii",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Houston|TX|USA": {
+    "lat": 29.76328,
+    "lon": -95.36327,
+    "matched_name": "Houston",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Huntington|WV|USA": {
+    "lat": 38.41925,
+    "lon": -82.44515,
+    "matched_name": "Huntington",
+    "matched_admin1": "West Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Huntsville|TX|USA": {
+    "lat": 30.72353,
+    "lon": -95.55078,
+    "matched_name": "Huntsville",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Indianapolis|IN|USA": {
+    "lat": 39.76838,
+    "lon": -86.15804,
+    "matched_name": "Indianapolis",
+    "matched_admin1": "Indiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Inglewood|CA|USA": {
+    "lat": 33.96168,
+    "lon": -118.35313,
+    "matched_name": "Inglewood",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Iowa City|IA|USA": {
+    "lat": 41.66113,
+    "lon": -91.53017,
+    "matched_name": "Iowa City",
+    "matched_admin1": "Iowa",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Jacksonville|AL|USA": {
+    "lat": 33.81382,
+    "lon": -85.7613,
+    "matched_name": "Jacksonville",
+    "matched_admin1": "Alabama",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Jacksonville|FL|USA": {
+    "lat": 30.33218,
+    "lon": -81.65565,
+    "matched_name": "Jacksonville",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Jonesboro|AR|USA": {
+    "lat": 35.8423,
+    "lon": -90.70428,
+    "matched_name": "Jonesboro",
+    "matched_admin1": "Arkansas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Kalamazoo|MI|USA": {
+    "lat": 42.29171,
+    "lon": -85.58723,
+    "matched_name": "Kalamazoo",
+    "matched_admin1": "Michigan",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Kennesaw|GA|USA": {
+    "lat": 34.02343,
+    "lon": -84.61549,
+    "matched_name": "Kennesaw",
+    "matched_admin1": "Georgia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Kent|OH|USA": {
+    "lat": 41.15367,
+    "lon": -81.35789,
+    "matched_name": "Kent",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Knoxville|TN|USA": {
+    "lat": 35.96064,
+    "lon": -83.92074,
+    "matched_name": "Knoxville",
+    "matched_admin1": "Tennessee",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Lafayette|LA|USA": {
+    "lat": 30.22409,
+    "lon": -92.01984,
+    "matched_name": "Lafayette",
+    "matched_admin1": "Louisiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Laramie|WY|USA": {
+    "lat": 41.31137,
+    "lon": -105.5911,
+    "matched_name": "Laramie",
+    "matched_admin1": "Wyoming",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Las Cruces|NM|USA": {
+    "lat": 32.31232,
+    "lon": -106.77834,
+    "matched_name": "Las Cruces",
+    "matched_admin1": "New Mexico",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Las Vegas|NV|USA": {
+    "lat": 36.17497,
+    "lon": -115.13722,
+    "matched_name": "Las Vegas",
+    "matched_admin1": "Nevada",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Lawrence|KS|USA": {
+    "lat": 38.97167,
+    "lon": -95.23525,
+    "matched_name": "Lawrence",
+    "matched_admin1": "Kansas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Lexington|KY|USA": {
+    "lat": 37.98869,
+    "lon": -84.47772,
+    "matched_name": "Lexington",
+    "matched_admin1": "Kentucky",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Lexington|VA|USA": {
+    "lat": 37.78402,
+    "lon": -79.44282,
+    "matched_name": "Lexington",
+    "matched_admin1": "Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Lincoln|NE|USA": {
+    "lat": 40.8,
+    "lon": -96.66696,
+    "matched_name": "Lincoln",
+    "matched_admin1": "Nebraska",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Logan|UT|USA": {
+    "lat": 41.73549,
+    "lon": -111.83439,
+    "matched_name": "Logan",
+    "matched_admin1": "Utah",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Los Angeles|CA|USA": {
+    "lat": 34.05223,
+    "lon": -118.24368,
+    "matched_name": "Los Angeles",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Louisville|KY|USA": {
+    "lat": 38.25424,
+    "lon": -85.75941,
+    "matched_name": "Louisville",
+    "matched_admin1": "Kentucky",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Lubbock|TX|USA": {
+    "lat": 33.57786,
+    "lon": -101.85517,
+    "matched_name": "Lubbock",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Lynchburg|VA|USA": {
+    "lat": 37.41375,
+    "lon": -79.14225,
+    "matched_name": "Lynchburg",
+    "matched_admin1": "Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Madison|WI|USA": {
+    "lat": 43.07305,
+    "lon": -89.40123,
+    "matched_name": "Madison",
+    "matched_admin1": "Wisconsin",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Manhattan|KS|USA": {
+    "lat": 39.18361,
+    "lon": -96.57167,
+    "matched_name": "Manhattan",
+    "matched_admin1": "Kansas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Memphis|TN|USA": {
+    "lat": 35.14953,
+    "lon": -90.04898,
+    "matched_name": "Memphis",
+    "matched_admin1": "Tennessee",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Miami Gardens|FL|USA": {
+    "lat": 25.94204,
+    "lon": -80.2456,
+    "matched_name": "Miami Gardens",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Miami|FL|USA": {
+    "lat": 25.77427,
+    "lon": -80.19366,
+    "matched_name": "Miami",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Minneapolis|MN|USA": {
+    "lat": 44.97997,
+    "lon": -93.26384,
+    "matched_name": "Minneapolis",
+    "matched_admin1": "Minnesota",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Mobile|AL|USA": {
+    "lat": 30.69436,
+    "lon": -88.04305,
+    "matched_name": "Mobile",
+    "matched_admin1": "Alabama",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Montgomery|AL|USA": {
+    "lat": 32.36681,
+    "lon": -86.29997,
+    "matched_name": "Montgomery",
+    "matched_admin1": "Alabama",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Morgantown|WV|USA": {
+    "lat": 39.62953,
+    "lon": -79.9559,
+    "matched_name": "Morgantown",
+    "matched_admin1": "West Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Moscow|ID|USA": {
+    "lat": 46.73239,
+    "lon": -117.00017,
+    "matched_name": "Moscow",
+    "matched_admin1": "Idaho",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Mount Pleasant|MI|USA": {
+    "lat": 43.59781,
+    "lon": -84.76751,
+    "matched_name": "Mount Pleasant",
+    "matched_admin1": "Michigan",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Muncie|IN|USA": {
+    "lat": 40.19338,
+    "lon": -85.38636,
+    "matched_name": "Muncie",
+    "matched_admin1": "Indiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Murfreesboro|TN|USA": {
+    "lat": 35.84562,
+    "lon": -86.39027,
+    "matched_name": "Murfreesboro",
+    "matched_admin1": "Tennessee",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Nashville|TN|USA": {
+    "lat": 36.16589,
+    "lon": -86.78444,
+    "matched_name": "Nashville",
+    "matched_admin1": "Tennessee",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Nassau||Bahamas": {
+    "lat": 25.05823,
+    "lon": -77.34306,
+    "matched_name": "Nassau",
+    "matched_admin1": "New Providence",
+    "matched_country": "Bahamas",
+    "source": "open-meteo"
+  },
+  "New Orleans|LA|USA": {
+    "lat": 29.95465,
+    "lon": -90.07507,
+    "matched_name": "New Orleans",
+    "matched_admin1": "Louisiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Newark|DE|USA": {
+    "lat": 39.68372,
+    "lon": -75.74966,
+    "matched_name": "Newark",
+    "matched_admin1": "Delaware",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Norfolk|VA|USA": {
+    "lat": 36.84681,
+    "lon": -76.28522,
+    "matched_name": "Norfolk",
+    "matched_admin1": "Virginia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Norman|OK|USA": {
+    "lat": 35.22257,
+    "lon": -97.43948,
+    "matched_name": "Norman",
+    "matched_admin1": "Oklahoma",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Notre Dame|IN|USA": {
+    "lat": 41.70019,
+    "lon": -86.23793,
+    "matched_name": "Notre Dame",
+    "matched_admin1": "Indiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Orlando|FL|USA": {
+    "lat": 28.53834,
+    "lon": -81.37924,
+    "matched_name": "Orlando",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Oxford|MS|USA": {
+    "lat": 34.3665,
+    "lon": -89.51925,
+    "matched_name": "Oxford",
+    "matched_admin1": "Mississippi",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Oxford|OH|USA": {
+    "lat": 39.507,
+    "lon": -84.74523,
+    "matched_name": "Oxford",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Pasadena|CA|USA": {
+    "lat": 34.14778,
+    "lon": -118.14452,
+    "matched_name": "Pasadena",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Philadelphia|PA|USA": {
+    "lat": 39.95238,
+    "lon": -75.16362,
+    "matched_name": "Philadelphia",
+    "matched_admin1": "Pennsylvania",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Phoenix|AZ|USA": {
+    "lat": 33.44838,
+    "lon": -112.07404,
+    "matched_name": "Phoenix",
+    "matched_admin1": "Arizona",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Piscataway|NJ|USA": {
+    "lat": 40.49927,
+    "lon": -74.39904,
+    "matched_name": "Piscataway",
+    "matched_admin1": "New Jersey",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Pittsburgh|PA|USA": {
+    "lat": 40.44062,
+    "lon": -79.99589,
+    "matched_name": "Pittsburgh",
+    "matched_admin1": "Pennsylvania",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Provo|UT|USA": {
+    "lat": 40.23384,
+    "lon": -111.65853,
+    "matched_name": "Provo",
+    "matched_admin1": "Utah",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Pullman|WA|USA": {
+    "lat": 46.73127,
+    "lon": -117.17962,
+    "matched_name": "Pullman",
+    "matched_admin1": "Washington",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Raleigh|NC|USA": {
+    "lat": 35.7721,
+    "lon": -78.63861,
+    "matched_name": "Raleigh",
+    "matched_admin1": "North Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Reno|NV|USA": {
+    "lat": 39.52963,
+    "lon": -119.8138,
+    "matched_name": "Reno",
+    "matched_admin1": "Nevada",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Ruston|LA|USA": {
+    "lat": 32.52321,
+    "lon": -92.63793,
+    "matched_name": "Ruston",
+    "matched_admin1": "Louisiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Salt Lake City|UT|USA": {
+    "lat": 40.76078,
+    "lon": -111.89105,
+    "matched_name": "Salt Lake City",
+    "matched_admin1": "Utah",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "San Antonio|TX|USA": {
+    "lat": 29.42412,
+    "lon": -98.49363,
+    "matched_name": "San Antonio",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "San Diego|CA|USA": {
+    "lat": 32.71571,
+    "lon": -117.16472,
+    "matched_name": "San Diego",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "San Jose|CA|USA": {
+    "lat": 37.33939,
+    "lon": -121.89496,
+    "matched_name": "San Jose",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "San Marcos|TX|USA": {
+    "lat": 29.88327,
+    "lon": -97.94139,
+    "matched_name": "San Marcos",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Santa Clara|CA|USA": {
+    "lat": 37.35411,
+    "lon": -121.95524,
+    "matched_name": "Santa Clara",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Seattle|WA|USA": {
+    "lat": 47.60621,
+    "lon": -122.33207,
+    "matched_name": "Seattle",
+    "matched_admin1": "Washington",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Shreveport|LA|USA": {
+    "lat": 32.52515,
+    "lon": -93.75018,
+    "matched_name": "Shreveport",
+    "matched_admin1": "Louisiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Springfield|MO|USA": {
+    "lat": 37.21533,
+    "lon": -93.29824,
+    "matched_name": "Springfield",
+    "matched_admin1": "Missouri",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "St. Petersburg|FL|USA": {
+    "lat": 27.77086,
+    "lon": -82.67927,
+    "matched_name": "St. Petersburg",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Stanford|CA|USA": {
+    "lat": 37.42411,
+    "lon": -122.16608,
+    "matched_name": "Stanford",
+    "matched_admin1": "California",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Starkville|MS|USA": {
+    "lat": 33.45049,
+    "lon": -88.81961,
+    "matched_name": "Starkville",
+    "matched_admin1": "Mississippi",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Statesboro|GA|USA": {
+    "lat": 32.44879,
+    "lon": -81.78317,
+    "matched_name": "Statesboro",
+    "matched_admin1": "Georgia",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Stillwater|OK|USA": {
+    "lat": 36.11561,
+    "lon": -97.05837,
+    "matched_name": "Stillwater",
+    "matched_admin1": "Oklahoma",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Syracuse|NY|USA": {
+    "lat": 43.04812,
+    "lon": -76.14742,
+    "matched_name": "Syracuse",
+    "matched_admin1": "New York",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Tallahassee|FL|USA": {
+    "lat": 30.43826,
+    "lon": -84.28073,
+    "matched_name": "Tallahassee",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Tampa|FL|USA": {
+    "lat": 27.94752,
+    "lon": -82.45843,
+    "matched_name": "Tampa",
+    "matched_admin1": "Florida",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Tempe|AZ|USA": {
+    "lat": 33.41477,
+    "lon": -111.90931,
+    "matched_name": "Tempe",
+    "matched_admin1": "Arizona",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Toledo|OH|USA": {
+    "lat": 41.66394,
+    "lon": -83.55521,
+    "matched_name": "Toledo",
+    "matched_admin1": "Ohio",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Troy|AL|USA": {
+    "lat": 31.80877,
+    "lon": -85.96995,
+    "matched_name": "Troy",
+    "matched_admin1": "Alabama",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Tucson|AZ|USA": {
+    "lat": 32.22174,
+    "lon": -110.92648,
+    "matched_name": "Tucson",
+    "matched_admin1": "Arizona",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Tulsa|OK|USA": {
+    "lat": 36.15398,
+    "lon": -95.99277,
+    "matched_name": "Tulsa",
+    "matched_admin1": "Oklahoma",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Tuscaloosa|AL|USA": {
+    "lat": 33.20984,
+    "lon": -87.56917,
+    "matched_name": "Tuscaloosa",
+    "matched_admin1": "Alabama",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "USAF Academy|CO|USA": {
+    "lat": 38.97876,
+    "lon": -104.86439,
+    "matched_name": "USAF Academy Post Office, 5136, Community Center Drive, El Paso County, Colorado, 80840, United States",
+    "matched_admin1": "CO",
+    "matched_country": "USA",
+    "source": "nominatim"
+  },
+  "University Park|PA|USA": {
+    "lat": 40.80201,
+    "lon": -77.85639,
+    "matched_name": "University Park",
+    "matched_admin1": "Pennsylvania",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Waco|TX|USA": {
+    "lat": 31.54933,
+    "lon": -97.14667,
+    "matched_name": "Waco",
+    "matched_admin1": "Texas",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Washington|DC|USA": {
+    "lat": 38.8951,
+    "lon": -77.03638,
+    "matched_name": "Washington, District of Columbia, United States",
+    "matched_admin1": "DC",
+    "matched_country": "USA",
+    "source": "nominatim"
+  },
+  "West Lafayette|IN|USA": {
+    "lat": 40.42587,
+    "lon": -86.90807,
+    "matched_name": "West Lafayette",
+    "matched_admin1": "Indiana",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "West Point|NY|USA": {
+    "lat": 41.39148,
+    "lon": -73.95597,
+    "matched_name": "West Point",
+    "matched_admin1": "New York",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Winston-Salem|NC|USA": {
+    "lat": 36.09986,
+    "lon": -80.24422,
+    "matched_name": "Winston-Salem",
+    "matched_admin1": "North Carolina",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  },
+  "Ypsilanti|MI|USA": {
+    "lat": 42.24115,
+    "lon": -83.61299,
+    "matched_name": "Ypsilanti",
+    "matched_admin1": "Michigan",
+    "matched_country": "United States",
+    "source": "open-meteo"
+  }
+}
