@@ -100,6 +100,8 @@ async function main() {
     const anchored = buildModel(snap, true);
     const free = buildModel(snap, false);
     for (const slot of lockable) {
+      const kick = new Date(status[slot.id]?.date ?? slot.kickoff).getTime();
+      if (Date.now() >= kick - LOCK_BUFFER_MS) continue;
       const [a, b] = participants(slot, ledger.results)!;
       const pick = (mdl: typeof anchored) =>
         Object.fromEntries(
