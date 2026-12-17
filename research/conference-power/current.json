@@ -1,0 +1,305 @@
+{
+  "lens": "conference-power",
+  "feature_definition": "Difference in expanding prior-season (2014-2025) inter-conference bowl ATS cover rate with Beta(5,5) shrinkage toward 0.50: shrunk_rate(home_conf) - shrunk_rate(away_conf).",
+  "full_sample_ols_slope": 2.6634,
+  "conference_table_entering_2026": {
+    "ACC": {
+      "covers": 56,
+      "games": 127,
+      "raw_ats_rate": 0.4409,
+      "shrunk_ats_rate": 0.4453
+    },
+    "American": {
+      "covers": 39,
+      "games": 83,
+      "raw_ats_rate": 0.4699,
+      "shrunk_ats_rate": 0.4731
+    },
+    "Big 12": {
+      "covers": 45,
+      "games": 85,
+      "raw_ats_rate": 0.5294,
+      "shrunk_ats_rate": 0.5263
+    },
+    "Big Ten": {
+      "covers": 70,
+      "games": 120,
+      "raw_ats_rate": 0.5833,
+      "shrunk_ats_rate": 0.5769
+    },
+    "CUSA": {
+      "covers": 34,
+      "games": 74,
+      "raw_ats_rate": 0.4595,
+      "shrunk_ats_rate": 0.4643
+    },
+    "FBS Indep.": {
+      "covers": 21,
+      "games": 34,
+      "raw_ats_rate": 0.6176,
+      "shrunk_ats_rate": 0.5909
+    },
+    "MAC": {
+      "covers": 39,
+      "games": 68,
+      "raw_ats_rate": 0.5735,
+      "shrunk_ats_rate": 0.5641
+    },
+    "Mountain West": {
+      "covers": 38,
+      "games": 74,
+      "raw_ats_rate": 0.5135,
+      "shrunk_ats_rate": 0.5119
+    },
+    "Pac-12": {
+      "covers": 28,
+      "games": 72,
+      "raw_ats_rate": 0.3889,
+      "shrunk_ats_rate": 0.4024
+    },
+    "SEC": {
+      "covers": 69,
+      "games": 135,
+      "raw_ats_rate": 0.5111,
+      "shrunk_ats_rate": 0.5103
+    },
+    "Sun Belt": {
+      "covers": 32,
+      "games": 70,
+      "raw_ats_rate": 0.4571,
+      "shrunk_ats_rate": 0.4625
+    }
+  },
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "conf_2026": "SEC",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 69,
+      "conf_prior_bowl_ats_games": 135,
+      "conf_prior_bowl_ats_raw": 0.5111,
+      "conf_prior_bowl_ats_shrunk": 0.5103
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "conf_2026": "Big 12",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 45,
+      "conf_prior_bowl_ats_games": 85,
+      "conf_prior_bowl_ats_raw": 0.5294,
+      "conf_prior_bowl_ats_shrunk": 0.5263
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "conf_2026": "FBS Indep.",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 21,
+      "conf_prior_bowl_ats_games": 34,
+      "conf_prior_bowl_ats_raw": 0.6176,
+      "conf_prior_bowl_ats_shrunk": 0.5909
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "conf_2026": "ACC",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 56,
+      "conf_prior_bowl_ats_games": 127,
+      "conf_prior_bowl_ats_raw": 0.4409,
+      "conf_prior_bowl_ats_shrunk": 0.4453
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "conf_2026": "SEC",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 69,
+      "conf_prior_bowl_ats_games": 135,
+      "conf_prior_bowl_ats_raw": 0.5111,
+      "conf_prior_bowl_ats_shrunk": 0.5103
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "conf_2026": "SEC",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 69,
+      "conf_prior_bowl_ats_games": 135,
+      "conf_prior_bowl_ats_raw": 0.5111,
+      "conf_prior_bowl_ats_shrunk": 0.5103
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "conf_2026": "ACC",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 56,
+      "conf_prior_bowl_ats_games": 127,
+      "conf_prior_bowl_ats_raw": 0.4409,
+      "conf_prior_bowl_ats_shrunk": 0.4453
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "conf_2026": "Big 12",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 45,
+      "conf_prior_bowl_ats_games": 85,
+      "conf_prior_bowl_ats_raw": 0.5294,
+      "conf_prior_bowl_ats_shrunk": 0.5263
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "conf_2026": "Big Ten",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 70,
+      "conf_prior_bowl_ats_games": 120,
+      "conf_prior_bowl_ats_raw": 0.5833,
+      "conf_prior_bowl_ats_shrunk": 0.5769
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "conf_2026": "Big 12",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 45,
+      "conf_prior_bowl_ats_games": 85,
+      "conf_prior_bowl_ats_raw": 0.5294,
+      "conf_prior_bowl_ats_shrunk": 0.5263
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "conf_2026": "Big Ten",
+      "is_power_2026": true,
+      "conf_prior_bowl_ats_covers": 70,
+      "conf_prior_bowl_ats_games": 120,
+      "conf_prior_bowl_ats_raw": 0.5833,
+      "conf_prior_bowl_ats_shrunk": 0.5769
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "conf_2026": "Pac-12",
+      "is_power_2026": false,
+      "conf_prior_bowl_ats_covers": 28,
+      "conf_prior_bowl_ats_games": 72,
+      "conf_prior_bowl_ats_raw": 0.3889,
+      "conf_prior_bowl_ats_shrunk": 0.4024
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "home": {
+        "id": "252",
+        "name": "BYU",
+        "conf": "Big 12",
+        "value": 0.5263
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana",
+        "conf": "Big Ten",
+        "value": 0.5769
+      },
+      "x": -0.0506,
+      "p4_vs_g5_diff": 0,
+      "feature_favors": "Indiana",
+      "fitted_ats_direction_favors": "Indiana",
+      "note": "BYU (Big 12 0.526) vs Indiana (Big Ten 0.577); x=-0.0506"
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "home": {
+        "id": "2633",
+        "name": "Tennessee",
+        "conf": "SEC",
+        "value": 0.5103
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa",
+        "conf": "Big Ten",
+        "value": 0.5769
+      },
+      "x": -0.0666,
+      "p4_vs_g5_diff": 0,
+      "feature_favors": "Iowa",
+      "fitted_ats_direction_favors": "Iowa",
+      "note": "Tennessee (SEC 0.510) vs Iowa (Big Ten 0.577); x=-0.0666"
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "home": {
+        "id": "251",
+        "name": "Texas",
+        "conf": "SEC",
+        "value": 0.5103
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State",
+        "conf": "Pac-12",
+        "value": 0.4024
+      },
+      "x": 0.1079,
+      "p4_vs_g5_diff": 1,
+      "feature_favors": "Texas",
+      "fitted_ats_direction_favors": "Texas",
+      "note": "Texas (SEC 0.510) vs Boise State (Pac-12 0.402); x=+0.1079"
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "home": {
+        "id": "2390",
+        "name": "Miami",
+        "conf": "ACC",
+        "value": 0.4453
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech",
+        "conf": "Big 12",
+        "value": 0.5263
+      },
+      "x": -0.081,
+      "p4_vs_g5_diff": 0,
+      "feature_favors": "Texas Tech",
+      "fitted_ats_direction_favors": "Texas Tech",
+      "note": "Miami (ACC 0.445) vs Texas Tech (Big 12 0.526); x=-0.0810"
+    }
+  ]
+}
