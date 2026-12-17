@@ -1,0 +1,251 @@
+{
+  "season": 2026,
+  "slug": "motivation-gap",
+  "preseason_poll_date": "2026-08-17T07:00Z",
+  "prebowl_poll_date": "2026-12-06T08:00Z",
+  "note": "All 12 bracket teams are in the CFP, so consolation_penalty = 0; motivation reflects expectation delta (pre-bowl vs preseason AP rank) plus 5-year bowl novelty/hunger.",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "preseason_ap_rank": 3,
+      "prebowl_ap_rank": 1,
+      "exp_delta": 0.08,
+      "prior_5yr_bowls": 5,
+      "bowl_hunger": 0.0,
+      "consolation_penalty": 0.0,
+      "motivation": 0.08
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "preseason_ap_rank": 21,
+      "prebowl_ap_rank": 2,
+      "exp_delta": 0.76,
+      "prior_5yr_bowls": 4,
+      "bowl_hunger": 0.2,
+      "consolation_penalty": 0.0,
+      "motivation": 0.96
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "preseason_ap_rank": 4,
+      "prebowl_ap_rank": 3,
+      "exp_delta": 0.04,
+      "prior_5yr_bowls": 4,
+      "bowl_hunger": 0.2,
+      "consolation_penalty": 0.0,
+      "motivation": 0.24
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "preseason_ap_rank": null,
+      "prebowl_ap_rank": 4,
+      "exp_delta": 0.88,
+      "prior_5yr_bowls": 3,
+      "bowl_hunger": 0.4,
+      "consolation_penalty": 0.0,
+      "motivation": 1.28
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "preseason_ap_rank": 5,
+      "prebowl_ap_rank": 5,
+      "exp_delta": 0.0,
+      "prior_5yr_bowls": 4,
+      "bowl_hunger": 0.2,
+      "consolation_penalty": 0.0,
+      "motivation": 0.2
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "preseason_ap_rank": 20,
+      "prebowl_ap_rank": 7,
+      "exp_delta": 0.52,
+      "prior_5yr_bowls": 5,
+      "bowl_hunger": 0.0,
+      "consolation_penalty": 0.0,
+      "motivation": 0.52
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "preseason_ap_rank": 7,
+      "prebowl_ap_rank": 6,
+      "exp_delta": 0.04,
+      "prior_5yr_bowls": 3,
+      "bowl_hunger": 0.4,
+      "consolation_penalty": 0.0,
+      "motivation": 0.44
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "preseason_ap_rank": 14,
+      "prebowl_ap_rank": 10,
+      "exp_delta": 0.16,
+      "prior_5yr_bowls": 4,
+      "bowl_hunger": 0.2,
+      "consolation_penalty": 0.0,
+      "motivation": 0.36
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "preseason_ap_rank": 6,
+      "prebowl_ap_rank": 8,
+      "exp_delta": -0.08,
+      "prior_5yr_bowls": 2,
+      "bowl_hunger": 0.6,
+      "consolation_penalty": 0.0,
+      "motivation": 0.52
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "preseason_ap_rank": 12,
+      "prebowl_ap_rank": 9,
+      "exp_delta": 0.12,
+      "prior_5yr_bowls": 5,
+      "bowl_hunger": 0.0,
+      "consolation_penalty": 0.0,
+      "motivation": 0.12
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "preseason_ap_rank": 22,
+      "prebowl_ap_rank": 11,
+      "exp_delta": 0.44,
+      "prior_5yr_bowls": 5,
+      "bowl_hunger": 0.0,
+      "consolation_penalty": 0.0,
+      "motivation": 0.44
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "preseason_ap_rank": null,
+      "prebowl_ap_rank": 21,
+      "exp_delta": 0.2,
+      "prior_5yr_bowls": 4,
+      "bowl_hunger": 0.2,
+      "consolation_penalty": 0.0,
+      "motivation": 0.4
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "label": "BYU vs Indiana",
+      "home": {
+        "id": "252",
+        "name": "BYU",
+        "seed": 8,
+        "motivation": 0.36
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana",
+        "seed": 9,
+        "motivation": 0.52
+      },
+      "home_spread": 1.5,
+      "x": -0.16,
+      "favored_id": "84",
+      "favored_team": "Indiana"
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "label": "Tennessee vs Iowa",
+      "home": {
+        "id": "2633",
+        "name": "Tennessee",
+        "seed": 6,
+        "motivation": 0.52
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa",
+        "seed": 11,
+        "motivation": 0.44
+      },
+      "home_spread": -4.5,
+      "x": 0.08,
+      "favored_id": "2633",
+      "favored_team": "Tennessee"
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "label": "Texas vs Boise State",
+      "home": {
+        "id": "251",
+        "name": "Texas",
+        "seed": 5,
+        "motivation": 0.2
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State",
+        "seed": 12,
+        "motivation": 0.4
+      },
+      "home_spread": -18.5,
+      "x": -0.2,
+      "favored_id": "68",
+      "favored_team": "Boise State"
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "label": "Miami vs Texas Tech",
+      "home": {
+        "id": "2390",
+        "name": "Miami",
+        "seed": 7,
+        "motivation": 0.44
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech",
+        "seed": 10,
+        "motivation": 0.12
+      },
+      "home_spread": -8.5,
+      "x": 0.32,
+      "favored_id": "2390",
+      "favored_team": "Miami"
+    }
+  ]
+}

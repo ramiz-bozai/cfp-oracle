@@ -1,0 +1,3694 @@
+{
+  "2014": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2014&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": null,
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "52": {
+          "rank": 1,
+          "team": "FSU",
+          "points": 1496.0
+        },
+        "333": {
+          "rank": 2,
+          "team": "Alabama",
+          "points": 1361.0
+        },
+        "2483": {
+          "rank": 3,
+          "team": "Oregon",
+          "points": 1334.0
+        },
+        "201": {
+          "rank": 4,
+          "team": "Oklahoma",
+          "points": 1324.0
+        },
+        "194": {
+          "rank": 5,
+          "team": "OSU",
+          "points": 1207.0
+        },
+        "2": {
+          "rank": 6,
+          "team": "Auburn",
+          "points": 1198.0
+        },
+        "26": {
+          "rank": 7,
+          "team": "UCLA",
+          "points": 1106.0
+        },
+        "127": {
+          "rank": 8,
+          "team": "Michigan State",
+          "points": 1080.0
+        },
+        "2579": {
+          "rank": 9,
+          "team": "South Carolina",
+          "points": 1015.0
+        },
+        "239": {
+          "rank": 10,
+          "team": "Baylor",
+          "points": 966.0
+        },
+        "24": {
+          "rank": 11,
+          "team": "Stanford",
+          "points": 885.0
+        },
+        "61": {
+          "rank": 12,
+          "team": "Georgia",
+          "points": 843.0
+        },
+        "99": {
+          "rank": 13,
+          "team": "LSU",
+          "points": 776.0
+        },
+        "275": {
+          "rank": 14,
+          "team": "Wisconsin",
+          "points": 637.0
+        },
+        "30": {
+          "rank": 15,
+          "team": "USC",
+          "points": 626.0
+        },
+        "228": {
+          "rank": 16,
+          "team": "Clemson",
+          "points": 536.0
+        },
+        "87": {
+          "rank": 17,
+          "team": "Notre Dame",
+          "points": 445.0
+        },
+        "145": {
+          "rank": 18,
+          "team": "Ole Miss",
+          "points": 424.0
+        },
+        "9": {
+          "rank": 19,
+          "team": "Arizona State",
+          "points": 357.0
+        },
+        "2306": {
+          "rank": 20,
+          "team": "Kansas State",
+          "points": 242.0
+        },
+        "245": {
+          "rank": 21,
+          "team": "Texas A&M",
+          "points": 238.0
+        },
+        "158": {
+          "rank": 22,
+          "team": "Nebraska",
+          "points": 226.0
+        },
+        "153": {
+          "rank": 23,
+          "team": "UNC",
+          "points": 194.0
+        },
+        "142": {
+          "rank": 24,
+          "team": "Missouri",
+          "points": 134.0
+        },
+        "264": {
+          "rank": 25,
+          "team": "Washington",
+          "points": 130.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 16,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2014&weeks=16&seasontypes=2",
+      "name": "AP Top 25",
+      "date": null,
+      "occurrence": {
+        "number": 16,
+        "type": "week",
+        "last": false,
+        "value": "16",
+        "displayValue": "Week 16"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1452.0
+        },
+        "52": {
+          "rank": 2,
+          "team": "FSU",
+          "points": 1436.0
+        },
+        "2483": {
+          "rank": 3,
+          "team": "Oregon",
+          "points": 1426.0
+        },
+        "239": {
+          "rank": 4,
+          "team": "Baylor",
+          "points": 1265.0
+        },
+        "194": {
+          "rank": 5,
+          "team": "OSU",
+          "points": 1262.0
+        },
+        "2628": {
+          "rank": 6,
+          "team": "TCU",
+          "points": 1257.0
+        },
+        "127": {
+          "rank": 7,
+          "team": "Michigan State",
+          "points": 1105.0
+        },
+        "344": {
+          "rank": 8,
+          "team": "Miss St",
+          "points": 1070.0
+        },
+        "145": {
+          "rank": 9,
+          "team": "Ole Miss",
+          "points": 976.0
+        },
+        "59": {
+          "rank": 10,
+          "team": "Georgia Tech",
+          "points": 876.0
+        },
+        "2306": {
+          "rank": 11,
+          "team": "Kansas State",
+          "points": 875.0
+        },
+        "12": {
+          "rank": 12,
+          "team": "Arizona",
+          "points": 819.0
+        },
+        "61": {
+          "rank": 13,
+          "team": "Georgia",
+          "points": 745.0
+        },
+        "26": {
+          "rank": 14,
+          "team": "UCLA",
+          "points": 663.0
+        },
+        "9": {
+          "rank": 15,
+          "team": "Arizona State",
+          "points": 602.0
+        },
+        "142": {
+          "rank": 16,
+          "team": "Missouri",
+          "points": 599.0
+        },
+        "275": {
+          "rank": 17,
+          "team": "Wisconsin",
+          "points": 542.0
+        },
+        "228": {
+          "rank": 18,
+          "team": "Clemson",
+          "points": 509.0
+        },
+        "2": {
+          "rank": 19,
+          "team": "Auburn",
+          "points": 450.0
+        },
+        "97": {
+          "rank": 20,
+          "team": "Louisville",
+          "points": 406.0
+        },
+        "68": {
+          "rank": 21,
+          "team": "Boise St",
+          "points": 368.0
+        },
+        "99": {
+          "rank": 22,
+          "team": "LSU",
+          "points": 221.0
+        },
+        "254": {
+          "rank": 23,
+          "team": "Utah",
+          "points": 134.0
+        },
+        "30": {
+          "rank": 24,
+          "team": "USC",
+          "points": 112.0
+        },
+        "158": {
+          "rank": 25,
+          "team": "Nebraska",
+          "points": 79.0
+        }
+      }
+    }
+  },
+  "2015": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2015&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2015-08-23T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "194": {
+          "rank": 1,
+          "team": "OSU",
+          "points": 1525.0
+        },
+        "2628": {
+          "rank": 2,
+          "team": "TCU",
+          "points": 1428.0
+        },
+        "333": {
+          "rank": 3,
+          "team": "Alabama",
+          "points": 1322.0
+        },
+        "239": {
+          "rank": 4,
+          "team": "Baylor",
+          "points": 1263.0
+        },
+        "127": {
+          "rank": 5,
+          "team": "Michigan State",
+          "points": 1256.0
+        },
+        "2": {
+          "rank": 6,
+          "team": "Auburn",
+          "points": 1192.0
+        },
+        "2483": {
+          "rank": 7,
+          "team": "Oregon",
+          "points": 1156.0
+        },
+        "30": {
+          "rank": 8,
+          "team": "USC",
+          "points": 1085.0
+        },
+        "61": {
+          "rank": 9,
+          "team": "Georgia",
+          "points": 991.0
+        },
+        "52": {
+          "rank": 10,
+          "team": "FSU",
+          "points": 959.0
+        },
+        "87": {
+          "rank": 11,
+          "team": "Notre Dame",
+          "points": 873.0
+        },
+        "228": {
+          "rank": 12,
+          "team": "Clemson",
+          "points": 862.0
+        },
+        "26": {
+          "rank": 13,
+          "team": "UCLA",
+          "points": 698.0
+        },
+        "99": {
+          "rank": 14,
+          "team": "LSU",
+          "points": 675.0
+        },
+        "9": {
+          "rank": 15,
+          "team": "Arizona State",
+          "points": 605.0
+        },
+        "59": {
+          "rank": 16,
+          "team": "Georgia Tech",
+          "points": 588.0
+        },
+        "145": {
+          "rank": 17,
+          "team": "Ole Miss",
+          "points": 563.0
+        },
+        "8": {
+          "rank": 18,
+          "team": "Arkansas",
+          "points": 410.0
+        },
+        "201": {
+          "rank": 19,
+          "team": "Oklahoma",
+          "points": 394.0
+        },
+        "275": {
+          "rank": 20,
+          "team": "Wisconsin",
+          "points": 393.0
+        },
+        "24": {
+          "rank": 21,
+          "team": "Stanford",
+          "points": 347.0
+        },
+        "12": {
+          "rank": 22,
+          "team": "Arizona",
+          "points": 311.0
+        },
+        "68": {
+          "rank": 23,
+          "team": "Boise St",
+          "points": 240.0
+        },
+        "142": {
+          "rank": 24,
+          "team": "Missouri",
+          "points": 219.0
+        },
+        "2633": {
+          "rank": 25,
+          "team": "Tennessee",
+          "points": 114.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2015&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2015-12-06T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "228": {
+          "rank": 1,
+          "team": "Clemson",
+          "points": 1510.0
+        },
+        "333": {
+          "rank": 2,
+          "team": "Alabama",
+          "points": 1465.0
+        },
+        "127": {
+          "rank": 3,
+          "team": "Michigan State",
+          "points": 1382.0
+        },
+        "201": {
+          "rank": 4,
+          "team": "Oklahoma",
+          "points": 1376.0
+        },
+        "24": {
+          "rank": 5,
+          "team": "Stanford",
+          "points": 1221.0
+        },
+        "2294": {
+          "rank": 6,
+          "team": "Iowa",
+          "points": 1214.0
+        },
+        "194": {
+          "rank": 7,
+          "team": "OSU",
+          "points": 1208.0
+        },
+        "87": {
+          "rank": 8,
+          "team": "Notre Dame",
+          "points": 1070.0
+        },
+        "52": {
+          "rank": 9,
+          "team": "FSU",
+          "points": 972.0
+        },
+        "153": {
+          "rank": 10,
+          "team": "UNC",
+          "points": 949.0
+        },
+        "2628": {
+          "rank": 11,
+          "team": "TCU",
+          "points": 936.0
+        },
+        "77": {
+          "rank": 12,
+          "team": "Northwestern",
+          "points": 776.0
+        },
+        "197": {
+          "rank": 13,
+          "team": "Oklahoma State",
+          "points": 767.0
+        },
+        "248": {
+          "rank": 14,
+          "team": "Houston",
+          "points": 710.0
+        },
+        "2483": {
+          "rank": 15,
+          "team": "Oregon",
+          "points": 685.0
+        },
+        "145": {
+          "rank": 16,
+          "team": "Ole Miss",
+          "points": 656.0
+        },
+        "130": {
+          "rank": 17,
+          "team": "Michigan",
+          "points": 578.0
+        },
+        "239": {
+          "rank": 18,
+          "team": "Baylor",
+          "points": 426.0
+        },
+        "57": {
+          "rank": 19,
+          "team": "Florida",
+          "points": 420.0
+        },
+        "254": {
+          "rank": 20,
+          "team": "Utah",
+          "points": 323.0
+        },
+        "2426": {
+          "rank": 21,
+          "team": "Navy",
+          "points": 271.0
+        },
+        "99": {
+          "rank": 22,
+          "team": "LSU",
+          "points": 270.0
+        },
+        "275": {
+          "rank": 23,
+          "team": "Wisconsin",
+          "points": 197.0
+        },
+        "218": {
+          "rank": 24,
+          "team": "Temple",
+          "points": 94.0
+        },
+        "98": {
+          "rank": 25,
+          "team": "W Kentucky",
+          "points": 70.0
+        }
+      }
+    }
+  },
+  "2016": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2016&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2016-08-21T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1469.0
+        },
+        "228": {
+          "rank": 2,
+          "team": "Clemson",
+          "points": 1443.0
+        },
+        "201": {
+          "rank": 3,
+          "team": "Oklahoma",
+          "points": 1352.0
+        },
+        "52": {
+          "rank": 4,
+          "team": "FSU",
+          "points": 1325.0
+        },
+        "99": {
+          "rank": 5,
+          "team": "LSU",
+          "points": 1269.0
+        },
+        "194": {
+          "rank": 6,
+          "team": "OSU",
+          "points": 1224.0
+        },
+        "130": {
+          "rank": 7,
+          "team": "Michigan",
+          "points": 1147.0
+        },
+        "24": {
+          "rank": 8,
+          "team": "Stanford",
+          "points": 1029.0
+        },
+        "2633": {
+          "rank": 9,
+          "team": "Tennessee",
+          "points": 1021.0
+        },
+        "87": {
+          "rank": 10,
+          "team": "Notre Dame",
+          "points": 1006.0
+        },
+        "145": {
+          "rank": 11,
+          "team": "Ole Miss",
+          "points": 718.0
+        },
+        "127": {
+          "rank": 12,
+          "team": "Michigan State",
+          "points": 710.0
+        },
+        "2628": {
+          "rank": 13,
+          "team": "TCU",
+          "points": 707.0
+        },
+        "264": {
+          "rank": 14,
+          "team": "Washington",
+          "points": 651.0
+        },
+        "248": {
+          "rank": 15,
+          "team": "Houston",
+          "points": 644.0
+        },
+        "26": {
+          "rank": 16,
+          "team": "UCLA",
+          "points": 496.0
+        },
+        "2294": {
+          "rank": 17,
+          "team": "Iowa",
+          "points": 484.0
+        },
+        "61": {
+          "rank": 18,
+          "team": "Georgia",
+          "points": 448.0
+        },
+        "97": {
+          "rank": 19,
+          "team": "Louisville",
+          "points": 447.0
+        },
+        "30": {
+          "rank": 20,
+          "team": "USC",
+          "points": 344.0
+        },
+        "197": {
+          "rank": 21,
+          "team": "Oklahoma State",
+          "points": 316.0
+        },
+        "153": {
+          "rank": 22,
+          "team": "UNC",
+          "points": 283.0
+        },
+        "239": {
+          "rank": 23,
+          "team": "Baylor",
+          "points": 280.0
+        },
+        "2483": {
+          "rank": 24,
+          "team": "Oregon",
+          "points": 218.0
+        },
+        "57": {
+          "rank": 25,
+          "team": "Florida",
+          "points": 180.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2016&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2016-12-04T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1525.0
+        },
+        "194": {
+          "rank": 2,
+          "team": "OSU",
+          "points": 1444.0
+        },
+        "228": {
+          "rank": 3,
+          "team": "Clemson",
+          "points": 1396.0
+        },
+        "264": {
+          "rank": 4,
+          "team": "Washington",
+          "points": 1329.0
+        },
+        "213": {
+          "rank": 5,
+          "team": "Penn State",
+          "points": 1252.0
+        },
+        "130": {
+          "rank": 6,
+          "team": "Michigan",
+          "points": 1249.0
+        },
+        "201": {
+          "rank": 7,
+          "team": "Oklahoma",
+          "points": 1173.0
+        },
+        "275": {
+          "rank": 8,
+          "team": "Wisconsin",
+          "points": 1054.0
+        },
+        "30": {
+          "rank": 9,
+          "team": "USC",
+          "points": 1040.0
+        },
+        "52": {
+          "rank": 10,
+          "team": "FSU",
+          "points": 889.0
+        },
+        "38": {
+          "rank": 11,
+          "team": "Colorado",
+          "points": 886.0
+        },
+        "2711": {
+          "rank": 12,
+          "team": "W Michigan",
+          "points": 871.0
+        },
+        "197": {
+          "rank": 13,
+          "team": "Oklahoma State",
+          "points": 800.0
+        },
+        "277": {
+          "rank": 14,
+          "team": "West Virginia",
+          "points": 788.0
+        },
+        "97": {
+          "rank": 15,
+          "team": "Louisville",
+          "points": 542.0
+        },
+        "24": {
+          "rank": 16,
+          "team": "Stanford",
+          "points": 508.0
+        },
+        "2": {
+          "rank": 17,
+          "team": "Auburn",
+          "points": 493.0
+        },
+        "259": {
+          "rank": 18,
+          "team": "Virginia Tech",
+          "points": 372.0
+        },
+        "99": {
+          "rank": 19,
+          "team": "LSU",
+          "points": 351.0
+        },
+        "57": {
+          "rank": 20,
+          "team": "Florida",
+          "points": 331.0
+        },
+        "2294": {
+          "rank": 21,
+          "team": "Iowa",
+          "points": 272.0
+        },
+        "221": {
+          "rank": 22,
+          "team": "Pitt",
+          "points": 237.0
+        },
+        "218": {
+          "rank": 23,
+          "team": "Temple",
+          "points": 229.0
+        },
+        "158": {
+          "rank": 24,
+          "team": "Nebraska",
+          "points": 196.0
+        },
+        "58": {
+          "rank": 25,
+          "team": "USF",
+          "points": 173.0
+        }
+      }
+    }
+  },
+  "2017": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2017&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2017-08-21T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1513.0
+        },
+        "194": {
+          "rank": 2,
+          "team": "OSU",
+          "points": 1414.0
+        },
+        "52": {
+          "rank": 3,
+          "team": "FSU",
+          "points": 1396.0
+        },
+        "30": {
+          "rank": 4,
+          "team": "USC",
+          "points": 1325.0
+        },
+        "228": {
+          "rank": 5,
+          "team": "Clemson",
+          "points": 1201.0
+        },
+        "213": {
+          "rank": 6,
+          "team": "Penn State",
+          "points": 1196.0
+        },
+        "201": {
+          "rank": 7,
+          "team": "Oklahoma",
+          "points": 1170.0
+        },
+        "264": {
+          "rank": 8,
+          "team": "Washington",
+          "points": 1150.0
+        },
+        "275": {
+          "rank": 9,
+          "team": "Wisconsin",
+          "points": 926.0
+        },
+        "197": {
+          "rank": 10,
+          "team": "Oklahoma State",
+          "points": 889.0
+        },
+        "130": {
+          "rank": 11,
+          "team": "Michigan",
+          "points": 881.0
+        },
+        "2": {
+          "rank": 12,
+          "team": "Auburn",
+          "points": 880.0
+        },
+        "99": {
+          "rank": 13,
+          "team": "LSU",
+          "points": 784.0
+        },
+        "24": {
+          "rank": 14,
+          "team": "Stanford",
+          "points": 695.0
+        },
+        "61": {
+          "rank": 15,
+          "team": "Georgia",
+          "points": 690.0
+        },
+        "97": {
+          "rank": 16,
+          "team": "Louisville",
+          "points": 629.0
+        },
+        "57": {
+          "rank": 17,
+          "team": "Florida",
+          "points": 624.0
+        },
+        "2390": {
+          "rank": 18,
+          "team": "Miami",
+          "points": 492.0
+        },
+        "58": {
+          "rank": 19,
+          "team": "USF",
+          "points": 327.0
+        },
+        "2306": {
+          "rank": 20,
+          "team": "Kansas State",
+          "points": 317.0
+        },
+        "259": {
+          "rank": 21,
+          "team": "Virginia Tech",
+          "points": 240.0
+        },
+        "277": {
+          "rank": 22,
+          "team": "West Virginia",
+          "points": 207.0
+        },
+        "251": {
+          "rank": 23,
+          "team": "Texas",
+          "points": 173.0
+        },
+        "265": {
+          "rank": 24,
+          "team": "Washington St",
+          "points": 133.0
+        },
+        "2633": {
+          "rank": 25,
+          "team": "Tennessee",
+          "points": 114.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2017&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2017-12-03T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "228": {
+          "rank": 1,
+          "team": "Clemson",
+          "points": 1506.0
+        },
+        "201": {
+          "rank": 2,
+          "team": "Oklahoma",
+          "points": 1474.0
+        },
+        "61": {
+          "rank": 3,
+          "team": "Georgia",
+          "points": 1409.0
+        },
+        "333": {
+          "rank": 4,
+          "team": "Alabama",
+          "points": 1307.0
+        },
+        "194": {
+          "rank": 5,
+          "team": "OSU",
+          "points": 1300.0
+        },
+        "275": {
+          "rank": 6,
+          "team": "Wisconsin",
+          "points": 1162.0
+        },
+        "2": {
+          "rank": 7,
+          "team": "Auburn",
+          "points": 1123.0
+        },
+        "30": {
+          "rank": 8,
+          "team": "USC",
+          "points": 1101.0
+        },
+        "213": {
+          "rank": 9,
+          "team": "Penn State",
+          "points": 1008.0
+        },
+        "2116": {
+          "rank": 10,
+          "team": "UCF",
+          "points": 983.0
+        },
+        "2390": {
+          "rank": 11,
+          "team": "Miami",
+          "points": 948.0
+        },
+        "264": {
+          "rank": 12,
+          "team": "Washington",
+          "points": 820.0
+        },
+        "2628": {
+          "rank": 13,
+          "team": "TCU",
+          "points": 816.0
+        },
+        "87": {
+          "rank": 14,
+          "team": "Notre Dame",
+          "points": 632.0
+        },
+        "24": {
+          "rank": 15,
+          "team": "Stanford",
+          "points": 629.0
+        },
+        "99": {
+          "rank": 16,
+          "team": "LSU",
+          "points": 599.0
+        },
+        "197": {
+          "rank": 17,
+          "team": "Oklahoma State",
+          "points": 549.0
+        },
+        "127": {
+          "rank": 18,
+          "team": "Michigan State",
+          "points": 487.0
+        },
+        "235": {
+          "rank": 19,
+          "team": "Memphis",
+          "points": 475.0
+        },
+        "77": {
+          "rank": 20,
+          "team": "Northwestern",
+          "points": 398.0
+        },
+        "265": {
+          "rank": 21,
+          "team": "Washington St",
+          "points": 342.0
+        },
+        "259": {
+          "rank": 22,
+          "team": "Virginia Tech",
+          "points": 323.0
+        },
+        "58": {
+          "rank": 23,
+          "team": "USF",
+          "points": 115.0
+        },
+        "344": {
+          "rank": 24,
+          "team": "Miss St",
+          "points": 103.0
+        },
+        "68": {
+          "rank": 25,
+          "team": "Boise St",
+          "points": 59.0
+        }
+      }
+    }
+  },
+  "2018": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2018&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2018-08-20T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1505.0
+        },
+        "228": {
+          "rank": 2,
+          "team": "Clemson",
+          "points": 1476.0
+        },
+        "61": {
+          "rank": 3,
+          "team": "Georgia",
+          "points": 1350.0
+        },
+        "275": {
+          "rank": 4,
+          "team": "Wisconsin",
+          "points": 1271.0
+        },
+        "194": {
+          "rank": 5,
+          "team": "Ohio State",
+          "points": 1256.0
+        },
+        "264": {
+          "rank": 6,
+          "team": "Washington",
+          "points": 1215.0
+        },
+        "201": {
+          "rank": 7,
+          "team": "Oklahoma",
+          "points": 1173.0
+        },
+        "2390": {
+          "rank": 8,
+          "team": "Miami",
+          "points": 1027.0
+        },
+        "2": {
+          "rank": 9,
+          "team": "Auburn",
+          "points": 1013.0
+        },
+        "213": {
+          "rank": 10,
+          "team": "Penn State",
+          "points": 1012.0
+        },
+        "127": {
+          "rank": 11,
+          "team": "Mich. St.",
+          "points": 877.0
+        },
+        "87": {
+          "rank": 12,
+          "team": "Notre Dame",
+          "points": 804.0
+        },
+        "24": {
+          "rank": 13,
+          "team": "Stanford",
+          "points": 778.0
+        },
+        "130": {
+          "rank": 14,
+          "team": "Michigan",
+          "points": 773.0
+        },
+        "30": {
+          "rank": 15,
+          "team": "USC",
+          "points": 543.0
+        },
+        "2628": {
+          "rank": 16,
+          "team": "TCU",
+          "points": 533.0
+        },
+        "277": {
+          "rank": 17,
+          "team": "West Virginia",
+          "points": 511.0
+        },
+        "344": {
+          "rank": 18,
+          "team": "Miss St",
+          "points": 450.0
+        },
+        "52": {
+          "rank": 19,
+          "team": "FSU",
+          "points": 384.0
+        },
+        "259": {
+          "rank": 20,
+          "team": "Virginia Tech",
+          "points": 351.0
+        },
+        "2116": {
+          "rank": 21,
+          "team": "UCF",
+          "points": 312.0
+        },
+        "68": {
+          "rank": 22,
+          "team": "Boise St",
+          "points": 292.0
+        },
+        "251": {
+          "rank": 23,
+          "team": "Texas",
+          "points": 216.0
+        },
+        "2483": {
+          "rank": 24,
+          "team": "Oregon",
+          "points": 148.0
+        },
+        "99": {
+          "rank": 25,
+          "team": "LSU",
+          "points": 106.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2018&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2018-12-02T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1525.0
+        },
+        "228": {
+          "rank": 2,
+          "team": "Clemson",
+          "points": 1460.0
+        },
+        "87": {
+          "rank": 3,
+          "team": "Notre Dame",
+          "points": 1405.0
+        },
+        "201": {
+          "rank": 4,
+          "team": "Oklahoma",
+          "points": 1327.0
+        },
+        "194": {
+          "rank": 5,
+          "team": "Ohio State",
+          "points": 1254.0
+        },
+        "61": {
+          "rank": 6,
+          "team": "Georgia",
+          "points": 1247.0
+        },
+        "2116": {
+          "rank": 7,
+          "team": "UCF",
+          "points": 1158.0
+        },
+        "130": {
+          "rank": 8,
+          "team": "Michigan",
+          "points": 1076.0
+        },
+        "264": {
+          "rank": 9,
+          "team": "Washington",
+          "points": 992.0
+        },
+        "57": {
+          "rank": 10,
+          "team": "Florida",
+          "points": 894.0
+        },
+        "99": {
+          "rank": 11,
+          "team": "LSU",
+          "points": 847.0
+        },
+        "265": {
+          "rank": 12,
+          "team": "Washington St",
+          "points": 845.0
+        },
+        "213": {
+          "rank": 13,
+          "team": "Penn State",
+          "points": 773.0
+        },
+        "251": {
+          "rank": 14,
+          "team": "Texas",
+          "points": 763.0
+        },
+        "277": {
+          "rank": 15,
+          "team": "West Virginia",
+          "points": 694.0
+        },
+        "96": {
+          "rank": 16,
+          "team": "Kentucky",
+          "points": 639.0
+        },
+        "183": {
+          "rank": 17,
+          "team": "Syracuse",
+          "points": 516.0
+        },
+        "344": {
+          "rank": 18,
+          "team": "Miss St",
+          "points": 375.0
+        },
+        "278": {
+          "rank": 19,
+          "team": "Fresno State",
+          "points": 373.0
+        },
+        "254": {
+          "rank": 20,
+          "team": "Utah",
+          "points": 362.0
+        },
+        "245": {
+          "rank": 21,
+          "team": "Texas A&M",
+          "points": 359.0
+        },
+        "349": {
+          "rank": 22,
+          "team": "Army",
+          "points": 209.0
+        },
+        "68": {
+          "rank": 23,
+          "team": "Boise St",
+          "points": 144.0
+        },
+        "142": {
+          "rank": 24,
+          "team": "Missouri",
+          "points": 133.0
+        },
+        "66": {
+          "rank": 25,
+          "team": "Iowa State",
+          "points": 110.0
+        }
+      }
+    }
+  },
+  "2019": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2019&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2019-08-19T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "228": {
+          "rank": 1,
+          "team": "Clemson",
+          "points": 1540.0
+        },
+        "333": {
+          "rank": 2,
+          "team": "Alabama",
+          "points": 1496.0
+        },
+        "61": {
+          "rank": 3,
+          "team": "Georgia",
+          "points": 1403.0
+        },
+        "201": {
+          "rank": 4,
+          "team": "Oklahoma",
+          "points": 1331.0
+        },
+        "194": {
+          "rank": 5,
+          "team": "Ohio State",
+          "points": 1261.0
+        },
+        "99": {
+          "rank": 6,
+          "team": "LSU",
+          "points": 1199.0
+        },
+        "130": {
+          "rank": 7,
+          "team": "Michigan",
+          "points": 1164.0
+        },
+        "57": {
+          "rank": 8,
+          "team": "Florida",
+          "points": 1054.0
+        },
+        "87": {
+          "rank": 9,
+          "team": "Notre Dame",
+          "points": 1044.0
+        },
+        "251": {
+          "rank": 10,
+          "team": "Texas",
+          "points": 1005.0
+        },
+        "2483": {
+          "rank": 11,
+          "team": "Oregon",
+          "points": 860.0
+        },
+        "245": {
+          "rank": 12,
+          "team": "Texas A&M",
+          "points": 852.0
+        },
+        "264": {
+          "rank": 13,
+          "team": "Washington",
+          "points": 786.0
+        },
+        "254": {
+          "rank": 14,
+          "team": "Utah",
+          "points": 772.0
+        },
+        "213": {
+          "rank": 15,
+          "team": "Penn State",
+          "points": 651.0
+        },
+        "2": {
+          "rank": 16,
+          "team": "Auburn",
+          "points": 578.0
+        },
+        "2116": {
+          "rank": 17,
+          "team": "UCF",
+          "points": 410.0
+        },
+        "127": {
+          "rank": 18,
+          "team": "Michigan St",
+          "points": 377.0
+        },
+        "275": {
+          "rank": 19,
+          "team": "Wisconsin",
+          "points": 370.0
+        },
+        "2294": {
+          "rank": 20,
+          "team": "Iowa",
+          "points": 330.0
+        },
+        "66": {
+          "rank": 21,
+          "team": "Iowa State",
+          "points": 302.0
+        },
+        "183": {
+          "rank": 22,
+          "team": "Syracuse",
+          "points": 209.0
+        },
+        "265": {
+          "rank": 23,
+          "team": "Washington St",
+          "points": 200.0
+        },
+        "158": {
+          "rank": 24,
+          "team": "Nebraska",
+          "points": 154.0
+        },
+        "24": {
+          "rank": 25,
+          "team": "Stanford",
+          "points": 141.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 16,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2019&weeks=16&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2019-12-08T08:00Z",
+      "occurrence": {
+        "number": 16,
+        "type": "week",
+        "last": false,
+        "value": "16",
+        "displayValue": "Week 16"
+      },
+      "ranks": {
+        "99": {
+          "rank": 1,
+          "team": "LSU",
+          "points": 1535.0
+        },
+        "194": {
+          "rank": 2,
+          "team": "Ohio State",
+          "points": 1488.0
+        },
+        "228": {
+          "rank": 3,
+          "team": "Clemson",
+          "points": 1441.0
+        },
+        "201": {
+          "rank": 4,
+          "team": "Oklahoma",
+          "points": 1364.0
+        },
+        "61": {
+          "rank": 5,
+          "team": "Georgia",
+          "points": 1241.0
+        },
+        "57": {
+          "rank": 6,
+          "team": "Florida",
+          "points": 1167.0
+        },
+        "2483": {
+          "rank": 7,
+          "team": "Oregon",
+          "points": 1141.0
+        },
+        "239": {
+          "rank": 8,
+          "team": "Baylor",
+          "points": 1039.0
+        },
+        "2": {
+          "rank": 9,
+          "team": "Auburn",
+          "points": 1011.0
+        },
+        "333": {
+          "rank": 9,
+          "team": "Alabama",
+          "points": 1011.0
+        },
+        "275": {
+          "rank": 11,
+          "team": "Wisconsin",
+          "points": 944.0
+        },
+        "254": {
+          "rank": 12,
+          "team": "Utah",
+          "points": 909.0
+        },
+        "213": {
+          "rank": 13,
+          "team": "Penn State",
+          "points": 888.0
+        },
+        "87": {
+          "rank": 14,
+          "team": "Notre Dame",
+          "points": 709.0
+        },
+        "235": {
+          "rank": 15,
+          "team": "Memphis",
+          "points": 675.0
+        },
+        "135": {
+          "rank": 16,
+          "team": "Minnesota",
+          "points": 645.0
+        },
+        "130": {
+          "rank": 17,
+          "team": "Michigan",
+          "points": 597.0
+        },
+        "68": {
+          "rank": 18,
+          "team": "Boise St",
+          "points": 500.0
+        },
+        "2294": {
+          "rank": 19,
+          "team": "Iowa",
+          "points": 494.0
+        },
+        "2026": {
+          "rank": 20,
+          "team": "App State",
+          "points": 355.0
+        },
+        "2426": {
+          "rank": 21,
+          "team": "Navy",
+          "points": 246.0
+        },
+        "30": {
+          "rank": 22,
+          "team": "USC",
+          "points": 195.0
+        },
+        "2132": {
+          "rank": 23,
+          "team": "Cincinnati",
+          "points": 183.0
+        },
+        "2005": {
+          "rank": 24,
+          "team": "Air Force",
+          "points": 97.0
+        },
+        "197": {
+          "rank": 25,
+          "team": "Oklahoma St",
+          "points": 70.0
+        }
+      }
+    }
+  },
+  "2020": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2020&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2020-08-24T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "228": {
+          "rank": 1,
+          "team": "Clemson",
+          "points": 1520.0
+        },
+        "194": {
+          "rank": 2,
+          "team": "Ohio State",
+          "points": 1504.0
+        },
+        "333": {
+          "rank": 3,
+          "team": "Alabama",
+          "points": 1422.0
+        },
+        "61": {
+          "rank": 4,
+          "team": "Georgia",
+          "points": 1270.0
+        },
+        "201": {
+          "rank": 5,
+          "team": "Oklahoma",
+          "points": 1269.0
+        },
+        "99": {
+          "rank": 6,
+          "team": "LSU",
+          "points": 1186.0
+        },
+        "213": {
+          "rank": 7,
+          "team": "Penn State",
+          "points": 1147.0
+        },
+        "57": {
+          "rank": 8,
+          "team": "Florida",
+          "points": 1125.0
+        },
+        "2483": {
+          "rank": 9,
+          "team": "Oregon",
+          "points": 1119.0
+        },
+        "87": {
+          "rank": 10,
+          "team": "Notre Dame",
+          "points": 995.0
+        },
+        "2": {
+          "rank": 11,
+          "team": "Auburn",
+          "points": 852.0
+        },
+        "275": {
+          "rank": 12,
+          "team": "Wisconsin",
+          "points": 840.0
+        },
+        "245": {
+          "rank": 13,
+          "team": "Texas A&M",
+          "points": 764.0
+        },
+        "251": {
+          "rank": 14,
+          "team": "Texas",
+          "points": 703.0
+        },
+        "197": {
+          "rank": 15,
+          "team": "Oklahoma St",
+          "points": 672.0
+        },
+        "130": {
+          "rank": 16,
+          "team": "Michigan",
+          "points": 611.0
+        },
+        "30": {
+          "rank": 17,
+          "team": "USC",
+          "points": 534.0
+        },
+        "153": {
+          "rank": 18,
+          "team": "North Carolina",
+          "points": 496.0
+        },
+        "135": {
+          "rank": 19,
+          "team": "Minnesota",
+          "points": 451.0
+        },
+        "2132": {
+          "rank": 20,
+          "team": "Cincinnati",
+          "points": 234.0
+        },
+        "2116": {
+          "rank": 21,
+          "team": "UCF",
+          "points": 229.0
+        },
+        "254": {
+          "rank": 22,
+          "team": "Utah",
+          "points": 211.0
+        },
+        "66": {
+          "rank": 23,
+          "team": "Iowa State",
+          "points": 199.0
+        },
+        "2294": {
+          "rank": 24,
+          "team": "Iowa",
+          "points": 134.0
+        },
+        "2633": {
+          "rank": 25,
+          "team": "Tennessee",
+          "points": 133.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 16,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2020&weeks=16&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2020-12-13T08:00Z",
+      "occurrence": {
+        "number": 16,
+        "type": "week",
+        "last": false,
+        "value": "16",
+        "displayValue": "Week 16"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1550.0
+        },
+        "87": {
+          "rank": 2,
+          "team": "Notre Dame",
+          "points": 1482.0
+        },
+        "194": {
+          "rank": 3,
+          "team": "Ohio State",
+          "points": 1405.0
+        },
+        "228": {
+          "rank": 4,
+          "team": "Clemson",
+          "points": 1388.0
+        },
+        "245": {
+          "rank": 5,
+          "team": "Texas A&M",
+          "points": 1286.0
+        },
+        "2132": {
+          "rank": 6,
+          "team": "Cincinnati",
+          "points": 1248.0
+        },
+        "84": {
+          "rank": 7,
+          "team": "Indiana",
+          "points": 1140.0
+        },
+        "66": {
+          "rank": 8,
+          "team": "Iowa State",
+          "points": 1059.0
+        },
+        "324": {
+          "rank": 9,
+          "team": "Coastal",
+          "points": 994.0
+        },
+        "61": {
+          "rank": 10,
+          "team": "Georgia",
+          "points": 968.0
+        },
+        "57": {
+          "rank": 11,
+          "team": "Florida",
+          "points": 940.0
+        },
+        "201": {
+          "rank": 12,
+          "team": "Oklahoma",
+          "points": 902.0
+        },
+        "30": {
+          "rank": 13,
+          "team": "USC",
+          "points": 774.0
+        },
+        "252": {
+          "rank": 14,
+          "team": "BYU",
+          "points": 724.0
+        },
+        "77": {
+          "rank": 15,
+          "team": "Northwestern",
+          "points": 691.0
+        },
+        "153": {
+          "rank": 16,
+          "team": "North Carolina",
+          "points": 631.0
+        },
+        "309": {
+          "rank": 17,
+          "team": "Louisiana",
+          "points": 566.0
+        },
+        "2294": {
+          "rank": 18,
+          "team": "Iowa",
+          "points": 502.0
+        },
+        "2390": {
+          "rank": 19,
+          "team": "Miami",
+          "points": 454.0
+        },
+        "202": {
+          "rank": 20,
+          "team": "Tulsa",
+          "points": 408.0
+        },
+        "251": {
+          "rank": 21,
+          "team": "Texas",
+          "points": 227.0
+        },
+        "2335": {
+          "rank": 22,
+          "team": "Liberty",
+          "points": 184.0
+        },
+        "2084": {
+          "rank": 23,
+          "team": "Buffalo",
+          "points": 183.0
+        },
+        "152": {
+          "rank": 24,
+          "team": "NC State",
+          "points": 137.0
+        },
+        "23": {
+          "rank": 25,
+          "team": "San Jos\u00e9 State",
+          "points": 124.0
+        }
+      }
+    }
+  },
+  "2021": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2021&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2021-08-16T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1548.0
+        },
+        "201": {
+          "rank": 2,
+          "team": "Oklahoma",
+          "points": 1462.0
+        },
+        "228": {
+          "rank": 3,
+          "team": "Clemson",
+          "points": 1447.0
+        },
+        "194": {
+          "rank": 4,
+          "team": "Ohio State",
+          "points": 1393.0
+        },
+        "61": {
+          "rank": 5,
+          "team": "Georgia",
+          "points": 1364.0
+        },
+        "245": {
+          "rank": 6,
+          "team": "Texas A&M",
+          "points": 1223.0
+        },
+        "66": {
+          "rank": 7,
+          "team": "Iowa State",
+          "points": 1160.0
+        },
+        "2132": {
+          "rank": 8,
+          "team": "Cincinnati",
+          "points": 1014.0
+        },
+        "87": {
+          "rank": 9,
+          "team": "Notre Dame",
+          "points": 1009.0
+        },
+        "153": {
+          "rank": 10,
+          "team": "North Carolina",
+          "points": 999.0
+        },
+        "2483": {
+          "rank": 11,
+          "team": "Oregon",
+          "points": 968.0
+        },
+        "275": {
+          "rank": 12,
+          "team": "Wisconsin",
+          "points": 743.0
+        },
+        "57": {
+          "rank": 13,
+          "team": "Florida",
+          "points": 728.0
+        },
+        "2390": {
+          "rank": 14,
+          "team": "Miami",
+          "points": 663.0
+        },
+        "30": {
+          "rank": 15,
+          "team": "USC",
+          "points": 660.0
+        },
+        "99": {
+          "rank": 16,
+          "team": "LSU",
+          "points": 631.0
+        },
+        "84": {
+          "rank": 17,
+          "team": "Indiana",
+          "points": 549.0
+        },
+        "2294": {
+          "rank": 18,
+          "team": "Iowa",
+          "points": 513.0
+        },
+        "213": {
+          "rank": 19,
+          "team": "Penn State",
+          "points": 456.0
+        },
+        "264": {
+          "rank": 20,
+          "team": "Washington",
+          "points": 449.0
+        },
+        "251": {
+          "rank": 21,
+          "team": "Texas",
+          "points": 350.0
+        },
+        "324": {
+          "rank": 22,
+          "team": "Coast Carolina",
+          "points": 232.0
+        },
+        "309": {
+          "rank": 23,
+          "team": "Louisiana",
+          "points": 208.0
+        },
+        "254": {
+          "rank": 24,
+          "team": "Utah",
+          "points": 176.0
+        },
+        "9": {
+          "rank": 25,
+          "team": "Arizona St",
+          "points": 125.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2021&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2021-12-05T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1535.0
+        },
+        "130": {
+          "rank": 2,
+          "team": "Michigan",
+          "points": 1480.0
+        },
+        "61": {
+          "rank": 3,
+          "team": "Georgia",
+          "points": 1408.0
+        },
+        "2132": {
+          "rank": 4,
+          "team": "Cincinnati",
+          "points": 1404.0
+        },
+        "87": {
+          "rank": 5,
+          "team": "Notre Dame",
+          "points": 1280.0
+        },
+        "239": {
+          "rank": 6,
+          "team": "Baylor",
+          "points": 1228.0
+        },
+        "194": {
+          "rank": 7,
+          "team": "Ohio State",
+          "points": 1177.0
+        },
+        "145": {
+          "rank": 8,
+          "team": "Ole Miss",
+          "points": 1101.0
+        },
+        "197": {
+          "rank": 9,
+          "team": "Oklahoma St",
+          "points": 1060.0
+        },
+        "254": {
+          "rank": 10,
+          "team": "Utah",
+          "points": 929.0
+        },
+        "127": {
+          "rank": 11,
+          "team": "Michigan State",
+          "points": 895.0
+        },
+        "252": {
+          "rank": 12,
+          "team": "BYU",
+          "points": 866.0
+        },
+        "221": {
+          "rank": 13,
+          "team": "Pitt",
+          "points": 838.0
+        },
+        "201": {
+          "rank": 14,
+          "team": "Oklahoma",
+          "points": 807.0
+        },
+        "2483": {
+          "rank": 15,
+          "team": "Oregon",
+          "points": 594.0
+        },
+        "309": {
+          "rank": 16,
+          "team": "Louisiana",
+          "points": 490.0
+        },
+        "2294": {
+          "rank": 17,
+          "team": "Iowa",
+          "points": 446.0
+        },
+        "152": {
+          "rank": 18,
+          "team": "NC State",
+          "points": 404.0
+        },
+        "228": {
+          "rank": 19,
+          "team": "Clemson",
+          "points": 395.0
+        },
+        "154": {
+          "rank": 20,
+          "team": "Wake Forest",
+          "points": 393.0
+        },
+        "248": {
+          "rank": 21,
+          "team": "Houston",
+          "points": 358.0
+        },
+        "8": {
+          "rank": 22,
+          "team": "Arkansas",
+          "points": 279.0
+        },
+        "245": {
+          "rank": 23,
+          "team": "Texas A&M",
+          "points": 171.0
+        },
+        "2636": {
+          "rank": 24,
+          "team": "UTSA",
+          "points": 146.0
+        },
+        "96": {
+          "rank": 25,
+          "team": "Kentucky",
+          "points": 129.0
+        }
+      }
+    }
+  },
+  "2022": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2022&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2022-08-15T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "333": {
+          "rank": 1,
+          "team": "Alabama",
+          "points": 1566.0
+        },
+        "194": {
+          "rank": 2,
+          "team": "Ohio State",
+          "points": 1506.0
+        },
+        "61": {
+          "rank": 3,
+          "team": "Georgia",
+          "points": 1455.0
+        },
+        "228": {
+          "rank": 4,
+          "team": "Clemson",
+          "points": 1292.0
+        },
+        "87": {
+          "rank": 5,
+          "team": "Notre Dame",
+          "points": 1242.0
+        },
+        "245": {
+          "rank": 6,
+          "team": "Texas A&M",
+          "points": 1212.0
+        },
+        "254": {
+          "rank": 7,
+          "team": "Utah",
+          "points": 1209.0
+        },
+        "130": {
+          "rank": 8,
+          "team": "Michigan",
+          "points": 1203.0
+        },
+        "201": {
+          "rank": 9,
+          "team": "Oklahoma",
+          "points": 956.0
+        },
+        "239": {
+          "rank": 10,
+          "team": "Baylor",
+          "points": 884.0
+        },
+        "2483": {
+          "rank": 11,
+          "team": "Oregon",
+          "points": 831.0
+        },
+        "197": {
+          "rank": 12,
+          "team": "Oklahoma St",
+          "points": 814.0
+        },
+        "152": {
+          "rank": 13,
+          "team": "NC State",
+          "points": 752.0
+        },
+        "30": {
+          "rank": 14,
+          "team": "USC",
+          "points": 711.0
+        },
+        "127": {
+          "rank": 15,
+          "team": "Michigan St",
+          "points": 631.0
+        },
+        "2390": {
+          "rank": 16,
+          "team": "Miami",
+          "points": 476.0
+        },
+        "221": {
+          "rank": 17,
+          "team": "Pitt",
+          "points": 383.0
+        },
+        "275": {
+          "rank": 18,
+          "team": "Wisconsin",
+          "points": 365.0
+        },
+        "8": {
+          "rank": 19,
+          "team": "Arkansas",
+          "points": 348.0
+        },
+        "96": {
+          "rank": 20,
+          "team": "Kentucky",
+          "points": 332.0
+        },
+        "145": {
+          "rank": 21,
+          "team": "Ole Miss",
+          "points": 324.0
+        },
+        "154": {
+          "rank": 22,
+          "team": "Wake Forest",
+          "points": 303.0
+        },
+        "2132": {
+          "rank": 23,
+          "team": "Cincinnati",
+          "points": 265.0
+        },
+        "248": {
+          "rank": 24,
+          "team": "Houston",
+          "points": 263.0
+        },
+        "252": {
+          "rank": 25,
+          "team": "BYU",
+          "points": 234.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2022&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2022-12-04T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "61": {
+          "rank": 1,
+          "team": "Georgia",
+          "points": 1574.0
+        },
+        "130": {
+          "rank": 2,
+          "team": "Michigan",
+          "points": 1513.0
+        },
+        "2628": {
+          "rank": 3,
+          "team": "TCU",
+          "points": 1430.0
+        },
+        "194": {
+          "rank": 4,
+          "team": "Ohio State",
+          "points": 1398.0
+        },
+        "333": {
+          "rank": 5,
+          "team": "Alabama",
+          "points": 1285.0
+        },
+        "2633": {
+          "rank": 6,
+          "team": "Tennessee",
+          "points": 1233.0
+        },
+        "254": {
+          "rank": 7,
+          "team": "Utah",
+          "points": 1110.0
+        },
+        "30": {
+          "rank": 8,
+          "team": "USC",
+          "points": 1068.0
+        },
+        "213": {
+          "rank": 9,
+          "team": "Penn State",
+          "points": 1063.0
+        },
+        "228": {
+          "rank": 10,
+          "team": "Clemson",
+          "points": 1042.0
+        },
+        "2306": {
+          "rank": 11,
+          "team": "Kansas St",
+          "points": 1032.0
+        },
+        "264": {
+          "rank": 12,
+          "team": "Washington",
+          "points": 933.0
+        },
+        "52": {
+          "rank": 13,
+          "team": "Florida St",
+          "points": 708.0
+        },
+        "2655": {
+          "rank": 14,
+          "team": "Tulane",
+          "points": 681.0
+        },
+        "2483": {
+          "rank": 15,
+          "team": "Oregon",
+          "points": 670.0
+        },
+        "99": {
+          "rank": 16,
+          "team": "LSU",
+          "points": 660.0
+        },
+        "204": {
+          "rank": 17,
+          "team": "Oregon St",
+          "points": 644.0
+        },
+        "26": {
+          "rank": 18,
+          "team": "UCLA",
+          "points": 570.0
+        },
+        "87": {
+          "rank": 19,
+          "team": "Notre Dame",
+          "points": 394.0
+        },
+        "2579": {
+          "rank": 20,
+          "team": "South Carolina",
+          "points": 382.0
+        },
+        "251": {
+          "rank": 21,
+          "team": "Texas",
+          "points": 305.0
+        },
+        "2636": {
+          "rank": 22,
+          "team": "UTSA",
+          "points": 227.0
+        },
+        "2653": {
+          "rank": 23,
+          "team": "Troy",
+          "points": 158.0
+        },
+        "344": {
+          "rank": 24,
+          "team": "Mississippi St",
+          "points": 119.0
+        },
+        "152": {
+          "rank": 25,
+          "team": "NC State",
+          "points": 59.0
+        }
+      }
+    }
+  },
+  "2023": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2023&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2023-08-14T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "61": {
+          "rank": 1,
+          "team": "Georgia",
+          "points": 1572.0
+        },
+        "130": {
+          "rank": 2,
+          "team": "Michigan",
+          "points": 1490.0
+        },
+        "194": {
+          "rank": 3,
+          "team": "Ohio State",
+          "points": 1400.0
+        },
+        "333": {
+          "rank": 4,
+          "team": "Alabama",
+          "points": 1398.0
+        },
+        "99": {
+          "rank": 5,
+          "team": "LSU",
+          "points": 1276.0
+        },
+        "30": {
+          "rank": 6,
+          "team": "USC",
+          "points": 1245.0
+        },
+        "213": {
+          "rank": 7,
+          "team": "Penn State",
+          "points": 1177.0
+        },
+        "52": {
+          "rank": 8,
+          "team": "Florida St",
+          "points": 1147.0
+        },
+        "228": {
+          "rank": 9,
+          "team": "Clemson",
+          "points": 1032.0
+        },
+        "264": {
+          "rank": 10,
+          "team": "Washington",
+          "points": 977.0
+        },
+        "251": {
+          "rank": 11,
+          "team": "Texas",
+          "points": 882.0
+        },
+        "2633": {
+          "rank": 12,
+          "team": "Tennessee",
+          "points": 868.0
+        },
+        "87": {
+          "rank": 13,
+          "team": "Notre Dame",
+          "points": 863.0
+        },
+        "254": {
+          "rank": 14,
+          "team": "Utah",
+          "points": 811.0
+        },
+        "2483": {
+          "rank": 15,
+          "team": "Oregon",
+          "points": 732.0
+        },
+        "2306": {
+          "rank": 16,
+          "team": "Kansas St",
+          "points": 501.0
+        },
+        "2628": {
+          "rank": 17,
+          "team": "TCU",
+          "points": 416.0
+        },
+        "204": {
+          "rank": 18,
+          "team": "Oregon St",
+          "points": 406.0
+        },
+        "275": {
+          "rank": 19,
+          "team": "Wisconsin",
+          "points": 386.0
+        },
+        "201": {
+          "rank": 20,
+          "team": "Oklahoma",
+          "points": 296.0
+        },
+        "153": {
+          "rank": 21,
+          "team": "North Carolina",
+          "points": 292.0
+        },
+        "145": {
+          "rank": 22,
+          "team": "Ole Miss",
+          "points": 281.0
+        },
+        "245": {
+          "rank": 23,
+          "team": "Texas A&M",
+          "points": 227.0
+        },
+        "2655": {
+          "rank": 24,
+          "team": "Tulane",
+          "points": 224.0
+        },
+        "2294": {
+          "rank": 25,
+          "team": "Iowa",
+          "points": 131.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2023&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2023-12-03T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "130": {
+          "rank": 1,
+          "team": "Michigan",
+          "points": 1539.0
+        },
+        "264": {
+          "rank": 2,
+          "team": "Washington",
+          "points": 1499.0
+        },
+        "251": {
+          "rank": 3,
+          "team": "Texas",
+          "points": 1375.0
+        },
+        "52": {
+          "rank": 4,
+          "team": "Florida St",
+          "points": 1358.0
+        },
+        "333": {
+          "rank": 5,
+          "team": "Alabama",
+          "points": 1329.0
+        },
+        "61": {
+          "rank": 6,
+          "team": "Georgia",
+          "points": 1256.0
+        },
+        "194": {
+          "rank": 7,
+          "team": "Ohio State",
+          "points": 1185.0
+        },
+        "2483": {
+          "rank": 8,
+          "team": "Oregon",
+          "points": 1119.0
+        },
+        "142": {
+          "rank": 9,
+          "team": "Missouri",
+          "points": 1014.0
+        },
+        "213": {
+          "rank": 10,
+          "team": "Penn State",
+          "points": 960.0
+        },
+        "145": {
+          "rank": 11,
+          "team": "Ole Miss",
+          "points": 944.0
+        },
+        "201": {
+          "rank": 12,
+          "team": "Oklahoma",
+          "points": 867.0
+        },
+        "99": {
+          "rank": 13,
+          "team": "LSU",
+          "points": 823.0
+        },
+        "12": {
+          "rank": 14,
+          "team": "Arizona",
+          "points": 740.0
+        },
+        "87": {
+          "rank": 15,
+          "team": "Notre Dame",
+          "points": 634.0
+        },
+        "97": {
+          "rank": 16,
+          "team": "Louisville",
+          "points": 584.0
+        },
+        "2567": {
+          "rank": 17,
+          "team": "SMU",
+          "points": 432.0
+        },
+        "2335": {
+          "rank": 18,
+          "team": "Liberty",
+          "points": 424.0
+        },
+        "152": {
+          "rank": 19,
+          "team": "NC State",
+          "points": 377.0
+        },
+        "2294": {
+          "rank": 20,
+          "team": "Iowa",
+          "points": 356.0
+        },
+        "204": {
+          "rank": 21,
+          "team": "Oregon St",
+          "points": 309.0
+        },
+        "197": {
+          "rank": 22,
+          "team": "Oklahoma St",
+          "points": 256.0
+        },
+        "2655": {
+          "rank": 23,
+          "team": "Tulane",
+          "points": 201.0
+        },
+        "256": {
+          "rank": 24,
+          "team": "James Madison",
+          "points": 177.0
+        },
+        "2633": {
+          "rank": 25,
+          "team": "Tennessee",
+          "points": 98.0
+        }
+      }
+    }
+  },
+  "2024": {
+    "preseason": {
+      "seasontype": 2,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2024&weeks=1&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2024-08-12T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Week 1"
+      },
+      "ranks": {
+        "61": {
+          "rank": 1,
+          "team": "Georgia",
+          "points": 1532.0
+        },
+        "194": {
+          "rank": 2,
+          "team": "Ohio State",
+          "points": 1490.0
+        },
+        "2483": {
+          "rank": 3,
+          "team": "Oregon",
+          "points": 1403.0
+        },
+        "251": {
+          "rank": 4,
+          "team": "Texas",
+          "points": 1386.0
+        },
+        "333": {
+          "rank": 5,
+          "team": "Alabama",
+          "points": 1260.0
+        },
+        "145": {
+          "rank": 6,
+          "team": "Ole Miss",
+          "points": 1189.0
+        },
+        "87": {
+          "rank": 7,
+          "team": "Notre Dame",
+          "points": 1122.0
+        },
+        "213": {
+          "rank": 8,
+          "team": "Penn State",
+          "points": 1060.0
+        },
+        "130": {
+          "rank": 9,
+          "team": "Michigan",
+          "points": 995.0
+        },
+        "52": {
+          "rank": 10,
+          "team": "Florida St",
+          "points": 971.0
+        },
+        "142": {
+          "rank": 11,
+          "team": "Missouri",
+          "points": 927.0
+        },
+        "254": {
+          "rank": 12,
+          "team": "Utah",
+          "points": 887.0
+        },
+        "99": {
+          "rank": 13,
+          "team": "LSU",
+          "points": 804.0
+        },
+        "228": {
+          "rank": 14,
+          "team": "Clemson",
+          "points": 689.0
+        },
+        "2633": {
+          "rank": 15,
+          "team": "Tennessee",
+          "points": 629.0
+        },
+        "201": {
+          "rank": 16,
+          "team": "Oklahoma",
+          "points": 566.0
+        },
+        "197": {
+          "rank": 17,
+          "team": "Oklahoma St",
+          "points": 538.0
+        },
+        "2306": {
+          "rank": 18,
+          "team": "Kansas St",
+          "points": 526.0
+        },
+        "2390": {
+          "rank": 19,
+          "team": "Miami",
+          "points": 492.0
+        },
+        "245": {
+          "rank": 20,
+          "team": "Texas A&M",
+          "points": 292.0
+        },
+        "12": {
+          "rank": 21,
+          "team": "Arizona",
+          "points": 237.0
+        },
+        "2305": {
+          "rank": 22,
+          "team": "Kansas",
+          "points": 231.0
+        },
+        "30": {
+          "rank": 23,
+          "team": "USC",
+          "points": 172.0
+        },
+        "152": {
+          "rank": 24,
+          "team": "NC State",
+          "points": 171.0
+        },
+        "2294": {
+          "rank": 25,
+          "team": "Iowa",
+          "points": 140.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 16,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2024&weeks=16&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2024-12-08T08:00Z",
+      "occurrence": {
+        "number": 16,
+        "type": "week",
+        "last": false,
+        "value": "16",
+        "displayValue": "Week 16"
+      },
+      "ranks": {
+        "2483": {
+          "rank": 1,
+          "team": "Oregon",
+          "points": 1550.0
+        },
+        "61": {
+          "rank": 2,
+          "team": "Georgia",
+          "points": 1474.0
+        },
+        "87": {
+          "rank": 3,
+          "team": "Notre Dame",
+          "points": 1398.0
+        },
+        "251": {
+          "rank": 4,
+          "team": "Texas",
+          "points": 1356.0
+        },
+        "213": {
+          "rank": 5,
+          "team": "Penn State",
+          "points": 1258.0
+        },
+        "194": {
+          "rank": 6,
+          "team": "Ohio State",
+          "points": 1233.0
+        },
+        "2633": {
+          "rank": 7,
+          "team": "Tennessee",
+          "points": 1224.0
+        },
+        "68": {
+          "rank": 8,
+          "team": "Boise St",
+          "points": 1108.0
+        },
+        "84": {
+          "rank": 9,
+          "team": "Indiana",
+          "points": 1052.0
+        },
+        "9": {
+          "rank": 10,
+          "team": "Arizona St",
+          "points": 1001.0
+        },
+        "333": {
+          "rank": 11,
+          "team": "Alabama",
+          "points": 838.0
+        },
+        "2567": {
+          "rank": 12,
+          "team": "SMU",
+          "points": 837.0
+        },
+        "228": {
+          "rank": 13,
+          "team": "Clemson",
+          "points": 827.0
+        },
+        "2579": {
+          "rank": 14,
+          "team": "South Carolina",
+          "points": 770.0
+        },
+        "2390": {
+          "rank": 15,
+          "team": "Miami",
+          "points": 697.0
+        },
+        "145": {
+          "rank": 16,
+          "team": "Ole Miss",
+          "points": 680.0
+        },
+        "252": {
+          "rank": 17,
+          "team": "BYU",
+          "points": 531.0
+        },
+        "66": {
+          "rank": 18,
+          "team": "Iowa State",
+          "points": 401.0
+        },
+        "349": {
+          "rank": 19,
+          "team": "Army",
+          "points": 363.0
+        },
+        "38": {
+          "rank": 20,
+          "team": "Colorado",
+          "points": 329.0
+        },
+        "356": {
+          "rank": 21,
+          "team": "Illinois",
+          "points": 317.0
+        },
+        "183": {
+          "rank": 22,
+          "team": "Syracuse",
+          "points": 234.0
+        },
+        "142": {
+          "rank": 23,
+          "team": "Missouri",
+          "points": 228.0
+        },
+        "2439": {
+          "rank": 24,
+          "team": "UNLV",
+          "points": 144.0
+        },
+        "235": {
+          "rank": 25,
+          "team": "Memphis",
+          "points": 132.0
+        }
+      }
+    }
+  },
+  "2025": {
+    "preseason": {
+      "seasontype": 1,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2025&weeks=1&seasontypes=1",
+      "name": "AP Top 25",
+      "date": "2025-08-11T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Preseason"
+      },
+      "ranks": {
+        "251": {
+          "rank": 1,
+          "team": "Texas",
+          "points": 1552.0
+        },
+        "213": {
+          "rank": 2,
+          "team": "Penn State",
+          "points": 1547.0
+        },
+        "194": {
+          "rank": 3,
+          "team": "Ohio State",
+          "points": 1472.0
+        },
+        "228": {
+          "rank": 4,
+          "team": "Clemson",
+          "points": 1398.0
+        },
+        "61": {
+          "rank": 5,
+          "team": "Georgia",
+          "points": 1331.0
+        },
+        "87": {
+          "rank": 6,
+          "team": "Notre Dame",
+          "points": 1325.0
+        },
+        "2483": {
+          "rank": 7,
+          "team": "Oregon",
+          "points": 1236.0
+        },
+        "333": {
+          "rank": 8,
+          "team": "Alabama",
+          "points": 1179.0
+        },
+        "99": {
+          "rank": 9,
+          "team": "LSU",
+          "points": 1174.0
+        },
+        "2390": {
+          "rank": 10,
+          "team": "Miami",
+          "points": 889.0
+        },
+        "9": {
+          "rank": 11,
+          "team": "Arizona St",
+          "points": 791.0
+        },
+        "356": {
+          "rank": 12,
+          "team": "Illinois",
+          "points": 713.0
+        },
+        "2579": {
+          "rank": 13,
+          "team": "South Carolina",
+          "points": 667.0
+        },
+        "130": {
+          "rank": 14,
+          "team": "Michigan",
+          "points": 662.0
+        },
+        "57": {
+          "rank": 15,
+          "team": "Florida",
+          "points": 626.0
+        },
+        "2567": {
+          "rank": 16,
+          "team": "SMU",
+          "points": 565.0
+        },
+        "2306": {
+          "rank": 17,
+          "team": "Kansas St",
+          "points": 512.0
+        },
+        "201": {
+          "rank": 18,
+          "team": "Oklahoma",
+          "points": 463.0
+        },
+        "245": {
+          "rank": 19,
+          "team": "Texas A&M",
+          "points": 434.0
+        },
+        "84": {
+          "rank": 20,
+          "team": "Indiana",
+          "points": 423.0
+        },
+        "145": {
+          "rank": 21,
+          "team": "Ole Miss",
+          "points": 370.0
+        },
+        "66": {
+          "rank": 22,
+          "team": "Iowa State",
+          "points": 309.0
+        },
+        "2641": {
+          "rank": 23,
+          "team": "Texas Tech",
+          "points": 274.0
+        },
+        "2633": {
+          "rank": 24,
+          "team": "Tennessee",
+          "points": 192.0
+        },
+        "68": {
+          "rank": 25,
+          "team": "Boise St",
+          "points": 191.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 16,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2025&weeks=16&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2025-12-07T08:00Z",
+      "occurrence": {
+        "number": 16,
+        "type": "week",
+        "last": false,
+        "value": "16",
+        "displayValue": "Week 16"
+      },
+      "ranks": {
+        "84": {
+          "rank": 1,
+          "team": "Indiana",
+          "points": 1650.0
+        },
+        "61": {
+          "rank": 2,
+          "team": "Georgia",
+          "points": 1550.0
+        },
+        "194": {
+          "rank": 3,
+          "team": "Ohio State",
+          "points": 1538.0
+        },
+        "2641": {
+          "rank": 4,
+          "team": "Texas Tech",
+          "points": 1452.0
+        },
+        "2483": {
+          "rank": 5,
+          "team": "Oregon",
+          "points": 1358.0
+        },
+        "145": {
+          "rank": 6,
+          "team": "Ole Miss",
+          "points": 1323.0
+        },
+        "245": {
+          "rank": 7,
+          "team": "Texas A&M",
+          "points": 1278.0
+        },
+        "201": {
+          "rank": 8,
+          "team": "Oklahoma",
+          "points": 1154.0
+        },
+        "87": {
+          "rank": 9,
+          "team": "Notre Dame",
+          "points": 1094.0
+        },
+        "2390": {
+          "rank": 10,
+          "team": "Miami",
+          "points": 1017.0
+        },
+        "333": {
+          "rank": 11,
+          "team": "Alabama",
+          "points": 973.0
+        },
+        "252": {
+          "rank": 12,
+          "team": "BYU",
+          "points": 899.0
+        },
+        "238": {
+          "rank": 13,
+          "team": "Vanderbilt",
+          "points": 880.0
+        },
+        "251": {
+          "rank": 14,
+          "team": "Texas",
+          "points": 872.0
+        },
+        "254": {
+          "rank": 15,
+          "team": "Utah",
+          "points": 748.0
+        },
+        "30": {
+          "rank": 16,
+          "team": "USC",
+          "points": 609.0
+        },
+        "2655": {
+          "rank": 17,
+          "team": "Tulane",
+          "points": 521.0
+        },
+        "130": {
+          "rank": 18,
+          "team": "Michigan",
+          "points": 503.0
+        },
+        "256": {
+          "rank": 19,
+          "team": "James Madison",
+          "points": 490.0
+        },
+        "258": {
+          "rank": 20,
+          "team": "Virginia",
+          "points": 323.0
+        },
+        "12": {
+          "rank": 21,
+          "team": "Arizona",
+          "points": 322.0
+        },
+        "2426": {
+          "rank": 22,
+          "team": "Navy",
+          "points": 173.0
+        },
+        "249": {
+          "rank": 23,
+          "team": "North Texas",
+          "points": 151.0
+        },
+        "59": {
+          "rank": 24,
+          "team": "Georgia Tech",
+          "points": 147.0
+        },
+        "142": {
+          "rank": 25,
+          "team": "Missouri",
+          "points": 92.0
+        }
+      }
+    }
+  },
+  "2026": {
+    "preseason": {
+      "seasontype": 1,
+      "week": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2026&weeks=1&seasontypes=1",
+      "name": "AP Top 25",
+      "date": "2026-08-17T07:00Z",
+      "occurrence": {
+        "number": 1,
+        "type": "week",
+        "last": false,
+        "value": "1",
+        "displayValue": "Preseason"
+      },
+      "ranks": {
+        "194": {
+          "rank": 1,
+          "team": "Ohio State",
+          "points": 1672.0
+        },
+        "2483": {
+          "rank": 2,
+          "team": "Oregon",
+          "points": 1597.0
+        },
+        "61": {
+          "rank": 3,
+          "team": "Georgia",
+          "points": 1513.0
+        },
+        "87": {
+          "rank": 4,
+          "team": "Notre Dame",
+          "points": 1510.0
+        },
+        "251": {
+          "rank": 5,
+          "team": "Texas",
+          "points": 1483.0
+        },
+        "84": {
+          "rank": 6,
+          "team": "Indiana",
+          "points": 1440.0
+        },
+        "2390": {
+          "rank": 7,
+          "team": "Miami",
+          "points": 1379.0
+        },
+        "245": {
+          "rank": 8,
+          "team": "Texas A&M",
+          "points": 1131.0
+        },
+        "145": {
+          "rank": 9,
+          "team": "Ole Miss",
+          "points": 1102.0
+        },
+        "201": {
+          "rank": 10,
+          "team": "Oklahoma",
+          "points": 1047.0
+        },
+        "99": {
+          "rank": 11,
+          "team": "LSU",
+          "points": 988.0
+        },
+        "2641": {
+          "rank": 12,
+          "team": "Texas Tech",
+          "points": 983.0
+        },
+        "333": {
+          "rank": 13,
+          "team": "Alabama",
+          "points": 904.0
+        },
+        "30": {
+          "rank": 14,
+          "team": "USC",
+          "points": 839.0
+        },
+        "252": {
+          "rank": 14,
+          "team": "BYU",
+          "points": 839.0
+        },
+        "130": {
+          "rank": 16,
+          "team": "Michigan",
+          "points": 718.0
+        },
+        "264": {
+          "rank": 17,
+          "team": "Washington",
+          "points": 501.0
+        },
+        "213": {
+          "rank": 18,
+          "team": "Penn State",
+          "points": 482.0
+        },
+        "2567": {
+          "rank": 19,
+          "team": "SMU",
+          "points": 434.0
+        },
+        "2633": {
+          "rank": 20,
+          "team": "Tennessee",
+          "points": 394.0
+        },
+        "254": {
+          "rank": 21,
+          "team": "Utah",
+          "points": 304.0
+        },
+        "2294": {
+          "rank": 22,
+          "team": "Iowa",
+          "points": 260.0
+        },
+        "248": {
+          "rank": 23,
+          "team": "Houston",
+          "points": 252.0
+        },
+        "97": {
+          "rank": 24,
+          "team": "Louisville",
+          "points": 194.0
+        },
+        "142": {
+          "rank": 25,
+          "team": "Missouri",
+          "points": 117.0
+        }
+      }
+    },
+    "prebowl": {
+      "seasontype": 2,
+      "week": 15,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?seasons=2026&weeks=15&seasontypes=2",
+      "name": "AP Top 25",
+      "date": "2026-12-06T08:00Z",
+      "occurrence": {
+        "number": 15,
+        "type": "week",
+        "last": false,
+        "value": "15",
+        "displayValue": "Week 15"
+      },
+      "ranks": {
+        "61": {
+          "rank": 1,
+          "team": "Georgia",
+          "points": 1641.0
+        },
+        "254": {
+          "rank": 2,
+          "team": "Utah",
+          "points": 1591.0
+        },
+        "87": {
+          "rank": 3,
+          "team": "Notre Dame",
+          "points": 1505.0
+        },
+        "154": {
+          "rank": 4,
+          "team": "Wake Forest",
+          "points": 1465.0
+        },
+        "251": {
+          "rank": 5,
+          "team": "Texas",
+          "points": 1314.0
+        },
+        "2390": {
+          "rank": 6,
+          "team": "Miami",
+          "points": 1291.0
+        },
+        "2633": {
+          "rank": 7,
+          "team": "Tennessee",
+          "points": 1268.0
+        },
+        "84": {
+          "rank": 8,
+          "team": "Indiana",
+          "points": 1205.0
+        },
+        "2641": {
+          "rank": 9,
+          "team": "Texas Tech",
+          "points": 1135.0
+        },
+        "252": {
+          "rank": 10,
+          "team": "BYU",
+          "points": 1088.0
+        },
+        "2294": {
+          "rank": 11,
+          "team": "Iowa",
+          "points": 1007.0
+        },
+        "30": {
+          "rank": 12,
+          "team": "USC",
+          "points": 895.0
+        },
+        "333": {
+          "rank": 13,
+          "team": "Alabama",
+          "points": 854.0
+        },
+        "12": {
+          "rank": 14,
+          "team": "Arizona",
+          "points": 756.0
+        },
+        "26": {
+          "rank": 15,
+          "team": "UCLA",
+          "points": 659.0
+        },
+        "248": {
+          "rank": 16,
+          "team": "Houston",
+          "points": 612.0
+        },
+        "201": {
+          "rank": 17,
+          "team": "Oklahoma",
+          "points": 572.0
+        },
+        "57": {
+          "rank": 18,
+          "team": "Florida",
+          "points": 452.0
+        },
+        "264": {
+          "rank": 19,
+          "team": "Washington",
+          "points": 376.0
+        },
+        "2483": {
+          "rank": 20,
+          "team": "Oregon",
+          "points": 309.0
+        },
+        "68": {
+          "rank": 21,
+          "team": "Boise St",
+          "points": 291.0
+        },
+        "194": {
+          "rank": 22,
+          "team": "Ohio State",
+          "points": 277.0
+        },
+        "2": {
+          "rank": 23,
+          "team": "Auburn",
+          "points": 253.0
+        },
+        "145": {
+          "rank": 24,
+          "team": "Ole Miss",
+          "points": 239.0
+        },
+        "167": {
+          "rank": 25,
+          "team": "New Mexico",
+          "points": 137.0
+        }
+      }
+    }
+  }
+}
