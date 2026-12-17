@@ -357,7 +357,7 @@ export function buildLenses(ctx: Ctx) {
   function cold(a: string, b: string, slot: Slot) {
     const m = base(a, b, slot);
     const w = snap.weather[slot.id];
-    const feels = w?.feelsF ?? w?.tempF ?? null;
+    const feels = w?.kickoffFeelsF ?? w?.feelsF ?? w?.tempF ?? null;
     const indoor = slot.venue.indoor || !w || w.source === "dome" || feels == null;
     const shock = (id: string) => (indoor ? 0 : Math.max(0, LAB.inputs.cold[id] - feels!));
     const sa = shock(a), sb = shock(b);
