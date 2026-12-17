@@ -1,0 +1,824 @@
+{
+  "2": {
+    "name": "Auburn Tigers",
+    "city": "Auburn",
+    "state": "AL",
+    "tz_standard": -6
+  },
+  "5": {
+    "name": "UAB Blazers",
+    "city": "Birmingham",
+    "state": "AL",
+    "tz_standard": -6
+  },
+  "6": {
+    "name": "South Alabama Jaguars",
+    "city": "Mobile",
+    "state": "AL",
+    "tz_standard": -6
+  },
+  "8": {
+    "name": "Arkansas Razorbacks",
+    "city": "Fayetteville",
+    "state": "AR",
+    "tz_standard": -6
+  },
+  "9": {
+    "name": "Arizona State Sun Devils",
+    "city": "Tempe",
+    "state": "AZ",
+    "tz_standard": -7
+  },
+  "12": {
+    "name": "Arizona Wildcats",
+    "city": "Tucson",
+    "state": "AZ",
+    "tz_standard": -7
+  },
+  "21": {
+    "name": "San Diego State Aztecs",
+    "city": "San Diego",
+    "state": "CA",
+    "tz_standard": -8
+  },
+  "23": {
+    "name": "San Jos\u00e9 State Spartans",
+    "city": "San Jose",
+    "state": "CA",
+    "tz_standard": -8
+  },
+  "24": {
+    "name": "Stanford Cardinal",
+    "city": "Stanford",
+    "state": "CA",
+    "tz_standard": -8
+  },
+  "25": {
+    "name": "California Golden Bears",
+    "city": "Berkeley",
+    "state": "CA",
+    "tz_standard": -8
+  },
+  "26": {
+    "name": "UCLA Bruins",
+    "city": "Pasadena",
+    "state": "CA",
+    "tz_standard": -8
+  },
+  "30": {
+    "name": "USC Trojans",
+    "city": "Los Angeles",
+    "state": "CA",
+    "tz_standard": -8
+  },
+  "36": {
+    "name": "Colorado State Rams",
+    "city": "Fort Collins",
+    "state": "CO",
+    "tz_standard": -7
+  },
+  "38": {
+    "name": "Colorado Buffaloes",
+    "city": "Boulder",
+    "state": "CO",
+    "tz_standard": -7
+  },
+  "41": {
+    "name": "UConn Huskies",
+    "city": "East Hartford",
+    "state": "CT",
+    "tz_standard": -5
+  },
+  "47": {
+    "name": "Howard Bison",
+    "city": "Washington",
+    "state": "DC",
+    "tz_standard": -5
+  },
+  "48": {
+    "name": "Delaware Blue Hens",
+    "city": "Newark",
+    "state": "DE",
+    "tz_standard": -5
+  },
+  "50": {
+    "name": "Florida A&M Rattlers",
+    "city": "Tallahassee",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "52": {
+    "name": "Florida State Seminoles",
+    "city": "Tallahassee",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "55": {
+    "name": "Jacksonville State Gamecocks",
+    "city": "Jacksonville",
+    "state": "AL",
+    "tz_standard": -6
+  },
+  "57": {
+    "name": "Florida Gators",
+    "city": "Gainesville",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "58": {
+    "name": "South Florida Bulls",
+    "city": "Tampa",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "59": {
+    "name": "Georgia Tech Yellow Jackets",
+    "city": "Atlanta",
+    "state": "GA",
+    "tz_standard": -5
+  },
+  "61": {
+    "name": "Georgia Bulldogs",
+    "city": "Athens",
+    "state": "GA",
+    "tz_standard": -5
+  },
+  "62": {
+    "name": "Hawai'i Rainbow Warriors",
+    "city": "Honolulu",
+    "state": "HI",
+    "tz_standard": -10
+  },
+  "66": {
+    "name": "Iowa State Cyclones",
+    "city": "Ames",
+    "state": "IA",
+    "tz_standard": -6
+  },
+  "68": {
+    "name": "Boise State Broncos",
+    "city": "Boise",
+    "state": "ID",
+    "tz_standard": -7
+  },
+  "70": {
+    "name": "Idaho Vandals",
+    "city": "Moscow",
+    "state": "ID",
+    "tz_standard": -8
+  },
+  "77": {
+    "name": "Northwestern Wildcats",
+    "city": "Evanston",
+    "state": "IL",
+    "tz_standard": -6
+  },
+  "84": {
+    "name": "Indiana Hoosiers",
+    "city": "Bloomington",
+    "state": "IN",
+    "tz_standard": -5
+  },
+  "87": {
+    "name": "Notre Dame Fighting Irish",
+    "city": "Notre Dame",
+    "state": "IN",
+    "tz_standard": -5
+  },
+  "96": {
+    "name": "Kentucky Wildcats",
+    "city": "Lexington",
+    "state": "KY",
+    "tz_standard": -5
+  },
+  "97": {
+    "name": "Louisville Cardinals",
+    "city": "Louisville",
+    "state": "KY",
+    "tz_standard": -5
+  },
+  "98": {
+    "name": "Western Kentucky Hilltoppers",
+    "city": "Bowling Green",
+    "state": "KY",
+    "tz_standard": -6
+  },
+  "99": {
+    "name": "LSU Tigers",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "tz_standard": -6
+  },
+  "103": {
+    "name": "Boston College Eagles",
+    "city": "Chestnut Hill",
+    "state": "MA",
+    "tz_standard": -5
+  },
+  "120": {
+    "name": "Maryland Terrapins",
+    "city": "College Park",
+    "state": "MD",
+    "tz_standard": -5
+  },
+  "127": {
+    "name": "Michigan State Spartans",
+    "city": "East Lansing",
+    "state": "MI",
+    "tz_standard": -5
+  },
+  "130": {
+    "name": "Michigan Wolverines",
+    "city": "Ann Arbor",
+    "state": "MI",
+    "tz_standard": -5
+  },
+  "135": {
+    "name": "Minnesota Golden Gophers",
+    "city": "Minneapolis",
+    "state": "MN",
+    "tz_standard": -6
+  },
+  "142": {
+    "name": "Missouri Tigers",
+    "city": "Columbia",
+    "state": "MO",
+    "tz_standard": -6
+  },
+  "145": {
+    "name": "Ole Miss Rebels",
+    "city": "Oxford",
+    "state": "MS",
+    "tz_standard": -6
+  },
+  "150": {
+    "name": "Duke Blue Devils",
+    "city": "Durham",
+    "state": "NC",
+    "tz_standard": -5
+  },
+  "151": {
+    "name": "East Carolina Pirates",
+    "city": "Greenville",
+    "state": "NC",
+    "tz_standard": -5
+  },
+  "152": {
+    "name": "NC State Wolfpack",
+    "city": "Raleigh",
+    "state": "NC",
+    "tz_standard": -5
+  },
+  "153": {
+    "name": "North Carolina Tar Heels",
+    "city": "Chapel Hill",
+    "state": "NC",
+    "tz_standard": -5
+  },
+  "154": {
+    "name": "Wake Forest Demon Deacons",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "tz_standard": -5
+  },
+  "158": {
+    "name": "Nebraska Cornhuskers",
+    "city": "Lincoln",
+    "state": "NE",
+    "tz_standard": -6
+  },
+  "164": {
+    "name": "Rutgers Scarlet Knights",
+    "city": "Piscataway",
+    "state": "NJ",
+    "tz_standard": -5
+  },
+  "166": {
+    "name": "New Mexico State Aggies",
+    "city": "Las Cruces",
+    "state": "NM",
+    "tz_standard": -7
+  },
+  "167": {
+    "name": "New Mexico Lobos",
+    "city": "Albuquerque",
+    "state": "NM",
+    "tz_standard": -7
+  },
+  "183": {
+    "name": "Syracuse Orange",
+    "city": "Syracuse",
+    "state": "NY",
+    "tz_standard": -5
+  },
+  "189": {
+    "name": "Bowling Green Falcons",
+    "city": "Bowling Green",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "193": {
+    "name": "Miami (OH) RedHawks",
+    "city": "Oxford",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "194": {
+    "name": "Ohio State Buckeyes",
+    "city": "Columbus",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "195": {
+    "name": "Ohio Bobcats",
+    "city": "Athens",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "197": {
+    "name": "Oklahoma State Cowboys",
+    "city": "Stillwater",
+    "state": "OK",
+    "tz_standard": -6
+  },
+  "201": {
+    "name": "Oklahoma Sooners",
+    "city": "Norman",
+    "state": "OK",
+    "tz_standard": -6
+  },
+  "202": {
+    "name": "Tulsa Golden Hurricane",
+    "city": "Tulsa",
+    "state": "OK",
+    "tz_standard": -6
+  },
+  "204": {
+    "name": "Oregon State Beavers",
+    "city": "Corvallis",
+    "state": "OR",
+    "tz_standard": -8
+  },
+  "213": {
+    "name": "Penn State Nittany Lions",
+    "city": "University Park",
+    "state": "PA",
+    "tz_standard": -5
+  },
+  "218": {
+    "name": "Temple Owls",
+    "city": "Philadelphia",
+    "state": "PA",
+    "tz_standard": -5
+  },
+  "221": {
+    "name": "Pittsburgh Panthers",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "tz_standard": -5
+  },
+  "228": {
+    "name": "Clemson Tigers",
+    "city": "Clemson",
+    "state": "SC",
+    "tz_standard": -5
+  },
+  "235": {
+    "name": "Memphis Tigers",
+    "city": "Memphis",
+    "state": "TN",
+    "tz_standard": -6
+  },
+  "238": {
+    "name": "Vanderbilt Commodores",
+    "city": "Nashville",
+    "state": "TN",
+    "tz_standard": -6
+  },
+  "239": {
+    "name": "Baylor Bears",
+    "city": "Waco",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "242": {
+    "name": "Rice Owls",
+    "city": "Houston",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "245": {
+    "name": "Texas A&M Aggies",
+    "city": "College Station",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "248": {
+    "name": "Houston Cougars",
+    "city": "Houston",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "249": {
+    "name": "North Texas Mean Green",
+    "city": "Denton",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "251": {
+    "name": "Texas Longhorns",
+    "city": "Austin",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "252": {
+    "name": "BYU Cougars",
+    "city": "Provo",
+    "state": "UT",
+    "tz_standard": -7
+  },
+  "254": {
+    "name": "Utah Utes",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "tz_standard": -7
+  },
+  "256": {
+    "name": "James Madison Dukes",
+    "city": "Harrisonburg",
+    "state": "VA",
+    "tz_standard": -5
+  },
+  "258": {
+    "name": "Virginia Cavaliers",
+    "city": "Charlottesville",
+    "state": "VA",
+    "tz_standard": -5
+  },
+  "259": {
+    "name": "Virginia Tech Hokies",
+    "city": "Blacksburg",
+    "state": "VA",
+    "tz_standard": -5
+  },
+  "264": {
+    "name": "Washington Huskies",
+    "city": "Seattle",
+    "state": "WA",
+    "tz_standard": -8
+  },
+  "265": {
+    "name": "Washington State Cougars",
+    "city": "Pullman",
+    "state": "WA",
+    "tz_standard": -8
+  },
+  "275": {
+    "name": "Wisconsin Badgers",
+    "city": "Madison",
+    "state": "WI",
+    "tz_standard": -6
+  },
+  "276": {
+    "name": "Marshall Thundering Herd",
+    "city": "Huntington",
+    "state": "WV",
+    "tz_standard": -5
+  },
+  "277": {
+    "name": "West Virginia Mountaineers",
+    "city": "Morgantown",
+    "state": "WV",
+    "tz_standard": -5
+  },
+  "278": {
+    "name": "Fresno State Bulldogs",
+    "city": "Fresno",
+    "state": "CA",
+    "tz_standard": -8
+  },
+  "290": {
+    "name": "Georgia Southern Eagles",
+    "city": "Statesboro",
+    "state": "GA",
+    "tz_standard": -5
+  },
+  "295": {
+    "name": "Old Dominion Monarchs",
+    "city": "Norfolk",
+    "state": "VA",
+    "tz_standard": -5
+  },
+  "309": {
+    "name": "Louisiana Ragin' Cajuns",
+    "city": "Lafayette",
+    "state": "LA",
+    "tz_standard": -6
+  },
+  "324": {
+    "name": "Coastal Carolina Chanticleers",
+    "city": "Conway",
+    "state": "SC",
+    "tz_standard": -5
+  },
+  "326": {
+    "name": "Texas State Bobcats",
+    "city": "San Marcos",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "328": {
+    "name": "Utah State Aggies",
+    "city": "Logan",
+    "state": "UT",
+    "tz_standard": -7
+  },
+  "333": {
+    "name": "Alabama Crimson Tide",
+    "city": "Tuscaloosa",
+    "state": "AL",
+    "tz_standard": -6
+  },
+  "338": {
+    "name": "Kennesaw State Owls",
+    "city": "Kennesaw",
+    "state": "GA",
+    "tz_standard": -5
+  },
+  "344": {
+    "name": "Mississippi State Bulldogs",
+    "city": "Starkville",
+    "state": "MS",
+    "tz_standard": -6
+  },
+  "349": {
+    "name": "Army Black Knights",
+    "city": "West Point",
+    "state": "NY",
+    "tz_standard": -5
+  },
+  "356": {
+    "name": "Illinois Fighting Illini",
+    "city": "Lexington",
+    "state": "VA",
+    "tz_standard": -5
+  },
+  "2005": {
+    "name": "Air Force Falcons",
+    "city": "USAF Academy",
+    "state": "CO",
+    "tz_standard": -7
+  },
+  "2006": {
+    "name": "Akron Zips",
+    "city": "Akron",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "2026": {
+    "name": "App State Mountaineers",
+    "city": "Boone",
+    "state": "NC",
+    "tz_standard": -5
+  },
+  "2032": {
+    "name": "Arkansas State Red Wolves",
+    "city": "Jonesboro",
+    "state": "AR",
+    "tz_standard": -6
+  },
+  "2050": {
+    "name": "Ball State Cardinals",
+    "city": "Muncie",
+    "state": "IN",
+    "tz_standard": -5
+  },
+  "2084": {
+    "name": "Buffalo Bulls",
+    "city": "Buffalo",
+    "state": "NY",
+    "tz_standard": -5
+  },
+  "2116": {
+    "name": "UCF Knights",
+    "city": "Orlando",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "2117": {
+    "name": "Central Michigan Chippewas",
+    "city": "Mount Pleasant",
+    "state": "MI",
+    "tz_standard": -5
+  },
+  "2132": {
+    "name": "Cincinnati Bearcats",
+    "city": "Cincinnati",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "2199": {
+    "name": "Eastern Michigan Eagles",
+    "city": "Ypsilanti",
+    "state": "MI",
+    "tz_standard": -5
+  },
+  "2226": {
+    "name": "Florida Atlantic Owls",
+    "city": "Boca Raton",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "2229": {
+    "name": "Florida International Panthers",
+    "city": "Miami",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "2247": {
+    "name": "Georgia State Panthers",
+    "city": "Atlanta",
+    "state": "GA",
+    "tz_standard": -5
+  },
+  "2294": {
+    "name": "Iowa Hawkeyes",
+    "city": "Iowa City",
+    "state": "IA",
+    "tz_standard": -6
+  },
+  "2305": {
+    "name": "Kansas Jayhawks",
+    "city": "Lawrence",
+    "state": "KS",
+    "tz_standard": -6
+  },
+  "2306": {
+    "name": "Kansas State Wildcats",
+    "city": "Manhattan",
+    "state": "KS",
+    "tz_standard": -6
+  },
+  "2309": {
+    "name": "Kent State Golden Flashes",
+    "city": "Kent",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "2335": {
+    "name": "Liberty Flames",
+    "city": "Lynchburg",
+    "state": "VA",
+    "tz_standard": -5
+  },
+  "2348": {
+    "name": "Louisiana Tech Bulldogs",
+    "city": "Ruston",
+    "state": "LA",
+    "tz_standard": -6
+  },
+  "2390": {
+    "name": "Miami Hurricanes",
+    "city": "Miami Gardens",
+    "state": "FL",
+    "tz_standard": -5
+  },
+  "2393": {
+    "name": "Middle Tennessee Blue Raiders",
+    "city": "Murfreesboro",
+    "state": "TN",
+    "tz_standard": -6
+  },
+  "2426": {
+    "name": "Navy Midshipmen",
+    "city": "Annapolis",
+    "state": "MD",
+    "tz_standard": -5
+  },
+  "2429": {
+    "name": "Charlotte 49ers",
+    "city": "Charlotte",
+    "state": "NC",
+    "tz_standard": -5
+  },
+  "2439": {
+    "name": "UNLV Rebels",
+    "city": "Las Vegas",
+    "state": "NV",
+    "tz_standard": -8
+  },
+  "2440": {
+    "name": "Nevada Wolf Pack",
+    "city": "Reno",
+    "state": "NV",
+    "tz_standard": -8
+  },
+  "2459": {
+    "name": "Northern Illinois Huskies",
+    "city": "Dekalb",
+    "state": "IL",
+    "tz_standard": -6
+  },
+  "2483": {
+    "name": "Oregon Ducks",
+    "city": "Eugene",
+    "state": "OR",
+    "tz_standard": -8
+  },
+  "2509": {
+    "name": "Purdue Boilermakers",
+    "city": "West Lafayette",
+    "state": "IN",
+    "tz_standard": -5
+  },
+  "2534": {
+    "name": "Sam Houston Bearkats",
+    "city": "Huntsville",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "2567": {
+    "name": "SMU Mustangs",
+    "city": "Dallas",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "2572": {
+    "name": "Southern Miss Golden Eagles",
+    "city": "Hattiesburg",
+    "state": "MS",
+    "tz_standard": -6
+  },
+  "2579": {
+    "name": "South Carolina Gamecocks",
+    "city": "Columbia",
+    "state": "SC",
+    "tz_standard": -5
+  },
+  "2623": {
+    "name": "Missouri State Bears",
+    "city": "Springfield",
+    "state": "MO",
+    "tz_standard": -6
+  },
+  "2628": {
+    "name": "TCU Horned Frogs",
+    "city": "Fort Worth",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "2633": {
+    "name": "Tennessee Volunteers",
+    "city": "Knoxville",
+    "state": "TN",
+    "tz_standard": -5
+  },
+  "2636": {
+    "name": "UTSA Roadrunners",
+    "city": "San Antonio",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "2638": {
+    "name": "UTEP Miners",
+    "city": "El Paso",
+    "state": "TX",
+    "tz_standard": -7
+  },
+  "2641": {
+    "name": "Texas Tech Red Raiders",
+    "city": "Lubbock",
+    "state": "TX",
+    "tz_standard": -6
+  },
+  "2649": {
+    "name": "Toledo Rockets",
+    "city": "Toledo",
+    "state": "OH",
+    "tz_standard": -5
+  },
+  "2653": {
+    "name": "Troy Trojans",
+    "city": "Troy",
+    "state": "AL",
+    "tz_standard": -6
+  },
+  "2655": {
+    "name": "Tulane Green Wave",
+    "city": "New Orleans",
+    "state": "LA",
+    "tz_standard": -6
+  },
+  "2711": {
+    "name": "Western Michigan Broncos",
+    "city": "Kalamazoo",
+    "state": "MI",
+    "tz_standard": -5
+  },
+  "2751": {
+    "name": "Wyoming Cowboys",
+    "city": "Laramie",
+    "state": "WY",
+    "tz_standard": -7
+  }
+}

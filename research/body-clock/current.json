@@ -1,0 +1,301 @@
+{
+  "lens": "body-clock",
+  "season": "2026-27",
+  "feature_definition": "x = strain_away - strain_home, where strain_i = |venue_tz - team_tz| + |body_clock_kickoff_hr - 17.0| (hours; positive x favors home team)",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "home_city": "Athens, GA",
+      "home_tz": -5,
+      "next_game": {
+        "slot": "PEACH",
+        "role": "bye_qf",
+        "venue": "Mercedes-Benz Stadium",
+        "venue_city": "Atlanta, GA",
+        "venue_tz": -5,
+        "kickoff_utc": "2027-01-01T21:00:00Z",
+        "tz_crossed": 0,
+        "body_clock_kickoff_hr": 16.0,
+        "strain_hours": 1.0
+      }
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "home_city": "Salt Lake City, UT",
+      "home_tz": -7,
+      "next_game": {
+        "slot": "FIESTA",
+        "role": "bye_qf",
+        "venue": "State Farm Stadium",
+        "venue_city": "Glendale, AZ",
+        "venue_tz": -7,
+        "kickoff_utc": "2026-12-31T00:30:00Z",
+        "tz_crossed": 0,
+        "body_clock_kickoff_hr": 17.5,
+        "strain_hours": 0.5
+      }
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "home_city": "South Bend, IN",
+      "home_tz": -5,
+      "next_game": {
+        "slot": "COTTON",
+        "role": "bye_qf",
+        "venue": "AT&T Stadium",
+        "venue_city": "Arlington, TX",
+        "venue_tz": -6,
+        "kickoff_utc": "2027-01-01T17:00:00Z",
+        "tz_crossed": 1,
+        "body_clock_kickoff_hr": 12.0,
+        "strain_hours": 6.0
+      }
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "home_city": "Winston-Salem, NC",
+      "home_tz": -5,
+      "next_game": {
+        "slot": "ROSE",
+        "role": "bye_qf",
+        "venue": "Rose Bowl",
+        "venue_city": "Pasadena, CA",
+        "venue_tz": -8,
+        "kickoff_utc": "2027-01-02T01:00:00Z",
+        "tz_crossed": 3,
+        "body_clock_kickoff_hr": 20.0,
+        "strain_hours": 6.0
+      }
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "home_city": "Austin, TX",
+      "home_tz": -6,
+      "next_game": {
+        "slot": "R1C",
+        "role": "home",
+        "tz_crossed": 0,
+        "body_clock_kickoff_hr": 14.5,
+        "strain_hours": 2.5
+      }
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "home_city": "Knoxville, TN",
+      "home_tz": -5,
+      "next_game": {
+        "slot": "R1B",
+        "role": "home",
+        "tz_crossed": 0,
+        "body_clock_kickoff_hr": 12.0,
+        "strain_hours": 5.0
+      }
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "home_city": "Coral Gables, FL",
+      "home_tz": -5,
+      "next_game": {
+        "slot": "R1D",
+        "role": "home",
+        "tz_crossed": 0,
+        "body_clock_kickoff_hr": 19.5,
+        "strain_hours": 2.5
+      }
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "home_city": "Provo, UT",
+      "home_tz": -7,
+      "next_game": {
+        "slot": "R1A",
+        "role": "home",
+        "tz_crossed": 0,
+        "body_clock_kickoff_hr": 18.0,
+        "strain_hours": 1.0
+      }
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "home_city": "Bloomington, IN",
+      "home_tz": -5,
+      "next_game": {
+        "slot": "R1A",
+        "role": "away",
+        "tz_crossed": 2,
+        "body_clock_kickoff_hr": 20.0,
+        "strain_hours": 5.0
+      }
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "home_city": "Lubbock, TX",
+      "home_tz": -6,
+      "next_game": {
+        "slot": "R1D",
+        "role": "away",
+        "tz_crossed": 1,
+        "body_clock_kickoff_hr": 18.5,
+        "strain_hours": 2.5
+      }
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "home_city": "Iowa City, IA",
+      "home_tz": -6,
+      "next_game": {
+        "slot": "R1B",
+        "role": "away",
+        "tz_crossed": 1,
+        "body_clock_kickoff_hr": 11.0,
+        "strain_hours": 7.0
+      }
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "home_city": "Boise, ID",
+      "home_tz": -7,
+      "next_game": {
+        "slot": "R1C",
+        "role": "away",
+        "tz_crossed": 1,
+        "body_clock_kickoff_hr": 13.5,
+        "strain_hours": 4.5
+      }
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "matchup": "BYU vs Indiana",
+      "home_id": "252",
+      "home": "BYU",
+      "home_tz": -7,
+      "away_id": "84",
+      "away": "Indiana",
+      "away_tz": -5,
+      "venue": "LaVell Edwards Stadium",
+      "venue_city": "Provo, UT",
+      "venue_tz": -7,
+      "kickoff_utc": "2026-12-19T01:00:00Z",
+      "home_body_clock_hr": 18.0,
+      "away_body_clock_hr": 20.0,
+      "home_tz_crossed": 0,
+      "away_tz_crossed": 2,
+      "home_strain": 1.0,
+      "away_strain": 5.0,
+      "x": 4.0,
+      "favored": "BYU",
+      "favored_id": "252"
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "matchup": "Tennessee vs Iowa",
+      "home_id": "2633",
+      "home": "Tennessee",
+      "home_tz": -5,
+      "away_id": "2294",
+      "away": "Iowa",
+      "away_tz": -6,
+      "venue": "Neyland Stadium",
+      "venue_city": "Knoxville, TN",
+      "venue_tz": -5,
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "home_body_clock_hr": 12.0,
+      "away_body_clock_hr": 11.0,
+      "home_tz_crossed": 0,
+      "away_tz_crossed": 1,
+      "home_strain": 5.0,
+      "away_strain": 7.0,
+      "x": 2.0,
+      "favored": "Tennessee",
+      "favored_id": "2633"
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "matchup": "Texas vs Boise State",
+      "home_id": "251",
+      "home": "Texas",
+      "home_tz": -6,
+      "away_id": "68",
+      "away": "Boise State",
+      "away_tz": -7,
+      "venue": "DKR\u2013Texas Memorial Stadium",
+      "venue_city": "Austin, TX",
+      "venue_tz": -6,
+      "kickoff_utc": "2026-12-19T20:30:00Z",
+      "home_body_clock_hr": 14.5,
+      "away_body_clock_hr": 13.5,
+      "home_tz_crossed": 0,
+      "away_tz_crossed": 1,
+      "home_strain": 2.5,
+      "away_strain": 4.5,
+      "x": 2.0,
+      "favored": "Texas",
+      "favored_id": "251"
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "matchup": "Miami vs Texas Tech",
+      "home_id": "2390",
+      "home": "Miami",
+      "home_tz": -5,
+      "away_id": "2641",
+      "away": "Texas Tech",
+      "away_tz": -6,
+      "venue": "Hard Rock Stadium",
+      "venue_city": "Miami Gardens, FL",
+      "venue_tz": -5,
+      "kickoff_utc": "2026-12-20T00:30:00Z",
+      "home_body_clock_hr": 19.5,
+      "away_body_clock_hr": 18.5,
+      "home_tz_crossed": 0,
+      "away_tz_crossed": 1,
+      "home_strain": 2.5,
+      "away_strain": 2.5,
+      "x": 0.0,
+      "favored": "Even",
+      "favored_id": null
+    }
+  ]
+}

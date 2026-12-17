@@ -1,0 +1,4872 @@
+{
+  "400610177": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2015-01-01T22:10Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "400610178": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2015-01-02T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400610179": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2015-01-01T17:30Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "400610180": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2015-01-01T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "400610181": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2014-12-31T21:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "400610182": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2014-12-31T17:30Z",
+    "espn_neutral": true,
+    "fullName": "Georgia Dome",
+    "state": "GA",
+    "venue_id": "3495",
+    "zipCode": null
+  },
+  "400610197": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2014-12-20T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400610198": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2014-12-20T22:45Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "400610199": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2014-12-24T02:30Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "400610200": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2015-01-05T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Ladd-Peebles Stadium",
+    "state": "AL",
+    "venue_id": "3797",
+    "zipCode": "36604"
+  },
+  "400610201": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2014-12-21T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "400610202": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2014-12-20T19:20Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "400610203": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2014-12-23T23:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "400610204": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2014-12-25T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Aloha Stadium",
+    "state": "HI",
+    "venue_id": "3610",
+    "zipCode": "96818"
+  },
+  "400610205": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2014-12-24T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "400610206": {
+    "city": "Santa Clara",
+    "country": "USA",
+    "espn_date": "2014-12-31T03:00Z",
+    "espn_neutral": true,
+    "fullName": "Levi's Stadium",
+    "state": "CA",
+    "venue_id": "4738",
+    "zipCode": "95054"
+  },
+  "400610207": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2014-12-27T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "400610208": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2014-12-29T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400610209": {
+    "city": "St. Petersburg",
+    "country": "USA",
+    "espn_date": "2014-12-27T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Tropicana Field",
+    "state": "FL",
+    "venue_id": "4113",
+    "zipCode": "33705"
+  },
+  "400610210": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2014-12-27T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "400610211": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2014-12-27T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "400610212": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2014-12-26T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "400610213": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2015-01-02T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "400610214": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2014-12-30T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "400610215": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2014-12-30T23:30Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "400610216": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2014-12-27T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "400610217": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2015-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400610218": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2015-01-02T23:45Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "400610219": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2015-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "400610220": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2014-12-28T01:00Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "400610221": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2014-12-20T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Sam Boyd Stadium",
+    "state": "NV",
+    "venue_id": "3914",
+    "zipCode": "89122"
+  },
+  "400610222": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2014-12-26T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Cotton Bowl",
+    "state": "TX",
+    "venue_id": "499",
+    "zipCode": "75215"
+  },
+  "400610223": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2014-12-30T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "400610224": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2015-01-02T20:20Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "400610225": {
+    "city": "Miami",
+    "country": "USA",
+    "espn_date": "2014-12-22T19:00Z",
+    "espn_neutral": true,
+    "fullName": "loanDepot park",
+    "state": "FL",
+    "venue_id": "4223",
+    "zipCode": "33125"
+  },
+  "400610226": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2014-12-29T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "400610227": {
+    "city": "Tempe",
+    "country": "USA",
+    "espn_date": "2015-01-03T03:25Z",
+    "espn_neutral": true,
+    "fullName": "Mountain America Stadium",
+    "state": "AZ",
+    "venue_id": "3947",
+    "zipCode": "85287"
+  },
+  "400610228": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2015-01-03T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Legion Field (AL)",
+    "state": "AL",
+    "venue_id": "3803",
+    "zipCode": "35204"
+  },
+  "400610325": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2015-01-13T01:30Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "400852668": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2015-12-19T19:00Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "400852683": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2015-12-20T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400852684": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2015-12-19T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Sam Boyd Stadium",
+    "state": "NV",
+    "venue_id": "3914",
+    "zipCode": "89122"
+  },
+  "400852685": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2015-12-19T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "400852686": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2015-12-20T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400852687": {
+    "city": "Miami",
+    "country": "USA",
+    "espn_date": "2015-12-21T19:30Z",
+    "espn_neutral": true,
+    "fullName": "loanDepot park",
+    "state": "FL",
+    "venue_id": "4223",
+    "zipCode": "33125"
+  },
+  "400852708": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2015-12-22T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "400852709": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2015-12-23T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "400852710": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2015-12-23T21:30Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "400852711": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2015-12-24T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Ladd-Peebles Stadium",
+    "state": "AL",
+    "venue_id": "3797",
+    "zipCode": "36604"
+  },
+  "400852713": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2015-12-24T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "400852714": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2015-12-25T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Aloha Stadium",
+    "state": "HI",
+    "venue_id": "3610",
+    "zipCode": "96818"
+  },
+  "400852715": {
+    "city": "St. Petersburg",
+    "country": "USA",
+    "espn_date": "2015-12-26T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Tropicana Field",
+    "state": "FL",
+    "venue_id": "4113",
+    "zipCode": "33705"
+  },
+  "400852716": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2015-12-26T19:15Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "400852717": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2015-12-26T19:20Z",
+    "espn_neutral": true,
+    "fullName": "Cotton Bowl",
+    "state": "TX",
+    "venue_id": "499",
+    "zipCode": "75215"
+  },
+  "400852718": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2015-12-26T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "400852719": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2015-12-26T22:45Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "400852720": {
+    "city": "Santa Clara",
+    "country": "USA",
+    "espn_date": "2015-12-27T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Levi's Stadium",
+    "state": "CA",
+    "venue_id": "4738",
+    "zipCode": "95054"
+  },
+  "400852721": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2015-12-28T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "400852722": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2015-12-28T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "400852723": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2015-12-29T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "400852724": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2015-12-29T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400852725": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2015-12-30T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "400852726": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2015-12-30T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "400852727": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2015-12-30T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Legion Field (AL)",
+    "state": "AL",
+    "venue_id": "3803",
+    "zipCode": "35204"
+  },
+  "400852728": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2015-12-30T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "400852729": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2015-12-31T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "400852730": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2015-12-31T03:30Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "400852731": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2015-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Georgia Dome",
+    "state": "GA",
+    "venue_id": "3495",
+    "zipCode": null
+  },
+  "400852732": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2016-01-01T01:20Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "400852733": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2015-12-31T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "400852734": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2016-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "400852735": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2016-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400852736": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2016-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "400852737": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2016-01-01T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "400852738": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2016-01-02T01:30Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400852739": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2016-01-02T17:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "400852740": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2016-01-02T20:20Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "400852741": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2016-01-02T23:45Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "400852742": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2016-01-03T03:15Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "400852743": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2016-01-12T01:30Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "400876038": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2016-12-17T19:00Z",
+    "espn_neutral": false,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "400876039": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2016-12-17T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Sam Boyd Stadium",
+    "state": "NV",
+    "venue_id": "3914",
+    "zipCode": "89122"
+  },
+  "400876040": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2016-12-17T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "400876041": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2016-12-18T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400876042": {
+    "city": "Miami",
+    "country": "USA",
+    "espn_date": "2016-12-19T19:30Z",
+    "espn_neutral": true,
+    "fullName": "loanDepot park",
+    "state": "FL",
+    "venue_id": "4223",
+    "zipCode": "33125"
+  },
+  "400876043": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2016-12-21T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "400876044": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2016-12-22T02:00Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "400876045": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2016-12-23T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "400876046": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2016-12-23T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "400876047": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2016-12-23T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "400876048": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2016-12-24T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Ladd-Peebles Stadium",
+    "state": "AL",
+    "venue_id": "3797",
+    "zipCode": "36604"
+  },
+  "400876049": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2016-12-25T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Aloha Stadium",
+    "state": "HI",
+    "venue_id": "3610",
+    "zipCode": "96818"
+  },
+  "400876090": {
+    "city": "St. Petersburg",
+    "country": "USA",
+    "espn_date": "2016-12-26T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Tropicana Field",
+    "state": "FL",
+    "venue_id": "4113",
+    "zipCode": "33705"
+  },
+  "400876091": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2016-12-26T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "400876092": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2016-12-26T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "400876093": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2016-12-27T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Cotton Bowl",
+    "state": "TX",
+    "venue_id": "499",
+    "zipCode": "75215"
+  },
+  "400876094": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2016-12-27T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "400876095": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2016-12-28T00:00Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "400876096": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2016-12-28T03:25Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "400876097": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2016-12-28T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "400876098": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2016-12-28T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400876099": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2016-12-29T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "400876100": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2016-12-29T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Legion Field (AL)",
+    "state": "AL",
+    "venue_id": "3803",
+    "zipCode": "35204"
+  },
+  "400876101": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2016-12-29T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "400876102": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2016-12-30T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "400876103": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2016-12-30T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "400876104": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2016-12-30T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "400876105": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2016-12-31T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "400876106": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2016-12-31T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400876107": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2016-12-31T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Georgia Dome",
+    "state": "GA",
+    "venue_id": "3495",
+    "zipCode": null
+  },
+  "400876108": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2017-01-01T00:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "400876109": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2017-01-02T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "400876110": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2017-01-02T18:00Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "400876111": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2017-01-02T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "400876112": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2017-01-03T01:50Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400876113": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2016-12-31T16:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "400876570": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2017-01-10T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "400878692": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2016-12-30T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "400903226": {
+    "city": "Santa Clara",
+    "country": "USA",
+    "espn_date": "2016-12-29T01:30Z",
+    "espn_neutral": true,
+    "fullName": "Levi's Stadium",
+    "state": "CA",
+    "venue_id": "4738",
+    "zipCode": "95054"
+  },
+  "400903611": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2016-12-17T22:30Z",
+    "espn_neutral": false,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400928102": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2016-12-30T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "400953322": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2017-12-16T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400953323": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2017-12-16T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Sam Boyd Stadium",
+    "state": "NV",
+    "venue_id": "3914",
+    "zipCode": "89122"
+  },
+  "400953324": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2017-12-16T21:30Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "400953325": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2017-12-17T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "400953386": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2017-12-20T00:00Z",
+    "espn_neutral": false,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "400953387": {
+    "city": "St. Petersburg",
+    "country": "USA",
+    "espn_date": "2017-12-22T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Tropicana Field",
+    "state": "FL",
+    "venue_id": "4113",
+    "zipCode": "33705"
+  },
+  "400953388": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2017-12-22T17:30Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "400953389": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2017-12-22T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "400953390": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2017-12-23T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Legion Field (AL)",
+    "state": "AL",
+    "venue_id": "3803",
+    "zipCode": "35204"
+  },
+  "400953391": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2017-12-23T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "400953392": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2017-12-24T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Ladd-Peebles Stadium",
+    "state": "AL",
+    "venue_id": "3797",
+    "zipCode": "36604"
+  },
+  "400953393": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2017-12-25T01:30Z",
+    "espn_neutral": true,
+    "fullName": "Aloha Stadium",
+    "state": "HI",
+    "venue_id": "3610",
+    "zipCode": "96818"
+  },
+  "400953394": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2017-12-26T22:15Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "400953395": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2017-12-26T18:30Z",
+    "espn_neutral": true,
+    "fullName": "Cotton Bowl",
+    "state": "TX",
+    "venue_id": "499",
+    "zipCode": "75215"
+  },
+  "400953396": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2017-12-27T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "400953397": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2017-12-27T18:30Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "400953398": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2017-12-27T22:15Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "400953399": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2017-12-28T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "400953400": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2017-12-28T18:30Z",
+    "espn_neutral": false,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "400953401": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2017-12-29T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "400953402": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2017-12-29T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "400953403": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2017-12-29T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "400953404": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2017-12-30T01:30Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "400953405": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2017-12-30T17:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "400953406": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2017-12-30T17:30Z",
+    "espn_neutral": false,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "400953407": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2017-12-30T21:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "400953408": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2017-12-31T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "400953409": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2017-12-16T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400953410": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2018-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "400953411": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2018-01-01T17:30Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "400953412": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2018-01-01T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "400953413": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2018-01-02T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "400953414": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2018-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400953415": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2018-01-09T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "400953416": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2017-12-28T22:15Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "400953417": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2017-12-29T20:25Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "400954523": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2017-12-21T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "400959397": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2017-12-29T02:00Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "400959398": {
+    "city": "Santa Clara",
+    "country": "USA",
+    "espn_date": "2017-12-28T01:30Z",
+    "espn_neutral": true,
+    "fullName": "Levi's Stadium",
+    "state": "CA",
+    "venue_id": "4738",
+    "zipCode": "95054"
+  },
+  "400966332": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2017-12-29T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401032054": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2018-12-15T19:00Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "401032055": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2018-12-15T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Sam Boyd Stadium",
+    "state": "NV",
+    "venue_id": "3914",
+    "zipCode": "89122"
+  },
+  "401032056": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2018-12-15T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401032057": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2018-12-16T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401032058": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2018-12-19T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401032059": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2018-12-20T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401032060": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2018-12-21T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401032061": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2018-12-21T17:30Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "401032062": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2018-12-21T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401032063": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2018-12-22T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Legion Field (AL)",
+    "state": "AL",
+    "venue_id": "3803",
+    "zipCode": "35204"
+  },
+  "401032064": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2018-12-22T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401032065": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2018-12-23T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Ladd-Peebles Stadium",
+    "state": "AL",
+    "venue_id": "3797",
+    "zipCode": "36604"
+  },
+  "401032066": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2018-12-23T03:30Z",
+    "espn_neutral": true,
+    "fullName": "Aloha Stadium",
+    "state": "HI",
+    "venue_id": "3610",
+    "zipCode": "96818"
+  },
+  "401032067": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2018-12-26T18:30Z",
+    "espn_neutral": true,
+    "fullName": "Cotton Bowl",
+    "state": "TX",
+    "venue_id": "499",
+    "zipCode": "75215"
+  },
+  "401032068": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2018-12-26T22:15Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "401032069": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2018-12-27T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "401032070": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2018-12-27T18:30Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "401032071": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2018-12-27T22:15Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "401032072": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2018-12-28T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401032073": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2018-12-28T18:30Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401032074": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2018-12-28T22:15Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401032075": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2018-12-29T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401032076": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2018-12-29T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401032077": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2018-12-29T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401032078": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2018-12-30T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401032079": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2018-12-29T21:00Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401032080": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2018-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "401032081": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2018-12-31T20:45Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401032082": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2019-01-01T00:30Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401032083": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2019-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401032084": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2019-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401032085": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2019-01-01T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "401032086": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2019-01-02T01:45Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401032087": {
+    "city": "Santa Clara",
+    "country": "USA",
+    "espn_date": "2019-01-08T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Levi's Stadium",
+    "state": "CA",
+    "venue_id": "4738",
+    "zipCode": "95054"
+  },
+  "401032088": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2019-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401035250": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2019-01-01T00:00Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "401035251": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2018-12-31T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "401035252": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2018-12-29T18:15Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401035253": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2018-12-15T18:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401035254": {
+    "city": "Santa Clara",
+    "country": "USA",
+    "espn_date": "2018-12-31T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Levi's Stadium",
+    "state": "CA",
+    "venue_id": "4738",
+    "zipCode": "95054"
+  },
+  "401135260": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2019-12-20T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "401135261": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2019-12-21T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401135263": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2019-12-21T19:00Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "401135264": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2019-12-21T20:30Z",
+    "espn_neutral": false,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401135265": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2019-12-21T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401135266": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2019-12-22T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Sam Boyd Stadium",
+    "state": "NV",
+    "venue_id": "3914",
+    "zipCode": "89122"
+  },
+  "401135267": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2019-12-22T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401135268": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2019-12-23T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401135269": {
+    "city": null,
+    "country": null,
+    "espn_date": "2019-12-25T01:00Z",
+    "espn_neutral": false,
+    "fullName": null,
+    "state": null,
+    "venue_id": null,
+    "zipCode": null
+  },
+  "401135270": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2019-12-26T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "401135271": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2019-12-27T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "401135272": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2019-12-27T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "401135273": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2019-12-27T20:20Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "401135274": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2019-12-27T23:45Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401135275": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2019-12-28T03:15Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "401135276": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2019-12-28T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401135277": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2019-12-28T17:00Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401135278": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2019-12-28T21:20Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401135279": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2019-12-29T01:20Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401135280": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2019-12-30T17:30Z",
+    "espn_neutral": true,
+    "fullName": "Gerald J. Ford Stadium",
+    "state": "TX",
+    "venue_id": "3735",
+    "zipCode": "75205"
+  },
+  "401135281": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2019-12-30T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401135282": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2019-12-31T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401135283": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2019-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401135284": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2019-12-31T20:45Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401135285": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2020-01-01T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401135286": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2020-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401135287": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2020-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401135288": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2020-01-01T22:10Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "401135289": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2020-01-02T01:45Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401135290": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2020-01-02T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Legion Field (AL)",
+    "state": "AL",
+    "venue_id": "3803",
+    "zipCode": "35204"
+  },
+  "401135291": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2020-01-03T00:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401135292": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2020-01-03T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401135293": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2020-01-04T16:30Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401135294": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2020-01-07T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Ladd-Peebles Stadium",
+    "state": "AL",
+    "venue_id": "3797",
+    "zipCode": "36604"
+  },
+  "401135295": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2020-01-14T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401136253": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2019-12-28T01:00Z",
+    "espn_neutral": true,
+    "fullName": "SDCCU Stadium",
+    "state": "CA",
+    "venue_id": "3932",
+    "zipCode": "92108"
+  },
+  "401136254": {
+    "city": "Santa Clara",
+    "country": "USA",
+    "espn_date": "2019-12-30T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Levi's Stadium",
+    "state": "CA",
+    "venue_id": "4738",
+    "zipCode": "95054"
+  },
+  "401136255": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2019-12-31T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "401147693": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2019-12-21T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Inter&Co Stadium",
+    "state": "FL",
+    "venue_id": "5403",
+    "zipCode": "32805"
+  },
+  "401147695": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2019-12-31T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401240152": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2021-01-01T21:00Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401240173": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2021-01-02T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401240174": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2021-01-12T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401256108": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2021-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401256109": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2021-01-02T17:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401256110": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2021-01-02T17:30Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401256111": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2021-01-02T21:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401256112": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2021-01-03T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401256135": {
+    "city": "Conway",
+    "country": "USA",
+    "espn_date": "2020-12-21T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Brooks Stadium (SC)",
+    "state": "SC",
+    "venue_id": "3654",
+    "zipCode": "29526"
+  },
+  "401256136": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2020-12-22T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401256137": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2020-12-23T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401256138": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2020-12-23T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401256139": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2020-12-24T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401256140": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2020-12-24T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401256141": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2020-12-25T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401256143": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2020-12-27T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401256144": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2020-12-26T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Gerald J. Ford Stadium",
+    "state": "TX",
+    "venue_id": "3735",
+    "zipCode": "75205"
+  },
+  "401256145": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2020-12-26T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Ladd-Peebles Stadium",
+    "state": "AL",
+    "venue_id": "3797",
+    "zipCode": "36604"
+  },
+  "401256150": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2020-12-29T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401256151": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2020-12-30T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401256152": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2020-12-30T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401256193": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2020-12-30T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401256194": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2020-12-31T01:00Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401256196": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2020-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401256197": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2020-12-31T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401256198": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2021-01-01T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401256199": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2021-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401268773": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2020-12-31T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401331164": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2021-12-17T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "401331165": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2021-12-17T23:00Z",
+    "espn_neutral": true,
+    "fullName": "Inter&Co Stadium",
+    "state": "FL",
+    "venue_id": "5403",
+    "zipCode": "32805"
+  },
+  "401331166": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2021-12-18T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401331167": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2021-12-18T19:15Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "401331168": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2021-12-18T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "401331169": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2021-12-18T23:00Z",
+    "espn_neutral": true,
+    "fullName": "Hancock Whitney Stadium",
+    "state": "AL",
+    "venue_id": "6526",
+    "zipCode": "36688"
+  },
+  "401331170": {
+    "city": "Inglewood",
+    "country": "USA",
+    "espn_date": "2021-12-19T00:30Z",
+    "espn_neutral": true,
+    "fullName": "SoFi Stadium",
+    "state": "CA",
+    "venue_id": "7065",
+    "zipCode": "90301"
+  },
+  "401331171": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2021-12-19T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401331172": {
+    "city": "Conway",
+    "country": "USA",
+    "espn_date": "2021-12-20T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Brooks Stadium (SC)",
+    "state": "SC",
+    "venue_id": "3654",
+    "zipCode": "29526"
+  },
+  "401331213": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2021-12-21T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401331214": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2021-12-22T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401331215": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2021-12-23T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401331216": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2021-12-24T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401331217": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2021-12-25T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Clarence T.C. Ching Athletics Complex",
+    "state": "HI",
+    "venue_id": "7220",
+    "zipCode": "96822"
+  },
+  "401331218": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2021-12-25T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401331219": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2021-12-27T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "401331220": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2021-12-27T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "401331221": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2021-12-28T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Protective Stadium",
+    "state": "AL",
+    "venue_id": "7221",
+    "zipCode": "35203"
+  },
+  "401331222": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2021-12-28T20:15Z",
+    "espn_neutral": true,
+    "fullName": "Gerald J. Ford Stadium",
+    "state": "TX",
+    "venue_id": "3735",
+    "zipCode": "75205"
+  },
+  "401331223": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2021-12-28T23:45Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401331224": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2021-12-29T03:20Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "401331225": {
+    "city": "Boston",
+    "country": "USA",
+    "espn_date": "2021-12-29T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Fenway Park",
+    "state": "MA",
+    "venue_id": "4245",
+    "zipCode": "02297"
+  },
+  "401331226": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2021-12-29T19:15Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "401331227": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2021-12-29T22:45Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401331228": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2021-12-30T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401331229": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2021-12-30T16:30Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401331230": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2021-12-30T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401331231": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2021-12-31T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401331232": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2021-12-31T03:30Z",
+    "espn_neutral": true,
+    "fullName": "Allegiant Stadium",
+    "state": "NV",
+    "venue_id": "6501",
+    "zipCode": "89118"
+  },
+  "401331233": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2021-12-31T16:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401331234": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2022-01-01T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401331235": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2021-12-31T20:30Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401331236": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2022-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401331237": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2022-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401331238": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2022-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401331239": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2022-01-01T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "401331240": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2022-01-02T01:45Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401331241": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2022-01-05T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401331242": {
+    "city": "Indianapolis",
+    "country": "USA",
+    "espn_date": "2022-01-11T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Lucas Oil Stadium",
+    "state": "IN",
+    "venue_id": "3812",
+    "zipCode": "46225"
+  },
+  "401331654": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2021-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "401391158": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2021-12-23T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401441993": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2022-12-16T16:30Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "401441994": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2022-12-16T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Inter&Co Stadium",
+    "state": "FL",
+    "venue_id": "5403",
+    "zipCode": "32805"
+  },
+  "401441995": {
+    "city": "Boston",
+    "country": "USA",
+    "espn_date": "2022-12-17T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Fenway Park",
+    "state": "MA",
+    "venue_id": "4245",
+    "zipCode": "02297"
+  },
+  "401441997": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2022-12-18T00:30Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "401441998": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2022-12-27T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401441999": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2022-12-17T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Allegiant Stadium",
+    "state": "NV",
+    "venue_id": "6501",
+    "zipCode": "89118"
+  },
+  "401442000": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2022-12-27T20:15Z",
+    "espn_neutral": true,
+    "fullName": "Gerald J. Ford Stadium",
+    "state": "TX",
+    "venue_id": "3735",
+    "zipCode": "75205"
+  },
+  "401442001": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2022-12-18T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401442002": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2022-12-27T23:45Z",
+    "espn_neutral": true,
+    "fullName": "Protective Stadium",
+    "state": "AL",
+    "venue_id": "7221",
+    "zipCode": "35203"
+  },
+  "401442003": {
+    "city": "Conway",
+    "country": "USA",
+    "espn_date": "2022-12-19T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Brooks Stadium (SC)",
+    "state": "SC",
+    "venue_id": "3654",
+    "zipCode": "29526"
+  },
+  "401442004": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2022-12-20T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401442005": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2022-12-28T03:25Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "401442006": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2022-12-21T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401442007": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2022-12-23T23:30Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401442008": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2022-12-28T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "401442009": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2022-12-25T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Clarence T.C. Ching Athletics Complex",
+    "state": "HI",
+    "venue_id": "7220",
+    "zipCode": "96822"
+  },
+  "401442010": {
+    "city": "Inglewood",
+    "country": "USA",
+    "espn_date": "2023-01-10T00:30Z",
+    "espn_neutral": true,
+    "fullName": "SoFi Stadium",
+    "state": "CA",
+    "venue_id": "7065",
+    "zipCode": "90301"
+  },
+  "401442011": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2023-01-02T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401442012": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2023-01-02T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401442013": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2023-01-02T18:00Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401442014": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2023-01-02T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "401442015": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2023-01-01T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401442016": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2022-12-31T21:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401442017": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2022-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401442018": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2022-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401442019": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2022-12-31T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401442030": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2022-12-28T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401442031": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2022-12-29T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401442032": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2022-12-29T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "401442033": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2022-12-29T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401442034": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2022-12-30T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401442035": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2022-12-30T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401442036": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2022-12-30T20:30Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401442037": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2022-12-26T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "401442038": {
+    "city": "Inglewood",
+    "country": "USA",
+    "espn_date": "2022-12-17T20:30Z",
+    "espn_neutral": true,
+    "fullName": "SoFi Stadium",
+    "state": "CA",
+    "venue_id": "7065",
+    "zipCode": "90301"
+  },
+  "401442039": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2022-12-22T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401442040": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2022-12-23T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401442041": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2022-12-17T22:45Z",
+    "espn_neutral": true,
+    "fullName": "Hancock Whitney Stadium",
+    "state": "AL",
+    "venue_id": "6526",
+    "zipCode": "36688"
+  },
+  "401442042": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2022-12-23T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "401443542": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2022-12-30T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "401443543": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2022-12-30T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401470891": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2022-12-29T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Petco Park",
+    "state": "CA",
+    "venue_id": "4205",
+    "zipCode": "92101"
+  },
+  "401551469": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2023-12-18T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Jerry Richardson Stadium",
+    "state": "NC",
+    "venue_id": "4418",
+    "zipCode": "28223"
+  },
+  "401551470": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2023-12-16T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401551731": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2023-12-16T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Acrisure Bounce House",
+    "state": "FL",
+    "venue_id": "3652",
+    "zipCode": "32816"
+  },
+  "401551732": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2023-12-16T22:45Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "401551733": {
+    "city": "Conway",
+    "country": "USA",
+    "espn_date": "2023-12-16T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Brooks Stadium (SC)",
+    "state": "SC",
+    "venue_id": "3654",
+    "zipCode": "29526"
+  },
+  "401551735": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2023-12-20T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401551737": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2023-12-22T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401551739": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2023-12-23T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Protective Stadium",
+    "state": "AL",
+    "venue_id": "7221",
+    "zipCode": "35203"
+  },
+  "401551741": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2023-12-23T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401551742": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2023-12-23T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401551743": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2023-12-23T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401551744": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2023-12-24T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Allegiant Stadium",
+    "state": "NV",
+    "venue_id": "6501",
+    "zipCode": "89118"
+  },
+  "401551746": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2023-12-24T03:30Z",
+    "espn_neutral": true,
+    "fullName": "Clarence T.C. Ching Athletics Complex",
+    "state": "HI",
+    "venue_id": "7220",
+    "zipCode": "96822"
+  },
+  "401551748": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2023-12-26T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Gerald J. Ford Stadium",
+    "state": "TX",
+    "venue_id": "3735",
+    "zipCode": "75205"
+  },
+  "401551749": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2023-12-28T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401551750": {
+    "city": "Boston",
+    "country": "USA",
+    "espn_date": "2023-12-28T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Fenway Park",
+    "state": "MA",
+    "venue_id": "4245",
+    "zipCode": "02297"
+  },
+  "401551751": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2023-12-16T19:15Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401551752": {
+    "city": "Inglewood",
+    "country": "USA",
+    "espn_date": "2023-12-17T00:30Z",
+    "espn_neutral": true,
+    "fullName": "SoFi Stadium",
+    "state": "CA",
+    "venue_id": "7065",
+    "zipCode": "90301"
+  },
+  "401551753": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2023-12-17T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "401551754": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2023-12-22T23:30Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401551755": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2023-12-24T00:00Z",
+    "espn_neutral": false,
+    "fullName": "Hancock Whitney Stadium",
+    "state": "AL",
+    "venue_id": "6526",
+    "zipCode": "36688"
+  },
+  "401551756": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2023-12-26T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "401551757": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2023-12-27T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "401551758": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2023-12-27T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "401551761": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2023-12-27T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401551762": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2023-12-28T19:15Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "401551764": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2023-12-28T22:45Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401551765": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2023-12-29T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401551766": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2023-12-29T17:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401551767": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2023-12-29T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401551768": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2023-12-30T01:00Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401551769": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2023-12-30T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401551770": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2023-12-30T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401551773": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2023-12-30T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401551778": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2024-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401551780": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2024-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401551782": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2024-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401551786": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2024-01-01T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "401551788": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2024-01-02T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401551789": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2024-01-09T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401551798": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2023-12-29T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "401554566": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2023-12-30T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401581109": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2023-12-28T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Petco Park",
+    "state": "CA",
+    "venue_id": "4205",
+    "zipCode": "92101"
+  },
+  "401677077": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2024-12-15T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401677079": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2024-12-18T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401677080": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2024-12-18T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Toyota Stadium",
+    "state": "TX",
+    "venue_id": "1400",
+    "zipCode": "75033"
+  },
+  "401677081": {
+    "city": "Inglewood",
+    "country": "USA",
+    "espn_date": "2024-12-19T02:00Z",
+    "espn_neutral": true,
+    "fullName": "SoFi Stadium",
+    "state": "CA",
+    "venue_id": "7065",
+    "zipCode": "90301"
+  },
+  "401677082": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2024-12-20T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401677083": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2024-12-20T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401677084": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2024-12-20T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401677085": {
+    "city": "Conway",
+    "country": "USA",
+    "espn_date": "2024-12-23T16:00Z",
+    "espn_neutral": false,
+    "fullName": "Brooks Stadium (SC)",
+    "state": "SC",
+    "venue_id": "3654",
+    "zipCode": "29526"
+  },
+  "401677086": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2024-12-23T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401677087": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2024-12-25T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Clarence T.C. Ching Athletics Complex",
+    "state": "HI",
+    "venue_id": "7220",
+    "zipCode": "96822"
+  },
+  "401677088": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2024-12-26T22:40Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "401677089": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2024-12-27T02:10Z",
+    "espn_neutral": true,
+    "fullName": "Hancock Whitney Stadium",
+    "state": "AL",
+    "venue_id": "6526",
+    "zipCode": "36688"
+  },
+  "401677090": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2024-12-27T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401677091": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2024-12-27T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Protective Stadium",
+    "state": "AL",
+    "venue_id": "7221",
+    "zipCode": "35203"
+  },
+  "401677092": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2024-12-28T00:00Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401677093": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2024-12-28T03:30Z",
+    "espn_neutral": true,
+    "fullName": "Allegiant Stadium",
+    "state": "NV",
+    "venue_id": "6501",
+    "zipCode": "89118"
+  },
+  "401677094": {
+    "city": "Boston",
+    "country": "USA",
+    "espn_date": "2024-12-28T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Fenway Park",
+    "state": "MA",
+    "venue_id": "4245",
+    "zipCode": "02297"
+  },
+  "401677095": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2024-12-28T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "401677096": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2024-12-28T19:15Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "401677097": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2024-12-28T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401677098": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2024-12-28T22:45Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "401677099": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2024-12-29T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401677100": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2024-12-29T02:15Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "401677101": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2024-12-30T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401677102": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2024-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401677103": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2024-12-31T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401677104": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2024-12-31T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401677105": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2025-01-03T01:00Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401677106": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2025-01-03T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Gerald J. Ford Stadium",
+    "state": "TX",
+    "venue_id": "3735",
+    "zipCode": "75205"
+  },
+  "401677107": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2025-01-04T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401677108": {
+    "city": "Nassau",
+    "country": "Bahamas",
+    "espn_date": "2025-01-04T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Thomas A. Robinson National Stadium",
+    "state": null,
+    "venue_id": "4779",
+    "zipCode": null
+  },
+  "401677176": {
+    "city": "Austin",
+    "country": "USA",
+    "espn_date": "2024-12-21T21:00Z",
+    "espn_neutral": false,
+    "fullName": "DKR-Texas Memorial Stadium",
+    "state": "TX",
+    "venue_id": "3910",
+    "zipCode": "78712"
+  },
+  "401677177": {
+    "city": "Columbus",
+    "country": "USA",
+    "espn_date": "2024-12-22T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Ohio Stadium",
+    "state": "OH",
+    "venue_id": "3861",
+    "zipCode": "43210"
+  },
+  "401677178": {
+    "city": "University Park",
+    "country": "USA",
+    "espn_date": "2024-12-21T17:00Z",
+    "espn_neutral": false,
+    "fullName": "Beaver Stadium",
+    "state": "PA",
+    "venue_id": "3632",
+    "zipCode": "16802"
+  },
+  "401677179": {
+    "city": "Notre Dame",
+    "country": "USA",
+    "espn_date": "2024-12-21T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Notre Dame Stadium",
+    "state": "IN",
+    "venue_id": "3855",
+    "zipCode": "46556"
+  },
+  "401677180": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2024-12-26T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "401677181": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2025-01-01T00:30Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401677182": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2025-01-01T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401677183": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2025-01-01T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "401677184": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2025-01-02T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401677188": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2024-12-28T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401677189": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2025-01-10T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401677190": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2024-12-31T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "401677191": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2025-01-11T00:30Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401677192": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2025-01-21T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401729867": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2024-12-28T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Snapdragon Stadium",
+    "state": "CA",
+    "venue_id": "7311",
+    "zipCode": "92108"
+  },
+  "401769070": {
+    "city": "Arlington",
+    "country": "USA",
+    "espn_date": "2026-01-01T00:30Z",
+    "espn_neutral": true,
+    "fullName": "AT&T Stadium",
+    "state": "TX",
+    "venue_id": "3687",
+    "zipCode": "76011"
+  },
+  "401769071": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2026-01-01T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401769072": {
+    "city": "Pasadena",
+    "country": "USA",
+    "espn_date": "2026-01-01T21:00Z",
+    "espn_neutral": true,
+    "fullName": "Rose Bowl",
+    "state": "CA",
+    "venue_id": "1056",
+    "zipCode": "91103"
+  },
+  "401769073": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2026-01-02T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401769074": {
+    "city": "Atlanta",
+    "country": "USA",
+    "espn_date": "2026-01-10T00:30Z",
+    "espn_neutral": true,
+    "fullName": "Mercedes-Benz Stadium",
+    "state": "GA",
+    "venue_id": "5348",
+    "zipCode": "30313"
+  },
+  "401769075": {
+    "city": "Glendale",
+    "country": "USA",
+    "espn_date": "2026-01-09T00:30Z",
+    "espn_neutral": true,
+    "fullName": "State Farm Stadium",
+    "state": "AZ",
+    "venue_id": "3970",
+    "zipCode": "85305"
+  },
+  "401769076": {
+    "city": "Miami Gardens",
+    "country": "USA",
+    "espn_date": "2026-01-20T00:30Z",
+    "espn_neutral": false,
+    "fullName": "Hard Rock Stadium",
+    "state": "FL",
+    "venue_id": "3948",
+    "zipCode": "33056"
+  },
+  "401778302": {
+    "city": "Inglewood",
+    "country": "USA",
+    "espn_date": "2025-12-14T01:00Z",
+    "espn_neutral": true,
+    "fullName": "SoFi Stadium",
+    "state": "CA",
+    "venue_id": "7065",
+    "zipCode": "90301"
+  },
+  "401778303": {
+    "city": "Montgomery",
+    "country": "USA",
+    "espn_date": "2025-12-17T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Cramton Bowl",
+    "state": "AL",
+    "venue_id": "3689",
+    "zipCode": "36107"
+  },
+  "401778304": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2025-12-17T22:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401778305": {
+    "city": "Mobile",
+    "country": "USA",
+    "espn_date": "2025-12-18T01:40Z",
+    "espn_neutral": true,
+    "fullName": "Hancock Whitney Stadium",
+    "state": "AL",
+    "venue_id": "6526",
+    "zipCode": "36688"
+  },
+  "401778306": {
+    "city": "Conway",
+    "country": "USA",
+    "espn_date": "2025-12-19T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Brooks Stadium (SC)",
+    "state": "SC",
+    "venue_id": "3654",
+    "zipCode": "29526"
+  },
+  "401778307": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2025-12-19T19:30Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401778308": {
+    "city": "Boise",
+    "country": "USA",
+    "espn_date": "2025-12-22T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Albertsons Stadium",
+    "state": "ID",
+    "venue_id": "3653",
+    "zipCode": "83706"
+  },
+  "401778309": {
+    "city": "Boca Raton",
+    "country": "USA",
+    "espn_date": "2025-12-23T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Flagler Credit Union Stadium",
+    "state": "FL",
+    "venue_id": "3715",
+    "zipCode": "33431"
+  },
+  "401778310": {
+    "city": "New Orleans",
+    "country": "USA",
+    "espn_date": "2025-12-23T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Caesars Superdome",
+    "state": "LA",
+    "venue_id": "3493",
+    "zipCode": "70112"
+  },
+  "401778311": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2025-12-24T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Center At The Star",
+    "state": "TX",
+    "venue_id": "5455",
+    "zipCode": "75034"
+  },
+  "401778312": {
+    "city": "Honolulu",
+    "country": "USA",
+    "espn_date": "2025-12-25T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Clarence T.C. Ching Athletics Complex",
+    "state": "HI",
+    "venue_id": "7220",
+    "zipCode": "96822"
+  },
+  "401778313": {
+    "city": "Detroit",
+    "country": "USA",
+    "espn_date": "2025-12-26T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Field",
+    "state": "MI",
+    "venue_id": "3727",
+    "zipCode": "48226"
+  },
+  "401778314": {
+    "city": "Phoenix",
+    "country": "USA",
+    "espn_date": "2025-12-26T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Chase Field",
+    "state": "AZ",
+    "venue_id": "4251",
+    "zipCode": "85004"
+  },
+  "401778315": {
+    "city": "Dallas",
+    "country": "USA",
+    "espn_date": "2025-12-27T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Gerald J. Ford Stadium",
+    "state": "TX",
+    "venue_id": "3735",
+    "zipCode": "75205"
+  },
+  "401778316": {
+    "city": "Annapolis",
+    "country": "USA",
+    "espn_date": "2025-12-27T16:00Z",
+    "espn_neutral": true,
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "state": "MD",
+    "venue_id": "3852",
+    "zipCode": "21401"
+  },
+  "401778317": {
+    "city": "Bronx",
+    "country": "USA",
+    "espn_date": "2025-12-27T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Yankee Stadium",
+    "state": "NY",
+    "venue_id": "4102",
+    "zipCode": "10451"
+  },
+  "401778318": {
+    "city": "Boston",
+    "country": "USA",
+    "espn_date": "2025-12-27T19:15Z",
+    "espn_neutral": true,
+    "fullName": "Fenway Park",
+    "state": "MA",
+    "venue_id": "4245",
+    "zipCode": "02297"
+  },
+  "401778319": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2025-12-27T20:40Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401778320": {
+    "city": "Tucson",
+    "country": "USA",
+    "espn_date": "2025-12-27T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Casino Del Sol Stadium",
+    "state": "AZ",
+    "venue_id": "3619",
+    "zipCode": "85719"
+  },
+  "401778321": {
+    "city": "Albuquerque",
+    "country": "USA",
+    "espn_date": "2025-12-27T22:45Z",
+    "espn_neutral": true,
+    "fullName": "University Stadium (NM)",
+    "state": "NM",
+    "venue_id": "3971",
+    "zipCode": "87106"
+  },
+  "401778322": {
+    "city": "Jacksonville",
+    "country": "USA",
+    "espn_date": "2025-12-28T00:30Z",
+    "espn_neutral": true,
+    "fullName": "EverBank Stadium",
+    "state": "FL",
+    "venue_id": "3712",
+    "zipCode": "32202"
+  },
+  "401778323": {
+    "city": "Houston",
+    "country": "USA",
+    "espn_date": "2025-12-28T02:20Z",
+    "espn_neutral": true,
+    "fullName": "Reliant Stadium",
+    "state": "TX",
+    "venue_id": "3891",
+    "zipCode": "77054"
+  },
+  "401778324": {
+    "city": "Birmingham",
+    "country": "USA",
+    "espn_date": "2025-12-29T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Protective Stadium",
+    "state": "AL",
+    "venue_id": "7221",
+    "zipCode": "35203"
+  },
+  "401778325": {
+    "city": "Shreveport",
+    "country": "USA",
+    "espn_date": "2025-12-30T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Independence Stadium",
+    "state": "LA",
+    "venue_id": "3766",
+    "zipCode": "71109"
+  },
+  "401778326": {
+    "city": "Nashville",
+    "country": "USA",
+    "espn_date": "2025-12-30T22:30Z",
+    "espn_neutral": true,
+    "fullName": "Nissan Stadium",
+    "state": "TN",
+    "venue_id": "3810",
+    "zipCode": "37213"
+  },
+  "401778327": {
+    "city": "San Antonio",
+    "country": "USA",
+    "espn_date": "2025-12-31T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Alamodome",
+    "state": "TX",
+    "venue_id": "3604",
+    "zipCode": "78203"
+  },
+  "401778328": {
+    "city": "Tampa",
+    "country": "USA",
+    "espn_date": "2025-12-31T17:00Z",
+    "espn_neutral": true,
+    "fullName": "Raymond James Stadium",
+    "state": "FL",
+    "venue_id": "3886",
+    "zipCode": "33607"
+  },
+  "401778329": {
+    "city": "El Paso",
+    "country": "USA",
+    "espn_date": "2025-12-31T19:00Z",
+    "espn_neutral": true,
+    "fullName": "Sun Bowl",
+    "state": "TX",
+    "venue_id": "3946",
+    "zipCode": "79902"
+  },
+  "401778330": {
+    "city": "Orlando",
+    "country": "USA",
+    "espn_date": "2025-12-31T20:00Z",
+    "espn_neutral": true,
+    "fullName": "Camping World Stadium",
+    "state": "FL",
+    "venue_id": "4013",
+    "zipCode": "32805"
+  },
+  "401778331": {
+    "city": "Las Vegas",
+    "country": "USA",
+    "espn_date": "2025-12-31T20:30Z",
+    "espn_neutral": true,
+    "fullName": "Allegiant Stadium",
+    "state": "NV",
+    "venue_id": "6501",
+    "zipCode": "89118"
+  },
+  "401778332": {
+    "city": "Fort Worth",
+    "country": "USA",
+    "espn_date": "2026-01-02T18:00Z",
+    "espn_neutral": true,
+    "fullName": "Amon G. Carter Stadium",
+    "state": "TX",
+    "venue_id": "3616",
+    "zipCode": "76129"
+  },
+  "401778333": {
+    "city": "Memphis",
+    "country": "USA",
+    "espn_date": "2026-01-02T21:30Z",
+    "espn_neutral": true,
+    "fullName": "Simmons Bank Liberty Stadium",
+    "state": "TN",
+    "venue_id": "3805",
+    "zipCode": "38104"
+  },
+  "401778334": {
+    "city": "Charlotte",
+    "country": "USA",
+    "espn_date": "2026-01-03T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Bank of America Stadium",
+    "state": "NC",
+    "venue_id": "3628",
+    "zipCode": "28202"
+  },
+  "401779840": {
+    "city": "Norman",
+    "country": "USA",
+    "espn_date": "2025-12-20T01:00Z",
+    "espn_neutral": false,
+    "fullName": "Memorial Stadium (Norman, OK)",
+    "state": "OK",
+    "venue_id": "3835",
+    "zipCode": "73019"
+  },
+  "401779841": {
+    "city": "College Station",
+    "country": "USA",
+    "espn_date": "2025-12-20T17:00Z",
+    "espn_neutral": false,
+    "fullName": "Kyle Field",
+    "state": "TX",
+    "venue_id": "3795",
+    "zipCode": "77840"
+  },
+  "401779842": {
+    "city": "Oxford",
+    "country": "USA",
+    "espn_date": "2025-12-20T20:30Z",
+    "espn_neutral": false,
+    "fullName": "Vaught-Hemingway Stadium",
+    "state": "MS",
+    "venue_id": "3974",
+    "zipCode": "38655"
+  },
+  "401779843": {
+    "city": "Eugene",
+    "country": "USA",
+    "espn_date": "2025-12-21T00:30Z",
+    "espn_neutral": false,
+    "fullName": "Autzen Stadium",
+    "state": "OR",
+    "venue_id": "3626",
+    "zipCode": "97401"
+  },
+  "401831583": {
+    "city": "San Diego",
+    "country": "USA",
+    "espn_date": "2026-01-03T01:00Z",
+    "espn_neutral": true,
+    "fullName": "Snapdragon Stadium",
+    "state": "CA",
+    "venue_id": "7311",
+    "zipCode": "92108"
+  },
+  "401838053": {
+    "city": "Frisco",
+    "country": "USA",
+    "espn_date": "2025-12-19T02:00Z",
+    "espn_neutral": true,
+    "fullName": "Ford Center At The Star",
+    "state": "TX",
+    "venue_id": "5455",
+    "zipCode": "75034"
+  }
+}
