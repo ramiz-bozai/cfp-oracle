@@ -18,7 +18,8 @@ BREAKEVEN = 0.5238
 
 
 def load(csv_path):
-    games = [g for g in json.loads((ROOT / "src/data/history.json").read_text()) if g["spreadClose"] is not None]
+    games = [g for g in json.loads((ROOT / "src/data/history.json").read_text()) if g["spreadClose"] is not None
+             and (g["home"]["score"], g["away"]["score"]) != (0, 0)]  # 0-0 placeholders are canceled bowls
     xs = {}
     with open(csv_path) as f:
         for row in csv.DictReader(f):

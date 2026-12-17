@@ -33,8 +33,8 @@ Each pick can be explained. Tap any game to see the factors behind it, worth so 
 | **Distraction Index** | Chaos in the building: coach departures, coordinator moves, opt-outs, eligibility fights, portal exits from the last 3 weeks of ESPN news | Untested (no news archive) |
 | **Chaos Lens** | Embrace variance: a fitted upset profile (underdog 4th-down aggression and margin swings vs. pass-happy, turnover-prone, high-tempo favorites) | 64.1% straight up (out-of-sample by season) |
 | **QB Experience** | Trust the veteran: gap in career starts between the starting quarterbacks | 54.9% against the spread (Research Lab, borderline) |
-| **Coaching Turmoil** | Who's on the headset: interim or departing head coaches, coordinators poached for head jobs | 53.6% against the spread, 57.5% in its strongest third |
-| **Kickoff Weather** | Out of their element: how far below its own December normal each team plays outdoors | 58.8% against the spread in its strongest third, 52.2% overall |
+| **Coaching Turmoil** | Who's on the headset: interim or departing head coaches, coordinators poached for head jobs | 54.5% against the spread, 58.2% in its strongest third |
+| **Kickoff Weather** | Out of their element: how far below its own December normal each team plays outdoors | 59.5% against the spread in its strongest third, 52.4% overall |
 
 For reference, the Vegas closing favorite picked **62.8–63.2%** of winners on the same games. The app shows each lens's record honestly, including where it doesn't beat the market.
 

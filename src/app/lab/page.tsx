@@ -36,7 +36,7 @@ export default function Lab() {
           15 lenses. <span>15 Devins.</span>
         </h1>
         <p className="subtitle">
-          Each candidate lens went to its own Devin, which collected the data, built the feature and backtested it against the Vegas closing line on {R.games} bowl and playoff games (2014–2025).
+          Each candidate lens went to its own Devin, which collected the data, built the feature and backtested it against the Vegas closing line on {R.games} played bowl and playoff games (2014–2025).
         </p>
       </header>
 
@@ -49,7 +49,7 @@ export default function Lab() {
       </section>
 
       <section className="lab-caution">
-        <b>Read with care.</b> With 15 tests at p &lt; 0.05, about one would pass by luck alone. Both edges are borderline (p ≈ 0.047) and come almost entirely from the 2020–2025 transfer-portal era. The closing line is very hard to beat, and 12 of 15 ideas didn&apos;t.
+        <b>Read with care.</b> With 15 tests at p &lt; 0.05, about one would pass by luck alone. Both edges are borderline (p = 0.047 and 0.044) and come almost entirely from the 2020–2025 transfer-portal era. The closing line is very hard to beat, and 12 of 15 ideas didn&apos;t.
       </section>
 
       <section className="lab-board" aria-label="Ranking">
@@ -137,6 +137,7 @@ export default function Lab() {
           <li>Permutation p: how often a shuffled, meaningless feature correlates with spread results as strongly.</li>
           <li>Overrules Vegas: games where adding the lens to the line changes the predicted winner, and how those went.</li>
           <li>No lookahead: every feature uses only information available before kickoff.</li>
+          <li>Six canceled bowls (0–0 placeholders) are excluded, and pushes are not graded ATS. The write-ups for lenses not in the app come from each Devin&apos;s first run, which included them, so their figures can differ from the tiles by a few tenths.</li>
         </ul>
       </section>
 
