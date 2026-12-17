@@ -1,0 +1,690 @@
+{
+  "season": 2026,
+  "classes_used": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "feature": "home_pts4 - away_pts4 (4-year average 247Sports Composite Team Recruiting Ranking points; positive favors home)",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "n_classes": 4,
+      "pts4": 307.4575,
+      "avg_rating4": 92.815,
+      "rank4": 3.0,
+      "blue_chip_ratio4": 0.8103,
+      "blue_chips_4yr": 94,
+      "commits_4yr": 116,
+      "classes": {
+        "2023": {
+          "rank": 2,
+          "points": 315.67,
+          "avg_rating": 94.06,
+          "commits": 26,
+          "stars_5": 5,
+          "stars_4": 17,
+          "stars_3": 4
+        },
+        "2024": {
+          "rank": 1,
+          "points": 317.19,
+          "avg_rating": 93.37,
+          "commits": 30,
+          "stars_5": 5,
+          "stars_4": 19,
+          "stars_3": 5
+        },
+        "2025": {
+          "rank": 2,
+          "points": 304.83,
+          "avg_rating": 92.82,
+          "commits": 28,
+          "stars_5": 5,
+          "stars_4": 20,
+          "stars_3": 3
+        },
+        "2026": {
+          "rank": 7,
+          "points": 292.14,
+          "avg_rating": 91.01,
+          "commits": 32,
+          "stars_5": 1,
+          "stars_4": 22,
+          "stars_3": 9
+        }
+      }
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "n_classes": 4,
+      "pts4": 214.94,
+      "avg_rating4": 87.85,
+      "rank4": 36.25,
+      "blue_chip_ratio4": 0.1687,
+      "blue_chips_4yr": 14,
+      "commits_4yr": 83,
+      "classes": {
+        "2023": {
+          "rank": 21,
+          "points": 234.58,
+          "avg_rating": 88.69,
+          "commits": 22,
+          "stars_5": 0,
+          "stars_4": 8,
+          "stars_3": 14
+        },
+        "2024": {
+          "rank": 59,
+          "points": 188.94,
+          "avg_rating": 87.27,
+          "commits": 16,
+          "stars_5": 0,
+          "stars_4": 2,
+          "stars_3": 13
+        },
+        "2025": {
+          "rank": 38,
+          "points": 209.35,
+          "avg_rating": 86.95,
+          "commits": 25,
+          "stars_5": 0,
+          "stars_4": 1,
+          "stars_3": 24
+        },
+        "2026": {
+          "rank": 27,
+          "points": 226.89,
+          "avg_rating": 88.49,
+          "commits": 20,
+          "stars_5": 1,
+          "stars_4": 2,
+          "stars_3": 17
+        }
+      }
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "n_classes": 4,
+      "pts4": 279.45,
+      "avg_rating4": 91.54,
+      "rank4": 9.5,
+      "blue_chip_ratio4": 0.73,
+      "blue_chips_4yr": 73,
+      "commits_4yr": 100,
+      "classes": {
+        "2023": {
+          "rank": 12,
+          "points": 272.74,
+          "avg_rating": 91.77,
+          "commits": 23,
+          "stars_5": 0,
+          "stars_4": 19,
+          "stars_3": 4
+        },
+        "2024": {
+          "rank": 9,
+          "points": 275.56,
+          "avg_rating": 91.46,
+          "commits": 23,
+          "stars_5": 0,
+          "stars_4": 15,
+          "stars_3": 8
+        },
+        "2025": {
+          "rank": 12,
+          "points": 270.22,
+          "avg_rating": 91.02,
+          "commits": 24,
+          "stars_5": 1,
+          "stars_4": 14,
+          "stars_3": 9
+        },
+        "2026": {
+          "rank": 5,
+          "points": 299.28,
+          "avg_rating": 91.91,
+          "commits": 30,
+          "stars_5": 4,
+          "stars_4": 20,
+          "stars_3": 6
+        }
+      }
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "n_classes": 4,
+      "pts4": 199.365,
+      "avg_rating4": 86.22,
+      "rank4": 52.25,
+      "blue_chip_ratio4": 0.04,
+      "blue_chips_4yr": 4,
+      "commits_4yr": 100,
+      "classes": {
+        "2023": {
+          "rank": 55,
+          "points": 193.23,
+          "avg_rating": 85.94,
+          "commits": 23,
+          "stars_5": 0,
+          "stars_4": 1,
+          "stars_3": 19
+        },
+        "2024": {
+          "rank": 52,
+          "points": 196.47,
+          "avg_rating": 86.22,
+          "commits": 22,
+          "stars_5": 0,
+          "stars_4": 0,
+          "stars_3": 21
+        },
+        "2025": {
+          "rank": 63,
+          "points": 189.9,
+          "avg_rating": 85.65,
+          "commits": 24,
+          "stars_5": 0,
+          "stars_4": 0,
+          "stars_3": 23
+        },
+        "2026": {
+          "rank": 39,
+          "points": 217.86,
+          "avg_rating": 87.07,
+          "commits": 31,
+          "stars_5": 0,
+          "stars_4": 3,
+          "stars_3": 27
+        }
+      }
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "n_classes": 4,
+      "pts4": 300.965,
+      "avg_rating4": 92.5575,
+      "rank4": 4.0,
+      "blue_chip_ratio4": 0.7449,
+      "blue_chips_4yr": 73,
+      "commits_4yr": 98,
+      "classes": {
+        "2023": {
+          "rank": 3,
+          "points": 306.31,
+          "avg_rating": 92.96,
+          "commits": 25,
+          "stars_5": 4,
+          "stars_4": 14,
+          "stars_3": 7
+        },
+        "2024": {
+          "rank": 6,
+          "points": 286.9,
+          "avg_rating": 92.37,
+          "commits": 22,
+          "stars_5": 4,
+          "stars_4": 15,
+          "stars_3": 3
+        },
+        "2025": {
+          "rank": 1,
+          "points": 312.27,
+          "avg_rating": 93.63,
+          "commits": 25,
+          "stars_5": 5,
+          "stars_4": 14,
+          "stars_3": 6
+        },
+        "2026": {
+          "rank": 6,
+          "points": 298.38,
+          "avg_rating": 91.27,
+          "commits": 26,
+          "stars_5": 4,
+          "stars_4": 13,
+          "stars_3": 9
+        }
+      }
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "n_classes": 4,
+      "pts4": 278.225,
+      "avg_rating4": 90.9425,
+      "rank4": 10.75,
+      "blue_chip_ratio4": 0.5825,
+      "blue_chips_4yr": 60,
+      "commits_4yr": 103,
+      "classes": {
+        "2023": {
+          "rank": 10,
+          "points": 277.0,
+          "avg_rating": 90.87,
+          "commits": 25,
+          "stars_5": 1,
+          "stars_4": 13,
+          "stars_3": 11
+        },
+        "2024": {
+          "rank": 14,
+          "points": 267.23,
+          "avg_rating": 91.16,
+          "commits": 21,
+          "stars_5": 2,
+          "stars_4": 11,
+          "stars_3": 8
+        },
+        "2025": {
+          "rank": 11,
+          "points": 277.93,
+          "avg_rating": 91.32,
+          "commits": 25,
+          "stars_5": 1,
+          "stars_4": 16,
+          "stars_3": 8
+        },
+        "2026": {
+          "rank": 8,
+          "points": 290.74,
+          "avg_rating": 90.42,
+          "commits": 32,
+          "stars_5": 2,
+          "stars_4": 14,
+          "stars_3": 16
+        }
+      }
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "n_classes": 4,
+      "pts4": 279.73,
+      "avg_rating4": 91.1125,
+      "rank4": 8.5,
+      "blue_chip_ratio4": 0.6355,
+      "blue_chips_4yr": 68,
+      "commits_4yr": 107,
+      "classes": {
+        "2023": {
+          "rank": 7,
+          "points": 285.13,
+          "avg_rating": 91.59,
+          "commits": 27,
+          "stars_5": 2,
+          "stars_4": 14,
+          "stars_3": 9
+        },
+        "2024": {
+          "rank": 4,
+          "points": 291.52,
+          "avg_rating": 91.0,
+          "commits": 28,
+          "stars_5": 3,
+          "stars_4": 11,
+          "stars_3": 13
+        },
+        "2025": {
+          "rank": 14,
+          "points": 257.66,
+          "avg_rating": 90.83,
+          "commits": 21,
+          "stars_5": 0,
+          "stars_4": 16,
+          "stars_3": 5
+        },
+        "2026": {
+          "rank": 9,
+          "points": 284.61,
+          "avg_rating": 91.03,
+          "commits": 31,
+          "stars_5": 1,
+          "stars_4": 21,
+          "stars_3": 9
+        }
+      }
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "n_classes": 4,
+      "pts4": 209.5325,
+      "avg_rating4": 86.525,
+      "rank4": 40.75,
+      "blue_chip_ratio4": 0.1489,
+      "blue_chips_4yr": 14,
+      "commits_4yr": 94,
+      "classes": {
+        "2023": {
+          "rank": 58,
+          "points": 188.74,
+          "avg_rating": 85.28,
+          "commits": 21,
+          "stars_5": 0,
+          "stars_4": 3,
+          "stars_3": 17
+        },
+        "2024": {
+          "rank": 44,
+          "points": 202.7,
+          "avg_rating": 85.79,
+          "commits": 26,
+          "stars_5": 0,
+          "stars_4": 2,
+          "stars_3": 23
+        },
+        "2025": {
+          "rank": 40,
+          "points": 208.63,
+          "avg_rating": 86.41,
+          "commits": 24,
+          "stars_5": 0,
+          "stars_4": 2,
+          "stars_3": 22
+        },
+        "2026": {
+          "rank": 21,
+          "points": 238.06,
+          "avg_rating": 88.62,
+          "commits": 23,
+          "stars_5": 0,
+          "stars_4": 7,
+          "stars_3": 15
+        }
+      }
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "n_classes": 4,
+      "pts4": 196.6575,
+      "avg_rating4": 86.8075,
+      "rank4": 53.25,
+      "blue_chip_ratio4": 0.1139,
+      "blue_chips_4yr": 9,
+      "commits_4yr": 79,
+      "classes": {
+        "2023": {
+          "rank": 69,
+          "points": 177.6,
+          "avg_rating": 86.35,
+          "commits": 17,
+          "stars_5": 0,
+          "stars_4": 0,
+          "stars_3": 15
+        },
+        "2024": {
+          "rank": 66,
+          "points": 179.89,
+          "avg_rating": 85.88,
+          "commits": 17,
+          "stars_5": 0,
+          "stars_4": 1,
+          "stars_3": 15
+        },
+        "2025": {
+          "rank": 49,
+          "points": 202.68,
+          "avg_rating": 86.58,
+          "commits": 23,
+          "stars_5": 0,
+          "stars_4": 1,
+          "stars_3": 22
+        },
+        "2026": {
+          "rank": 29,
+          "points": 226.46,
+          "avg_rating": 88.42,
+          "commits": 22,
+          "stars_5": 0,
+          "stars_4": 7,
+          "stars_3": 15
+        }
+      }
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "n_classes": 4,
+      "pts4": 227.4625,
+      "avg_rating4": 88.3725,
+      "rank4": 30.5,
+      "blue_chip_ratio4": 0.2747,
+      "blue_chips_4yr": 25,
+      "commits_4yr": 91,
+      "classes": {
+        "2023": {
+          "rank": 28,
+          "points": 222.02,
+          "avg_rating": 87.67,
+          "commits": 29,
+          "stars_5": 0,
+          "stars_4": 5,
+          "stars_3": 21
+        },
+        "2024": {
+          "rank": 25,
+          "points": 236.06,
+          "avg_rating": 89.13,
+          "commits": 22,
+          "stars_5": 1,
+          "stars_4": 5,
+          "stars_3": 15
+        },
+        "2025": {
+          "rank": 51,
+          "points": 201.51,
+          "avg_rating": 87.35,
+          "commits": 18,
+          "stars_5": 0,
+          "stars_4": 5,
+          "stars_3": 13
+        },
+        "2026": {
+          "rank": 18,
+          "points": 250.26,
+          "avg_rating": 89.34,
+          "commits": 22,
+          "stars_5": 1,
+          "stars_4": 8,
+          "stars_3": 13
+        }
+      }
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "n_classes": 4,
+      "pts4": 214.145,
+      "avg_rating4": 87.95,
+      "rank4": 35.25,
+      "blue_chip_ratio4": 0.2564,
+      "blue_chips_4yr": 20,
+      "commits_4yr": 78,
+      "classes": {
+        "2023": {
+          "rank": 42,
+          "points": 204.36,
+          "avg_rating": 86.79,
+          "commits": 22,
+          "stars_5": 0,
+          "stars_4": 2,
+          "stars_3": 20
+        },
+        "2024": {
+          "rank": 32,
+          "points": 215.38,
+          "avg_rating": 87.64,
+          "commits": 21,
+          "stars_5": 0,
+          "stars_4": 6,
+          "stars_3": 15
+        },
+        "2025": {
+          "rank": 41,
+          "points": 208.27,
+          "avg_rating": 88.33,
+          "commits": 16,
+          "stars_5": 0,
+          "stars_4": 4,
+          "stars_3": 12
+        },
+        "2026": {
+          "rank": 26,
+          "points": 228.57,
+          "avg_rating": 89.04,
+          "commits": 19,
+          "stars_5": 0,
+          "stars_4": 8,
+          "stars_3": 11
+        }
+      }
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "n_classes": 4,
+      "pts4": 190.1475,
+      "avg_rating4": 85.0175,
+      "rank4": 60.75,
+      "blue_chip_ratio4": 0.0283,
+      "blue_chips_4yr": 3,
+      "commits_4yr": 106,
+      "classes": {
+        "2023": {
+          "rank": 67,
+          "points": 179.7,
+          "avg_rating": 84.43,
+          "commits": 23,
+          "stars_5": 0,
+          "stars_4": 0,
+          "stars_3": 22
+        },
+        "2024": {
+          "rank": 64,
+          "points": 183.13,
+          "avg_rating": 84.82,
+          "commits": 22,
+          "stars_5": 0,
+          "stars_4": 1,
+          "stars_3": 20
+        },
+        "2025": {
+          "rank": 61,
+          "points": 192.05,
+          "avg_rating": 85.25,
+          "commits": 27,
+          "stars_5": 0,
+          "stars_4": 1,
+          "stars_3": 26
+        },
+        "2026": {
+          "rank": 51,
+          "points": 205.71,
+          "avg_rating": 85.57,
+          "commits": 34,
+          "stars_5": 0,
+          "stars_4": 1,
+          "stars_3": 33
+        }
+      }
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "espnId": "401874295",
+      "matchup": "BYU vs Indiana",
+      "home": "BYU",
+      "away": "Indiana",
+      "home_id": "252",
+      "away_id": "84",
+      "home_pts4": 209.5325,
+      "away_pts4": 196.6575,
+      "x": 12.875,
+      "favored": "BYU",
+      "favored_id": "252",
+      "home_blue_chip_ratio4": 0.1489,
+      "away_blue_chip_ratio4": 0.1139
+    },
+    {
+      "slot": "R1B",
+      "espnId": "401874296",
+      "matchup": "Tennessee vs Iowa",
+      "home": "Tennessee",
+      "away": "Iowa",
+      "home_id": "2633",
+      "away_id": "2294",
+      "home_pts4": 278.225,
+      "away_pts4": 214.145,
+      "x": 64.08,
+      "favored": "Tennessee",
+      "favored_id": "2633",
+      "home_blue_chip_ratio4": 0.5825,
+      "away_blue_chip_ratio4": 0.2564
+    },
+    {
+      "slot": "R1C",
+      "espnId": "401874297",
+      "matchup": "Texas vs Boise State",
+      "home": "Texas",
+      "away": "Boise State",
+      "home_id": "251",
+      "away_id": "68",
+      "home_pts4": 300.965,
+      "away_pts4": 190.1475,
+      "x": 110.8175,
+      "favored": "Texas",
+      "favored_id": "251",
+      "home_blue_chip_ratio4": 0.7449,
+      "away_blue_chip_ratio4": 0.0283
+    },
+    {
+      "slot": "R1D",
+      "espnId": "401874298",
+      "matchup": "Miami vs Texas Tech",
+      "home": "Miami",
+      "away": "Texas Tech",
+      "home_id": "2390",
+      "away_id": "2641",
+      "home_pts4": 279.73,
+      "away_pts4": 227.4625,
+      "x": 52.2675,
+      "favored": "Miami",
+      "favored_id": "2390",
+      "home_blue_chip_ratio4": 0.6355,
+      "away_blue_chip_ratio4": 0.2747
+    }
+  ]
+}
