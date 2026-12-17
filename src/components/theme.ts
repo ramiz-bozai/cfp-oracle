@@ -1,6 +1,6 @@
 import type { ModeId } from "@/lib/engines";
 
-export type ModeMeta = { name: string; kicker: string; desc: string; method: string; accent: string; group: "signal" | "vibe"; record: string; recordNote: string };
+export type ModeMeta = { name: string; kicker: string; desc: string; method: string; freeMethod: string; accent: string; group: "signal" | "vibe"; record: string; recordNote: string };
 
 export const MODES: Record<ModeId, ModeMeta> = {
   smart: {
@@ -8,6 +8,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Follow the sharps",
     desc: "Big-money bettors vs. the public, reverse line moves, and Kalshi and Polymarket prices.",
     method: "Vegas or market-implied line + sharp money split + reverse line moves + Kalshi vs. sportsbooks + futures drift",
+    freeMethod: "Sharp money split + reverse line moves + Kalshi vs. sportsbooks + futures drift, no line",
     accent: "#34d399",
     group: "signal",
     record: "57.5% ATS",
@@ -18,6 +19,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Fade the fortunate",
     desc: "Wins vs. points-based expected wins, one-score records and fumble bounces. Lucky teams come back to earth.",
     method: "Line − 1.5 per lucky win − 0.5 per net one-score win − fumble-recovery luck",
+    freeMethod: "Pure luck: −1.5 per lucky win − 0.5 per net one-score win − fumble-recovery luck, no line",
     accent: "#a78bfa",
     group: "signal",
     record: "62.8% SU",
@@ -28,6 +30,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Rhythm beats rest",
     desc: "Days off, bye-week rust and first-round rhythm. Bye teams are 1-7 in 12-team-era quarterfinals.",
     method: "Line − 0.16 per extra day off − 3 for a quarterfinal bye − 2.2 for 24+ idle days vs. a team in rhythm",
+    freeMethod: "Pure rest: −0.16 per extra day off − 3 for a quarterfinal bye − 2.2 for 24+ idle days, no line",
     accent: "#fb923c",
     group: "signal",
     record: "63.8% SU",
@@ -38,6 +41,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "History rhymes",
     desc: "Finds the 40 most similar bowl and playoff matchups since 2014 and replays how they ended.",
     method: "Weighted nearest neighbors on line, margin, scoring, yards per play, turnovers, pass rate, rest and Pythagorean record",
+    freeMethod: "Nearest neighbors on margin, scoring, yards per play, turnovers, pass rate, rest and Pythagorean record, ignoring the line",
     accent: "#f472b6",
     group: "signal",
     record: "64.7% SU",
@@ -48,6 +52,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Chaos in the building",
     desc: "Coaches leaving, eligibility fights, opt-outs, injuries and portal exits from the last 3 weeks of ESPN news.",
     method: "Line − 0.6 × news distraction score (eligibility 3, coach exit 3, coordinator, opt-out, injury, QB portal 2, portal 1; 7-day half-life)",
+    freeMethod: "Pure news: −0.6 × distraction score from the last 3 weeks of ESPN headlines, no line",
     accent: "#f87171",
     group: "signal",
     record: "Untested",
@@ -58,6 +63,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Embrace variance",
     desc: "Underdogs built to blow up games: fourth-down gamblers, clock-killers and wild swings vs. pass-happy, sloppy favorites.",
     method: "Line + 1.5× fitted upset profile (dog 4th-down rate, margin swings, run rate; favorite pass rate, turnovers, tempo) + dogs take 45–50% coin flips",
+    freeMethod: "Fitted upset profile only: underdog wins if its variance profile beats the favorite’s, no line",
     accent: "#a3e635",
     group: "signal",
     record: "64.1% SU",
@@ -68,6 +74,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Wisdom of the mob",
     desc: "r/CFB mood and buzz, plus which way the betting money is moving.",
     method: "Vegas line + line movement ×1.5 + r/CFB sentiment and volume",
+    freeMethod: "Line movement ×1.5 + r/CFB sentiment and volume, no line",
     accent: "#e879f9",
     group: "vibe",
     record: "",
@@ -78,6 +85,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Mother Nature decides",
     desc: "Kickoff forecasts, home-climate toughness, altitude, body clocks and travel.",
     method: "60% baseline strength + cold, heat, wind, rain, dome, altitude, body clock and road miles",
+    freeMethod: "Environment only: cold, heat, wind, rain, dome, altitude, body clock and road miles",
     accent: "#38bdf8",
     group: "vibe",
     record: "",
@@ -88,6 +96,7 @@ export const MODES: Record<ModeId, ModeMeta> = {
     kicker: "Matchups over rankings",
     desc: "Run game vs. run defense, passing vs. coverage, trenches and turnovers.",
     method: "Unit-vs-unit matchups from season stats, weighted by how often each team runs or passes",
+    freeMethod: "Unit-vs-unit matchups from season stats (never used the line, so unchanged)",
     accent: "#fbbf24",
     group: "vibe",
     record: "",

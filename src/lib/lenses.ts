@@ -4,7 +4,7 @@ import { features, type Features } from "./features";
 import { edgeFromProb, fitMarketRatings, hfa, probFromEdge } from "./marketRatings";
 import history from "../data/history.json";
 
-export type Factor = { label: string; detail: string; pts: number };
+export type Factor = { label: string; detail: string; pts: number; ref?: number };
 export type Twin = { title: string; result: string; aSide: string; aWon: boolean; similarity: number };
 export type Note = { team: string; title: string; url: string | null; category: string };
 type Finish = (a: string, b: string, factors: Factor[], total: number, headline: string) => { edge: number } & Record<string, unknown>;
@@ -13,6 +13,7 @@ type Ctx = {
   margin: Record<string, number>;
   finish: Finish;
   projectedTotal: (a: string, b: string, slot: Slot) => number;
+  anchored: boolean;
 };
 
 const clamp = (x: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, x));
@@ -68,18 +69,20 @@ const CHAOS = {
 };
 
 export function buildLenses(ctx: Ctx) {
-  const { snap, finish, projectedTotal } = ctx;
+  const { snap, finish, projectedTotal, anchored } = ctx;
   const F: Record<string, Features> = {};
   for (const id of Object.keys(TEAMS)) F[id] = features(snap.teams[id]?.stats ?? {}, snap.teams[id]?.games ?? []);
   const fallback = Object.fromEntries(Object.keys(TEAMS).map((id) => [id, 0.45 * ctx.margin[id]]));
   const market = fitMarketRatings(snap, fallback);
 
-  function base(a: string, b: string, slot: Slot): Factor {
+  function base(a: string, b: string, slot: Slot) {
     const o = snap.odds[slot.id];
     const sp = o?.spreads[a]?.current;
-    if (slot.round === "R1" && sp != null) return { label: "Vegas line", detail: `${o!.provider}: ${fmtSpread(-sp, a, b)}`, pts: -sp };
+    const anchor = (label: string, detail: string, pts: number): Factor & { ref: number } =>
+      anchored ? { label, detail, pts, ref: pts } : { label, detail: `Not counted when unanchored. ${detail}`, pts: 0, ref: pts };
+    if (slot.round === "R1" && sp != null) return anchor("Vegas line", `${o!.provider}: ${fmtSpread(-sp, a, b)}`, -sp);
     const pts = market.ratings[a] - market.ratings[b] + hfa(a, b, slot);
-    return { label: "Market rating", detail: `${market.source} title odds imply ${fmtSpread(pts, a, b)}`, pts };
+    return anchor("Market rating", `${market.source} title odds imply ${fmtSpread(pts, a, b)}`, pts);
   }
 
   function lastGame(id: string, slot: Slot, feedIdx: 0 | 1): number {
@@ -110,7 +113,7 @@ export function buildLenses(ctx: Ctx) {
     const pick = leader(total, a, b);
     const luckier = la >= lb ? a : b;
     let headline: string;
-    if (pick !== leader(m.pts, a, b)) headline = `Regression alert: ${name(luckier)}'s record is writing checks its point margin can't cash.`;
+    if (pick !== leader(m.ref, a, b)) headline = `Regression alert: ${name(luckier)}'s record is writing checks its point margin can't cash.`;
     else if (Math.abs(la - lb) >= 1 && luckier !== pick) headline = `${name(pick)} is the real deal, and ${name(luckier)} has been living on close calls.`;
     else if (Math.abs(la - lb) >= 1) headline = `${name(pick)} has been lucky, but not lucky enough to lose this one.`;
     else headline = `Nobody's running hot here. ${name(pick)} on merit.`;
@@ -133,7 +136,7 @@ export function buildLenses(ctx: Ctx) {
     }
     const total = factors.reduce((s, f) => s + f.pts, 0);
     const pick = leader(total, a, b);
-    const marketFav = leader(m.pts, a, b);
+    const marketFav = leader(m.ref, a, b);
     const rusty = ra >= rb ? a : b;
     let headline: string;
     if (byeA !== byeB && pick !== marketFav) headline = `Rust wins: ${name(other(pick, a, b))} sat ${Math.max(ra, rb)} days while ${name(pick)} stayed sharp.`;
@@ -196,7 +199,7 @@ export function buildLenses(ctx: Ctx) {
     const pick = leader(total, a, b);
     const top = factors.slice(1).sort((x, y) => Math.abs(y.pts) - Math.abs(x.pts))[0];
     let headline: string;
-    if (pick !== leader(m.pts, a, b)) headline = `Follow the sharps: the smart money flips this to ${name(pick)}.`;
+    if (pick !== leader(m.ref, a, b)) headline = `Follow the sharps: the smart money flips this to ${name(pick)}.`;
     else if (top && Math.abs(top.pts) >= 0.5 && leader(top.pts, a, b) === pick) headline = `Sharps and markets line up behind ${name(pick)}.`;
     else if (top && Math.abs(top.pts) >= 0.5) headline = `Sharp money leans ${name(other(pick, a, b))}, but not enough to flip it.`;
     else headline = `The money is quiet. ${name(pick)} at the market price.`;
@@ -206,10 +209,11 @@ export function buildLenses(ctx: Ctx) {
   function dejavu(a: string, b: string, slot: Slot) {
     const m = base(a, b, slot);
     const rd = restDays(a, slot, 0) - restDays(b, slot, 1);
-    const x = fingerprint(m.pts, F[a], F[b], rd);
-    const z = x.map((v, j) => ((v - KNN.mu[j]) / KNN.sd[j]) * KNN_W[j]);
+    const x = fingerprint(m.ref, F[a], F[b], rd);
+    const W = anchored ? KNN_W : KNN_W.map((w, j) => (j === 0 ? 0 : w));
+    const z = x.map((v, j) => ((v - KNN.mu[j]) / KNN.sd[j]) * W[j]);
     const scored = KNN.rows.map((r) => {
-      const d = Math.sqrt(r.x.reduce((s, v, j) => s + (((v - KNN.mu[j]) / KNN.sd[j]) * KNN_W[j] - z[j]) ** 2, 0));
+      const d = Math.sqrt(r.x.reduce((s, v, j) => s + (((v - KNN.mu[j]) / KNN.sd[j]) * W[j] - z[j]) ** 2, 0));
       return { r, d };
     });
     scored.sort((p, q) => p.d - q.d);
@@ -262,7 +266,7 @@ export function buildLenses(ctx: Ctx) {
     const noisy = na.score >= nb.score ? a : b;
     const gap = Math.abs(na.score - nb.score);
     let headline: string;
-    if (pick !== leader(m.pts, a, b)) headline = `Chaos tax: ${name(noisy)}'s week of headlines flips it to ${name(pick)}.`;
+    if (pick !== leader(m.ref, a, b)) headline = `Chaos tax: ${name(noisy)}'s week of headlines flips it to ${name(pick)}.`;
     else if (gap >= 1.5 && noisy !== pick) headline = `${name(pick)} has the calmer building, and that's enough.`;
     else if (gap >= 1.5) headline = `${name(pick)} is noisy off the field but still the better team.`;
     else headline = `Both locker rooms are quiet. ${name(pick)} on the field.`;
@@ -271,7 +275,7 @@ export function buildLenses(ctx: Ctx) {
 
   function chaos(a: string, b: string, slot: Slot) {
     const m = base(a, b, slot);
-    const fav = m.pts >= 0 ? a : b;
+    const fav = m.ref >= 0 ? a : b;
     const dog = other(fav, a, b);
     const sign = dog === a ? 1 : -1;
     const d = F[dog], f = F[fav];
@@ -292,7 +296,7 @@ export function buildLenses(ctx: Ctx) {
     const shift = sign * factors.slice(1).reduce((s, x) => s + x.pts, 0);
     const total = factors.reduce((s, x) => s + x.pts, 0);
     const pDog = probFromEdge(sign * total);
-    if (pDog >= 0.45 && pDog < 0.5)
+    if (anchored && pDog >= 0.45 && pDog < 0.5)
       factors.push({ label: "Coin-flip rule", detail: `${name(dog)}'s upset chance is ${Math.round(pDog * 100)}%. Chaos takes every coin flip`, pts: sign * (Math.abs(total) + 0.3) });
     const final = factors.reduce((s, x) => s + x.pts, 0);
     const pick = leader(final, a, b);

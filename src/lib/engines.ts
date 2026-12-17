@@ -4,7 +4,7 @@ import { buildLenses, type Note, type Twin } from "./lenses";
 
 import { MODE_IDS, type ModeId } from "./modes";
 export { MODE_IDS, type ModeId };
-export type Factor = { label: string; detail: string; pts: number };
+export type Factor = { label: string; detail: string; pts: number; ref?: number };
 export type Matchup = {
   a: string; b: string; pA: number; edge: number; scoreA: number; scoreB: number; headline: string; factors: Factor[];
   twins?: Twin[]; record?: { aWins: number; n: number }; notes?: Note[];
@@ -92,7 +92,7 @@ function zScores(profiles: Record<string, Profile>, key: keyof Profile) {
   return Object.fromEntries(ids.map((id, i) => [id, (vals[i] - mean) / sd])) as Record<string, number>;
 }
 
-export function buildModel(snap: Snapshot) {
+export function buildModel(snap: Snapshot, anchored = true) {
   const P = buildProfiles(snap);
   const Z = {
     ypc: zScores(P, "ypc"), ypa: zScores(P, "ypa"), front: zScores(P, "frontPerG"), coverage: zScores(P, "coveragePerG"),
@@ -121,7 +121,12 @@ export function buildModel(snap: Snapshot) {
   const moodZ = zOf(Object.fromEntries(sentIds.map((id) => [id, sent!.teams[id].mean])));
   const buzzZ = zOf(Object.fromEntries(sentIds.map((id) => [id, Math.log1p(sent!.teams[id].n)])));
 
-  function baseline(a: string, b: string, slot: Slot): { pts: number; detail: string; label: string } {
+  function baseline(a: string, b: string, slot: Slot): { pts: number; detail: string; label: string; ref: number } {
+    const raw = rawBaseline(a, b, slot);
+    return anchored ? { ...raw, ref: raw.pts } : { ...raw, pts: 0, ref: raw.pts, detail: `Not counted when unanchored. ${raw.detail}` };
+  }
+
+  function rawBaseline(a: string, b: string, slot: Slot): { pts: number; detail: string; label: string } {
     const o = snap.odds[slot.id];
     const spA = o?.spreads[a]?.current;
     if (o && spA != null) {
@@ -178,12 +183,12 @@ export function buildModel(snap: Snapshot) {
       factors.push({ label: "Buzz volume", detail: `${ta.n} vs ${tb.n} comments analyzed`, pts: 1 * (buzzZ[a] - buzzZ[b]) });
     }
     const crowdPts = factors.slice(1).reduce((s, f) => s + f.pts, 0);
-    const marketFav = leader(base.pts, a, b);
+    const marketFav = leader(base.ref, a, b);
     const total = base.pts + crowdPts;
     const pick = leader(total, a, b);
     let headline: string;
     if (pick !== marketFav) headline = `Crowd upset: the fans and the money push ${name(pick)} past the favorite.`;
-    else if (Math.sign(crowdPts) === Math.sign(base.pts) && Math.abs(crowdPts) > 1) headline = `The money and the mob agree: ${name(pick)}.`;
+    else if (Math.sign(crowdPts) === Math.sign(base.ref) && Math.abs(crowdPts) > 1) headline = `The money and the mob agree: ${name(pick)}.`;
     else if (Math.abs(crowdPts) > 1) headline = `${name(pick)} holds on, but the crowd is creeping toward ${name(pick === a ? b : a)}.`;
     else headline = `The crowd shrugs and sticks with ${name(pick)}.`;
     return finish(a, b, factors, projectedTotal(a, b, slot), headline);
@@ -317,7 +322,7 @@ export function buildModel(snap: Snapshot) {
   }
 
   const margin = Object.fromEntries(Object.keys(P).map((id) => [id, P[id].margin]));
-  const { lenses, market } = buildLenses({ snap, margin, finish, projectedTotal });
+  const { lenses, market } = buildLenses({ snap, margin, finish, projectedTotal, anchored });
   const engines: Record<ModeId, (a: string, b: string, s: Slot) => Matchup> = {
     crowd, weather, style,
     luck: lenses.luck as (a: string, b: string, s: Slot) => Matchup,

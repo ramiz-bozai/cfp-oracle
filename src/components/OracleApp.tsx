@@ -31,7 +31,9 @@ export default function OracleApp({ data }: { data: ViewData }) {
   const [openSlot, setOpenSlot] = useState<string | null>(null);
   const [runId, setRunId] = useState(0);
   const [edgeScope, setEdgeScope] = useState<"all" | "mode">("all");
-  const result = data.results[mode];
+  const [free, setFree] = useState(false);
+  const set = free ? data.free : data;
+  const result = set.results[mode];
   const meta = MODES[mode];
   const slotById = useMemo(() => Object.fromEntries(data.slots.map((s) => [s.id, s])), [data.slots]);
 
@@ -39,17 +41,21 @@ export default function OracleApp({ data }: { data: ViewData }) {
     setMode(m);
     setRunId((x) => x + 1);
   };
+  const toggleFree = (v: boolean) => {
+    setFree(v);
+    setRunId((x) => x + 1);
+  };
 
   const topEdges = useMemo(() => {
-    if (edgeScope === "mode") return data.edges.filter((e) => e.mode === mode).slice(0, 6);
+    if (edgeScope === "mode") return set.edges.filter((e) => e.mode === mode).slice(0, 6);
     const perMode: Record<string, number> = {};
-    return data.edges
+    return set.edges
       .filter((e) => {
         perMode[e.mode] = (perMode[e.mode] ?? 0) + 1;
         return perMode[e.mode] <= 2;
       })
       .slice(0, 6);
-  }, [data.edges, edgeScope, mode]);
+  }, [set.edges, edgeScope, mode]);
 
   const champ = data.teams[result.champion];
   const final = result.games.FINAL;
@@ -80,6 +86,21 @@ export default function OracleApp({ data }: { data: ViewData }) {
       </header>
 
       <section className="modes" aria-label="Prediction modes">
+        <div className={`anchor-bar ${free ? "free" : ""}`}>
+          <div className="anchor-toggle" role="tablist" aria-label="Vegas anchor">
+            <button className={free ? "" : "on"} onClick={() => toggleFree(false)} aria-pressed={!free}>
+              Anchored to Vegas
+            </button>
+            <button className={free ? "on" : ""} onClick={() => toggleFree(true)} aria-pressed={free}>
+              Unanchored
+            </button>
+          </div>
+          <p>
+            {free
+              ? "Vegas line removed. Every lens picks on its own signal alone: bolder calls, not backtested, less accurate."
+              : "Each signal lens starts from the betting line and adjusts it. Accurate, but they mostly agree with Vegas."}
+          </p>
+        </div>
         {(["signal", "vibe"] as const).map((grp) => (
           <div key={grp} className={`mode-group ${grp}`}>
             <div className="group-label">
@@ -89,8 +110,9 @@ export default function OracleApp({ data }: { data: ViewData }) {
             <div className="mode-grid">
               {MODE_IDS.filter((m) => MODES[m].group === grp).map((m) => {
                 const mm = MODES[m];
-                const c = data.teams[data.results[m].champion];
+                const c = data.teams[set.results[m].champion];
                 const active = m === mode;
+                const dist = set.distance[m];
                 return (
                   <button key={m} className={`mode ${active ? "active" : ""}`} style={{ ["--accent" as string]: mm.accent }} onClick={() => choose(m)} aria-pressed={active}>
                     <div className="mode-top">
@@ -102,16 +124,25 @@ export default function OracleApp({ data }: { data: ViewData }) {
                     <div className="mode-name">{mm.name}</div>
                     <p className="mode-desc">{mm.desc}</p>
                     {mm.record && (
-                      <div className={`mode-record ${mm.record === "Untested" ? "untested" : ""}`} title={mm.recordNote}>
+                      <div className={`mode-record ${mm.record === "Untested" || free ? "untested" : ""}`} title={free ? "Track records are for the anchored version" : mm.recordNote}>
                         <span>Track record</span>
-                        <b>{mm.record}</b>
+                        <b>{free ? "Not backtested" : mm.record}</b>
                       </div>
                     )}
+                    <div className="vegas-meter" title={`Average gap from market win odds across this bracket: ${Math.round(dist.gap * 100)} pts`}>
+                      <span>Distance from Vegas</span>
+                      <i>
+                        <motion.u initial={false} animate={{ width: `${Math.min(100, (dist.gap / 0.3) * 100)}%` }} transition={{ duration: 0.6 }} />
+                      </i>
+                      <b>
+                        {Math.round(dist.gap * 100)} pts · {dist.flips} flip{dist.flips === 1 ? "" : "s"}
+                      </b>
+                    </div>
                     <div className="mode-pick">
                       <span>Champion</span>
                       <img src={c.logo} alt="" width={22} height={22} />
                       <strong>{c.school}</strong>
-                      <em>{pct(data.results[m].odds[c.id].Champ)}</em>
+                      <em>{pct(set.results[m].odds[c.id].Champ)}</em>
                     </div>
                   </button>
                 );
@@ -127,8 +158,8 @@ export default function OracleApp({ data }: { data: ViewData }) {
             <div className="bracket-mode" style={{ color: meta.accent }}>
               {meta.name}
             </div>
-            <div className="bracket-sub">{meta.method}</div>
-            {meta.recordNote && (
+            <div className="bracket-sub">{free ? meta.freeMethod : meta.method}</div>
+            {!free && meta.recordNote && (
               <div className="bracket-record">
                 <b>{meta.record}</b> {meta.recordNote}
               </div>
@@ -309,7 +340,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
           <div className="panel-title">Where the oracles disagree</div>
           <div className="disagree">
             {MODE_IDS.map((m) => {
-              const r = data.results[m];
+              const r = set.results[m];
               const c = data.teams[r.champion];
               const upsets = Object.values(r.games).filter((g) => data.teams[g.winner].seed > Math.min(data.teams[g.a].seed, data.teams[g.b].seed)).length;
               return (
