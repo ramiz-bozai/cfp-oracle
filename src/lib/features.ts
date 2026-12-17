@@ -24,9 +24,21 @@ export type Features = {
   fumblesRecovered: number;
   sacksPerG: number;
   third: number;
+  marginSd: number;
+  bigPlaysPerG: number;
+  playsPerG: number;
+  fourthAttPerG: number;
+  giveawaysPerG: number;
+  takeawaysPerG: number;
 };
 
 const clamp = (x: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, x));
+
+const sd = (v: number[]) => {
+  if (v.length < 2) return 0;
+  const m = v.reduce((a, b) => a + b, 0) / v.length;
+  return Math.sqrt(v.reduce((a, b) => a + (b - m) ** 2, 0) / (v.length - 1));
+};
 
 export function features(stats: TeamStats, games: GameResult[]): Features {
   const g = (k: string) => stats[k] ?? 0;
@@ -66,5 +78,11 @@ export function features(stats: TeamStats, games: GameResult[]): Features {
     fumblesRecovered: g("general.fumblesRecovered"),
     sacksPerG: g("defensive.sacks") / gp,
     third: g("miscellaneous.thirdDownConvPct"),
+    marginSd: sd(games.map((x) => x.pf - x.pa)),
+    bigPlaysPerG: (g("rushing.rushingBigPlays") + g("receiving.receivingBigPlays")) / gp,
+    playsPerG: plays / gp,
+    fourthAttPerG: g("miscellaneous.fourthDownAttempts") / gp,
+    giveawaysPerG: (g("passing.interceptions") + g("general.fumblesLost")) / gp,
+    takeawaysPerG: (g("defensiveInterceptions.interceptions") + g("general.fumblesRecovered")) / gp,
   };
 }

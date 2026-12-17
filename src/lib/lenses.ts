@@ -1,7 +1,7 @@
 import { SLOTS, TEAMS, type Slot } from "./bracket";
 import type { Snapshot } from "./data";
 import { features, type Features } from "./features";
-import { edgeFromProb, fitMarketRatings, hfa } from "./marketRatings";
+import { edgeFromProb, fitMarketRatings, hfa, probFromEdge } from "./marketRatings";
 import history from "../data/history.json";
 
 export type Factor = { label: string; detail: string; pts: number };
@@ -56,6 +56,16 @@ function shortLabel(label: string) {
     .replace(/^CFP (Quarterfinal|Semifinal) at the /, "CFP $1, ")
     .trim();
 }
+
+const CHAOS_AMP = 1.5;
+const CHAOS = {
+  fourth: { coef: 1.211, mu: 1.638, sd: 0.569 },
+  swing: { coef: 0.873, mu: 19.785, sd: 4.516 },
+  dogPass: { coef: -1.232, mu: 0.446, sd: 0.083 },
+  favPass: { coef: 1.324, mu: 0.434, sd: 0.087 },
+  favTo: { coef: 0.622, mu: 2.599, sd: 0.545 },
+  favPlays: { coef: 0.637, mu: 71.391, sd: 5.921 },
+};
 
 export function buildLenses(ctx: Ctx) {
   const { snap, finish, projectedTotal } = ctx;
@@ -259,5 +269,41 @@ export function buildLenses(ctx: Ctx) {
     return { ...finish(a, b, factors, projectedTotal(a, b, slot), headline), notes };
   }
 
-  return { lenses: { luck, rest, smart, dejavu, distraction }, market };
+  function chaos(a: string, b: string, slot: Slot) {
+    const m = base(a, b, slot);
+    const fav = m.pts >= 0 ? a : b;
+    const dog = other(fav, a, b);
+    const sign = dog === a ? 1 : -1;
+    const d = F[dog], f = F[fav];
+    const items: { label: string; k: keyof typeof CHAOS; v: number; detail: string }[] = [
+      { label: "Fourth-down nerve", k: "fourth", v: d.fourthAttPerG, detail: `${name(dog)} goes for it ${d.fourthAttPerG.toFixed(1)} times a game (FBS bowl-team avg 1.6)` },
+      { label: "Wild swings", k: "swing", v: d.marginSd, detail: `${name(dog)}'s game margins swing ±${Math.round(d.marginSd)} pts (avg ±20)` },
+      { label: "Shorten the game", k: "dogPass", v: d.passRate, detail: `${name(dog)} runs on ${Math.round((1 - d.passRate) * 100)}% of plays (avg 55%), fewer possessions for the favorite` },
+      { label: "Favorite airs it out", k: "favPass", v: f.passRate, detail: `${name(fav)} passes on ${Math.round(f.passRate * 100)}% of plays (avg 43%)` },
+      { label: "Turnover roulette", k: "favTo", v: f.giveawaysPerG + f.takeawaysPerG, detail: `${(f.giveawaysPerG + f.takeawaysPerG).toFixed(1)} turnovers per game in ${name(fav)} games (avg 2.6)` },
+      { label: "Favorite's tempo", k: "favPlays", v: f.playsPerG, detail: `${name(fav)} runs ${Math.round(f.playsPerG)} plays a game (avg 71)` },
+    ];
+    const factors: Factor[] = [m];
+    for (const it of items) {
+      const c = CHAOS[it.k];
+      const z = it.v ? clamp((it.v - c.mu) / c.sd, -2.5, 2.5) : 0;
+      factors.push({ label: it.label, detail: it.detail, pts: sign * CHAOS_AMP * c.coef * z });
+    }
+    const shift = sign * factors.slice(1).reduce((s, x) => s + x.pts, 0);
+    const total = factors.reduce((s, x) => s + x.pts, 0);
+    const pDog = probFromEdge(sign * total);
+    if (pDog >= 0.45 && pDog < 0.5)
+      factors.push({ label: "Coin-flip rule", detail: `${name(dog)}'s upset chance is ${Math.round(pDog * 100)}%. Chaos takes every coin flip`, pts: sign * (Math.abs(total) + 0.3) });
+    const final = factors.reduce((s, x) => s + x.pts, 0);
+    const pick = leader(final, a, b);
+    const top = factors.slice(1, 7).filter((x) => Math.sign(x.pts) === sign).sort((x, y) => Math.abs(y.pts) - Math.abs(x.pts))[0];
+    let headline: string;
+    if (pick === dog) headline = `Chaos pick: ${name(dog)} has the profile that flips games like this${top ? ` (${top.label.toLowerCase()})` : ""}.`;
+    else if (shift >= 2) headline = `${name(dog)} is a live dog, but ${name(fav)} should survive the chaos.`;
+    else if (shift <= -2) headline = `${name(fav)} is built to smother an upset. No chaos here.`;
+    else headline = `Low-variance matchup. ${name(fav)} holds serve.`;
+    return finish(a, b, factors, projectedTotal(a, b, slot), headline);
+  }
+
+  return { lenses: { luck, rest, smart, dejavu, distraction, chaos }, market };
 }

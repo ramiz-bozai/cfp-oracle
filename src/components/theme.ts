@@ -53,6 +53,16 @@ export const MODES: Record<ModeId, ModeMeta> = {
     record: "Untested",
     recordNote: "No historical news archive to backtest against yet",
   },
+  chaos: {
+    name: "Chaos Lens",
+    kicker: "Embrace variance",
+    desc: "Underdogs built to blow up games: fourth-down gamblers, clock-killers and wild swings vs. pass-happy, sloppy favorites.",
+    method: "Line + 1.5× fitted upset profile (dog 4th-down rate, margin swings, run rate; favorite pass rate, turnovers, tempo) + dogs take 45–50% coin flips",
+    accent: "#a3e635",
+    group: "signal",
+    record: "64.1% SU",
+    recordNote: "Out-of-sample on 487 bowl and playoff games: its 114 underdog picks won 51.8%; top-third chaos dogs won 42% vs. 34% expected",
+  },
   crowd: {
     name: "Crowd Sentiment",
     kicker: "Wisdom of the mob",

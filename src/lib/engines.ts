@@ -325,6 +325,7 @@ export function buildModel(snap: Snapshot) {
     smart: lenses.smart as (a: string, b: string, s: Slot) => Matchup,
     dejavu: lenses.dejavu as (a: string, b: string, s: Slot) => Matchup,
     distraction: lenses.distraction as (a: string, b: string, s: Slot) => Matchup,
+    chaos: lenses.chaos as (a: string, b: string, s: Slot) => Matchup,
   };
   return { engines, profiles: P, market };
 }

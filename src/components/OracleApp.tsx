@@ -30,6 +30,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
   const [mode, setMode] = useState<ModeId>("smart");
   const [openSlot, setOpenSlot] = useState<string | null>(null);
   const [runId, setRunId] = useState(0);
+  const [edgeScope, setEdgeScope] = useState<"all" | "mode">("all");
   const result = data.results[mode];
   const meta = MODES[mode];
   const slotById = useMemo(() => Object.fromEntries(data.slots.map((s) => [s.id, s])), [data.slots]);
@@ -38,6 +39,17 @@ export default function OracleApp({ data }: { data: ViewData }) {
     setMode(m);
     setRunId((x) => x + 1);
   };
+
+  const topEdges = useMemo(() => {
+    if (edgeScope === "mode") return data.edges.filter((e) => e.mode === mode).slice(0, 6);
+    const perMode: Record<string, number> = {};
+    return data.edges
+      .filter((e) => {
+        perMode[e.mode] = (perMode[e.mode] ?? 0) + 1;
+        return perMode[e.mode] <= 2;
+      })
+      .slice(0, 6);
+  }, [data.edges, edgeScope, mode]);
 
   const champ = data.teams[result.champion];
   const final = result.games.FINAL;
@@ -180,6 +192,78 @@ export default function OracleApp({ data }: { data: ViewData }) {
           </div>
         </div>
         <p className="hint">Tap any game for the full breakdown.</p>
+      </section>
+
+      <section className="edge-wrap" aria-label="Edge board">
+        <div className="edge-head">
+          <div>
+            <div className="edge-title">Edge board</div>
+            <p>The biggest gaps between the oracles and the betting markets. Tap a card to see why.</p>
+          </div>
+          <div className="edge-filter" role="tablist">
+            <button className={edgeScope === "all" ? "on" : ""} onClick={() => setEdgeScope("all")}>
+              All lenses
+            </button>
+            <button className={edgeScope === "mode" ? "on" : ""} onClick={() => setEdgeScope("mode")} style={{ ["--accent" as string]: meta.accent }}>
+              {meta.name}
+            </button>
+          </div>
+        </div>
+        <div className="edge-grid">
+          {topEdges.map((e, i) => {
+            const t = data.teams[e.team];
+            const o = data.teams[e.opp];
+            const gap = Math.round((e.lensP - e.mktP) * 100);
+            const mm = MODES[e.mode];
+            const tc = vivid(t.color, t.alt);
+            return (
+              <motion.button
+                key={`${edgeScope}-${e.mode}-${e.slotId}`}
+                className="edge"
+                style={{ ["--accent" as string]: mm.accent, ["--team" as string]: tc }}
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.05 * i }}
+                onClick={() => {
+                  choose(e.mode);
+                  setOpenSlot(e.slotId);
+                }}
+              >
+                <div className="edge-top">
+                  <span className="edge-mode">{mm.name}</span>
+                  <span className="edge-round">{slotById[e.slotId].label}</span>
+                </div>
+                <div className="edge-match">
+                  <img src={t.logo} alt="" width={30} height={30} />
+                  <div>
+                    <b>{t.school}</b>
+                    <span>
+                      vs #{o.seed} {o.school}
+                    </span>
+                  </div>
+                  <em>{gap > 0 ? `+${gap}` : gap}</em>
+                </div>
+                <div className="edge-bars">
+                  <div className="eb">
+                    <span>Oracle</span>
+                    <i>
+                      <motion.u initial={{ width: 0 }} animate={{ width: pct(e.lensP) }} transition={{ delay: 0.2 + 0.05 * i, duration: 0.6 }} />
+                    </i>
+                    <b>{pct(e.lensP)}</b>
+                  </div>
+                  <div className="eb mkt">
+                    <span>{e.source === "Kalshi" ? "Kalshi" : "Market"}</span>
+                    <i>
+                      <motion.u initial={{ width: 0 }} animate={{ width: pct(e.mktP) }} transition={{ delay: 0.25 + 0.05 * i, duration: 0.6 }} />
+                    </i>
+                    <b>{pct(e.mktP)}</b>
+                  </div>
+                </div>
+              </motion.button>
+            );
+          })}
+        </div>
+        <p className="hint">Kalshi game prices for first-round games; later rounds use win odds implied by Kalshi and Polymarket title prices.</p>
       </section>
 
       <section className="panels">
