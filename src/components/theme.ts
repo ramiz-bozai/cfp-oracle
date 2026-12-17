@@ -1,6 +1,6 @@
 import type { ModeId } from "@/lib/engines";
 
-export type ModeMeta = { name: string; kicker: string; desc: string; method: string; freeMethod: string; accent: string; group: "signal" | "vibe"; record: string; recordNote: string };
+export type ModeMeta = { name: string; kicker: string; desc: string; method: string; freeMethod: string; accent: string; group: "signal" | "vibe"; record: string; recordNote: string; lab?: boolean };
 
 export const MODES: Record<ModeId, ModeMeta> = {
   smart: {
@@ -68,6 +68,42 @@ export const MODES: Record<ModeId, ModeMeta> = {
     group: "signal",
     record: "64.1% SU",
     recordNote: "Out-of-sample on 487 bowl and playoff games: its 114 underdog picks won 51.8%; top-third chaos dogs won 42% vs. 34% expected",
+  },
+  qb: {
+    name: "QB Experience",
+    kicker: "Trust the veteran",
+    desc: "Career starts for each team's starting quarterback. Seasoned QBs have beaten the spread in the portal era.",
+    method: "Line + 1.2 pts per unit of log career-start gap between the starting QBs",
+    freeMethod: "Pure QB experience: career-start gap between the starters, no line",
+    accent: "#2dd4bf",
+    group: "signal",
+    record: "54.9% ATS",
+    recordNote: "Research Lab, 481 bowl and playoff games held out by season (perm. p = 0.047). Borderline: 4-10 when it overrules Vegas",
+    lab: true,
+  },
+  turmoil: {
+    name: "Coaching Turmoil",
+    kicker: "Who's on the headset",
+    desc: "Head coaches gone or leaving, interims on the sideline, coordinators poached for head jobs before the game.",
+    method: "Line − 1.8 pts per turmoil point (interim/new HC 2, lame-duck HC 1, each poached coordinator 1)",
+    freeMethod: "Pure turmoil: −1.8 pts per turmoil point, no line",
+    accent: "#fb7185",
+    group: "signal",
+    record: "53.6% ATS",
+    recordNote: "Research Lab: 57.5% in its strongest third and 7-4 when it overrules Vegas (perm. p = 0.048)",
+    lab: true,
+  },
+  cold: {
+    name: "Kickoff Weather",
+    kicker: "Out of their element",
+    desc: "How far below its own December normal each team plays. Warm-climate teams fade in cold, windy outdoor games.",
+    method: "Line + 0.25 pts per °F of cold-shock gap (December home normal minus kickoff feels-like; 0 indoors)",
+    freeMethod: "Pure cold shock: 0.25 pts per °F gap, no line",
+    accent: "#a5b4fc",
+    group: "signal",
+    record: "58.8% ATS",
+    recordNote: "Research Lab: in its strongest third (cold outdoor games); 52.2% overall, 19-7 when it overrules Vegas",
+    lab: true,
   },
   crowd: {
     name: "Crowd Sentiment",

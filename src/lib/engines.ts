@@ -331,6 +331,9 @@ export function buildModel(snap: Snapshot, anchored = true) {
     dejavu: lenses.dejavu as (a: string, b: string, s: Slot) => Matchup,
     distraction: lenses.distraction as (a: string, b: string, s: Slot) => Matchup,
     chaos: lenses.chaos as (a: string, b: string, s: Slot) => Matchup,
+    qb: lenses.qb as (a: string, b: string, s: Slot) => Matchup,
+    turmoil: lenses.turmoil as (a: string, b: string, s: Slot) => Matchup,
+    cold: lenses.cold as (a: string, b: string, s: Slot) => Matchup,
   };
   return { engines, profiles: P, market };
 }

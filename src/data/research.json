@@ -1,0 +1,451 @@
+{
+ "asOf": "2026-12-17",
+ "games": 487,
+ "atsN": 481,
+ "breakeven": 0.524,
+ "suVegas": 0.6263,
+ "lenses": [
+  {
+   "slug": "qb-experience",
+   "name": "QB Experience",
+   "mode": "qb",
+   "branch": "research/qb-experience",
+   "verdict": "edge",
+   "ats": 0.5489,
+   "atsN": 481,
+   "top": 0.5188,
+   "permP": 0.0472,
+   "coverage": 0.984,
+   "su": 0.614,
+   "llGain": -0.00133,
+   "flips": 14,
+   "flipWin": 0.2857,
+   "feature": "x = log(1 + home_career_starts) - log(1 + away_career_starts), where career_starts counts prior ESPN gamelog games (gameDate < kickoff) with passingAttempts >= 10 or (passingAttempts + rushingAttempts) >= 15.",
+   "finding": "QB experience clears the harness edge bar at 54.89% ATS (n=481, p=0.0179, perm_p=0.0472), driven almost entirely by the 2020-2025 portal/opt-out era. However, it slightly worsens straight-up log loss (-0.00133), wins only 4 of 14 Vegas-favorite flips, and is weaker in the top tercile (51.88% ATS).",
+   "take": "Favors Indiana over BYU (x=-0.5108, Josh Hoover 44 starts vs Bear Bachmeier 26), Iowa over Tennessee (x=-0.5108, Hank Brown 14 vs George MacIntyre 8), Boise State over Texas (x=-0.3600, Maddux Madsen 42 vs Arch Manning 29), and Miami marginally over Texas Tech (x=+0.0247, Darian Mensah 40 vs Thomas Castellanos 39).",
+   "caveats": "Signal is concentrated in the 2020-2025 portal/opt-out era (59.3% naive ATS vs 48.7% in 2014-2019); top-tercile ATS is weaker (51.88%), straight-up log loss worsens (-0.00133) with 4/14 flips won, CFP sample is small (n=22), perm_p=0.0472 is borderline, and linear/attempt variants returned verdict=none.",
+   "sources": "Public ESPN college football APIs: game summary/boxscore/play-by-play (site.api.espn.com) and athlete career stats/gamelogs (site.web.api.espn.com), cached under research/qb-experience/data/."
+  },
+  {
+   "slug": "coaching-turmoil",
+   "name": "Coaching Turmoil",
+   "mode": "turmoil",
+   "branch": "research/coaching-turmoil",
+   "verdict": "edge",
+   "ats": 0.5364,
+   "atsN": 481,
+   "top": 0.575,
+   "permP": 0.048,
+   "coverage": 1,
+   "su": 0.6324,
+   "llGain": 0.00135,
+   "flips": 11,
+   "flipWin": 0.6364,
+   "feature": "Pre-registered turmoil score T(team, game) using only events with date < game_date: +2.0 for HC_ABSENT (interim or newly hired December HC coaching the bowl), +1.0 for HC_LAME_DUCK (departing HC coaching the bowl) or HC_PROMOTED_INTERIM (in-season interim promoted to permanent HC before the bowl), and +1.0 per OC/DC poached as an external FBS head coach. Signed feature x = T(away) - T(home), so positive x favors the home team.",
+   "finding": "Pre-bowl coaching turmoil yields a statistically significant edge against the closing Vegas spread (53.64% LOSO ATS, 57.50% top-tercile ATS, perm_p = 0.048), with teams facing head-coach or coordinator departures underperforming by 2.84 points ATS on average. The effect is concentrated in the 2020-2025 transfer-portal era (59.8% ATS, +4.54 points), whereas 2014-2019 was near even (49.2% ATS).",
+   "take": "First round: even (x = 0.0) in BYU-Indiana, Tennessee-Iowa, and Texas-Boise State; favors Texas Tech over Miami (x = -1.0, Miami OC Shannon Dawson hired by FAU on Dec 10, 2026). Quarterfinals: also leans against No. 4 Wake Forest (turmoil = 2.0, HC Jake Dickert hired by Michigan on Dec 11; interim HC Justin Kramer) and No. 1 Georgia (turmoil = 1.0, DC Glenn Schumann hired by FSU on Nov 23).",
+   "caveats": "Only 10 historical CFP games had a turmoil differential (6-4 ATS), so statistical power comes mainly from non-CFP bowls; lateral coordinator moves and coordinator firings are not tracked uniformly; the edge is concentrated in the 2020-2025 transfer-portal era (59.8% ATS vs 49.2% in 2014-2019); HC-only ablations sit just above perm_p = 0.05 (0.054).",
+   "sources": "Wikipedia MediaWiki API: 2014-2026 NCAA Division I FBS football season Coaching Changes tables (475 rows, 0 missing dates), 142 coach infoboxes (2014-2020) for poached coordinator identification, and 103 team-season infoboxes (2014-2025) to verify interim vs lame-duck bowl coaches; all cached under research/coaching-turmoil/data/."
+  },
+  {
+   "slug": "kickoff-weather",
+   "name": "Kickoff Weather",
+   "mode": "cold",
+   "branch": "research/kickoff-weather",
+   "verdict": "weak",
+   "ats": 0.5218,
+   "atsN": 481,
+   "top": 0.5875,
+   "permP": 0.055,
+   "coverage": 1,
+   "su": 0.6509,
+   "llGain": 0.00695,
+   "flips": 26,
+   "flipWin": 0.7308,
+   "feature": "Asymmetric cold/wind shock differential: x = shock_away - shock_home (positive favors HOME), where shock_i = 0 for indoor/dome venues and max(0, T_dec_i - T_apparent_kickoff) for outdoor venues, using 2004-2013 home December mean temperature and kickoff Steadman apparent temperature.",
+   "finding": "Warm-climate teams consistently underperform in cold or windy outdoor bowl games (r = +0.0892, perm_p = 0.055; top-tercile ATS 58.75%, p = 0.0162; log-loss gain +0.00695; 19/26 = 73.1% on flips; 59.5% ATS on active neutral-site bowls), while dome and warm games neutralize the edge; full-sample ATS is diluted to 52.18% by 347 dome/warm zero-feature games, yielding a 'weak' verdict.",
+   "take": "R1A (BYU-Indiana): slightly favors BYU (x=+0.44, 31.8F feels-like); R1B (Tennessee-Iowa): slightly favors Iowa (x=-1.66, 37.6F feels-like); R1C (Texas-Boise State): Neutral (x=0.00, mild 55.7F feels-like in Austin); R1D (Miami-Texas Tech): strongly favors Texas Tech (x=-16.19, 64.3F / 56.4F feels-like with 16.2 mph wind vs Miami's 72.6F December normal). Later dome rounds (Peach, Cotton, Fiesta, Sugar, Final) are neutralized (x=0).",
+   "caveats": "347 of 487 bowl games are domes or warm outdoor games (x = 0), diluting full-sample ATS accuracy; historical weather uses NASA POWER MERRA-2 reanalysis (0.5 deg grid) rather than stadium thermometers; 2026-27 first-round games use forecast weather from src/data/seed.json, and Miami's large shock (-16.19 F) occurs at home in 64.3 F air with 16.2 mph wind rather than freezing conditions.",
+   "sources": "ESPN summary & core venue/team APIs; Open-Meteo Geocoding API; NASA POWER MERRA-2 hourly & daily reanalysis (2004-2013 pre-sample December climatology and 2014-2025 kickoff weather; r=0.9908 cross-check vs Open-Meteo ERA5 across 131 teams); src/data/seed.json for 2026-27 forecasts."
+  },
+  {
+   "slug": "schedule-strength",
+   "name": "Schedule Strength",
+   "mode": null,
+   "branch": "research/schedule-strength",
+   "verdict": "none",
+   "ats": 0.5281,
+   "atsN": 481,
+   "top": 0.5375,
+   "permP": 0.4064,
+   "coverage": 0.998,
+   "su": 0.6407,
+   "llGain": 0.00211,
+   "flips": 31,
+   "flipWin": 0.6129,
+   "feature": "x = SOS_home - SOS_away, where SOS_i is the mean ridge-regularized SRS rating (capped +/-28 pt margins, estimated HFA, lambda=0.5, pooled FCS node) of team i's regular-season opponents strictly before kickoff.",
+   "finding": "Schedule strength (SRS-based SOS differential) shows no statistically reliable edge against the closing line (verdict: none, corr=-0.0368, perm_p=0.4064); the empirical slope is slightly negative (backing the tougher schedule directly went 46.5% ATS), so the 52.8% LOSO ATS (p=0.118) comes from fading tougher-schedule teams. Secondary OWP and full SRS variants also return none.",
+   "take": "By tougher 2026 regular-season SOS, the lens favors all four home teams in R1: BYU (+2.71) over Indiana (+1.48, flipping Vegas IU -1.5), Tennessee (+2.92) over Iowa (+0.74), Texas (+8.87, #1 FBS) over Boise State (-3.19, #83 FBS), and Miami (+2.19) over Texas Tech (+1.61).",
+   "caveats": "1/487 games missing (2023 FCS-vs-FCS Celebration Bowl); regular-season games only (prior CFP rounds in the same postseason not added); all FCS opponents pooled into a single node; fixed +/-28 pt margin cap and lambda=0.5 ridge penalty; bowl opt-outs and 2020 COVID reduced non-conference connectivity.",
+   "sources": "ESPN public CFB scoreboard API (seasontype=2, groups=80, weeks 1-18, 2014-2026; 10,692 completed regular-season FBS games cached in research/schedule-strength/data/), src/data/history.json, src/lib/bracket.ts, src/data/seed.json."
+  },
+  {
+   "slug": "body-clock",
+   "name": "Body Clock",
+   "mode": null,
+   "branch": "research/body-clock",
+   "verdict": "none",
+   "ats": 0.5198,
+   "atsN": 481,
+   "top": 0.5563,
+   "permP": 0.4361,
+   "coverage": 1,
+   "su": 0.6407,
+   "llGain": 0.00186,
+   "flips": 21,
+   "flipWin": 0.6667,
+   "feature": "x = strain_away - strain_home, where strain_i = |venue_tz - team_tz| + |body_clock_kickoff_hr - 17.0| (hours; positive x favors home team)",
+   "finding": "Body-clock displacement (time zones crossed plus hours from the 5:00 PM circadian peak) shows no reliable edge against the closing line across 487 bowl/playoff games (r = -0.0354, perm p = 0.4361, ATS 51.98%, verdict none). All four component variants also return none, likely because bowl teams arrive 4-7 days early and West Coast early-Eastern kickoffs occurred only twice in 12 seasons.",
+   "take": "Raw body-clock strain favors BYU over Indiana (+4.0 hrs), Tennessee over Iowa (+2.0 hrs), and Texas over Boise State (+2.0 hrs), with Miami vs Texas Tech even (0.0 hrs); however, given the 'none' backtest verdict, these are descriptive differentials rather than a validated edge over the spread.",
+   "caveats": "Actual bowl arrival dates are unavailable in public feeds; campus-hosted CFP first-round games (short travel windows, introduced 2024) are a tiny fraction of the 2014-2025 bowl sample, and any travel/kickoff penalty is publicly known weeks ahead of closing spreads.",
+   "sources": "src/data/history.json (UTC kickoffs), ESPN summary API gameInfo.venue (486/487 games + Honolulu fallback for 2019 Hawai'i Bowl 401135269), ESPN core team API (137/137 campus locations with city-level split-TZ verification), src/lib/bracket.ts (2026-27 bracket)"
+  },
+  {
+   "slug": "conference-power",
+   "name": "Conference Power",
+   "mode": null,
+   "branch": "research/conference-power",
+   "verdict": "none",
+   "ats": 0.5177,
+   "atsN": 481,
+   "top": 0.4875,
+   "permP": 0.7568,
+   "coverage": 0.918,
+   "su": 0.6263,
+   "llGain": -0.00341,
+   "flips": 4,
+   "flipWin": 0.5,
+   "feature": "Difference in expanding prior-season (2014 to s-1) inter-conference bowl ATS cover rate with Beta(5,5) shrinkage toward 0.50: shrunk_rate(home_conf) - shrunk_rate(away_conf).",
+   "finding": "Neither trailing conference bowl ATS history nor Power-vs-G5 tier mismatch provides a predictive edge beyond the closing spread (verdict: none; r=+0.0144, perm_p=0.7568, ATS 51.77%, logloss_gain=-0.00341). Power-conference teams went 43-44-1 ATS (49.4%) in 88 bowl matchups against Group-of-5 teams, indicating the closing line already prices conference strength efficiently.",
+   "take": "With verdict=none, this lens should not override Vegas; nominally its trailing conference bowl ATS feature favors Indiana over BYU (Big Ten 57.7% vs Big 12 52.6%), Iowa over Tennessee (Big Ten 57.7% vs SEC 51.0%), Texas over Boise State (SEC 51.0% vs Pac-12 40.2%), and Texas Tech over Miami (Big 12 52.6% vs ACC 44.5%).",
+   "caveats": "2014 omitted (no prior bowl seasons in history.json); 2023 Cricket Celebration Bowl (FCS Florida A&M vs Howard) omitted; 2024-2026 Pac-12 is a rebuilt G6 conference inheriting the historical P5 Pac-12 label in ESPN's schema (notably affecting Boise State in 2026).",
+   "sources": "ESPN college football standings API (seasons 2014-2026) and src/data/history.json (487 bowl/playoff games, 2014-2025)."
+  },
+  {
+   "slug": "draft-talent",
+   "name": "NFL Draft Talent",
+   "mode": null,
+   "branch": "research/draft-talent",
+   "verdict": "none",
+   "ats": 0.5094,
+   "atsN": 481,
+   "top": 0.5,
+   "permP": 0.1595,
+   "coverage": 1,
+   "su": 0.6263,
+   "llGain": -0.00057,
+   "flips": 8,
+   "flipWin": 0.5,
+   "feature": "Home minus away sum of ln(265 / pick) over players drafted in the immediately following NFL Draft (season + 1), excluding observable non-OL/LS players absent from the game's ESPN boxscore as an opt-out proxy.",
+   "finding": "Opt-out-adjusted NFL draft talent shows a weak, non-significant positive correlation with bowl ATS residuals (r=+0.0634, perm p=0.1595) and 50.94% ATS accuracy (481 games), yielding verdict 'none'. Adjusting for opt-outs improves on raw draft talent (r=+0.0440), but the closing line already prices both NFL talent and announced opt-outs.",
+   "take": "Favors Indiana over BYU (x=-8.56), narrowly favors Iowa over Tennessee (x=-0.72), strongly favors Texas over Boise State (x=+14.80), and favors Miami over Texas Tech (x=+4.26). Notre Dame (19.71) and Texas (15.58) lead the 12-team field in projected 2027 draft capital.",
+   "caveats": "Uses post-bowl NFL draft order (season + 1) and ESPN boxscore participation as an opt-out proxy (mild lookahead; pre-2023 ESPN boxscores lack defensive tackle categories so defensive opt-outs are only observable in 2023-2025, and OL/LS are unobservable in boxscores). Even with this lookahead bias working in the feature's favor, it yields verdict=none; a strictly zero-lookahead trailing 3-year pipeline collapses to r=+0.0190 (p=0.6756). Current 2026-27 bracket uses Tankathon's top-168 2027 Big Board (0 opt-outs assumed for CFP).",
+   "sources": "nflverse draft_picks.csv (2011-2026 NFL Drafts, PFR-sourced), ESPN CFB game summary boxscores (all 487 games), Tankathon 2027 NFL Draft Big Board (top 168 prospects, Dec 2026)."
+  },
+  {
+   "slug": "defense-travels",
+   "name": "Defense Travels",
+   "mode": null,
+   "branch": "research/defense-travels",
+   "verdict": "none",
+   "ats": 0.5073,
+   "atsN": 481,
+   "top": 0.5625,
+   "permP": 0.2354,
+   "coverage": 1,
+   "su": 0.6386,
+   "llGain": 0.00092,
+   "flips": 22,
+   "flipWin": 0.6364,
+   "feature": "x = Identity_home - Identity_away, where Identity = D - O, D = 0.50*z_s(-papg) + 0.25*z_s(takeawaysPerG) + 0.25*z_s(sacksPerG), and O = z_s(ppg), with within-season z-scores across unique bowl teams.",
+   "finding": "Pre-registered Defense Travels identity (verdict: none) correlates weakly in the hypothesized direction with bowl ATS residuals (r = +0.0548, perm_p = 0.2354, 50.73% ATS over 481 games), with a modest tail effect in the top tercile of mismatches (56.25% ATS, p = 0.0664) and 14/22 (63.64%) on Vegas flips. A secondary pure-scoring identity diagnostic without turnover/sack havoc reached verdict 'weak' (perm_p = 0.0632, 57.50% top-tercile ATS), suggesting regular-season takeaway variance diluted the structural low-scoring defensive signal.",
+   "take": "First-round leans: Indiana over BYU (x = -0.975), Tennessee slightly over Iowa (x = +0.375, the two most defense-first teams in the 12-team field), Texas strongly over Boise State (x = +2.885), and underdog Texas Tech over Miami (x = -1.239).",
+   "caveats": "Unadjusted for strength of schedule; ESPN omits opponent yards allowed for 6 of 12 historical seasons (49.7% coverage, leaving opp YPP as a secondary diagnostic only); history.json reports fumblesRecovered = 0 in 2014-2018 (mitigated by within-season z-scoring); bowl opt-outs are unobserved in regular-season stats.",
+   "sources": "src/data/history.json (487 games, 2014-2025 regular-season pre-bowl stats), src/data/seed.json (2026-27 bracket teams), and ESPN Site API team opponent stats + 487 bowl boxscores cached in research/defense-travels/data/."
+  },
+  {
+   "slug": "elevation",
+   "name": "Altitude",
+   "mode": null,
+   "branch": "research/elevation",
+   "verdict": "none",
+   "ats": 0.5052,
+   "atsN": 481,
+   "top": 0.5312,
+   "permP": 0.5264,
+   "coverage": 1,
+   "su": 0.6242,
+   "llGain": -0.00239,
+   "flips": 1,
+   "flipWin": 0,
+   "feature": "x = max(0, V - C_away) - max(0, V - C_home) in feet (differential upward campus-to-venue elevation shock; positive favors home)",
+   "finding": "Differential upward campus-to-venue altitude shock shows no measurable edge against the Vegas closing line across 487 bowl and playoff games (r = +0.0286, perm_p = 0.5264, ATS 50.52%, logloss gain -0.00239). All four sensitivity variants also return none (or insufficient-data on the 55-game >=2,000 ft subset), reflecting sparse high-altitude bowl exposure and efficient closing spreads.",
+   "take": "Strongly favors BYU over Indiana (+3,779.5 ft climb to Provo, 4,551 ft), slightly favors Tennessee over Iowa (+236.2 ft, negligible), and is even (0 ft) for Texas vs Boise State (Austin, 489 ft) and Miami vs Texas Tech (Miami Gardens, 7 ft).",
+   "caveats": "Uses city-centroid rather than exact stadium elevations (typically within 50 ft; Utah differs by ~388 ft), only 11.3% of historical bowl games are at >=2,000 ft (2.3% above 4,000 ft), and historical neutral-site bowls have multi-day early arrivals unlike December on-campus CFP first-round games.",
+   "sources": "ESPN Summary API (game venues, 486/487 + Aloha Stadium fallback for 2019 Hawai'i Bowl), ESPN Core Teams API (137 home venues), Open-Meteo Geocoding API (148/149 city elevations), USGS 3DEP EPQS (New Orleans fallback)"
+  },
+  {
+   "slug": "coach-pedigree",
+   "name": "Coach Pedigree",
+   "mode": null,
+   "branch": "research/coach-pedigree",
+   "verdict": "none",
+   "ats": 0.4927,
+   "atsN": 481,
+   "top": 0.4562,
+   "permP": 0.4176,
+   "coverage": 0.99,
+   "su": 0.6263,
+   "llGain": -0.00331,
+   "flips": 4,
+   "flipWin": 0.5,
+   "feature": "Difference in Empirical Bayes (Beta(3,3) prior centered at 0.500) career FBS bowl/CFP win rate strictly before kickoff: x = (W_home + 0.5*T_home + 3)/(N_home + 6) - (W_away + 0.5*T_away + 3)/(N_away + 6).",
+   "finding": "Career head coach bowl/postseason win rate does not beat the Vegas closing line (verdict: none; 49.27% ATS across 481 picks, permutation p=0.4176, log-loss gain -0.00331). Famous coaches' postseason resumes appear already priced into closing spreads, whereas a secondary diagnostic finds modest signal in avoiding interim head coaches (r=+0.1021, p=0.0245, verdict: weak).",
+   "take": "Favors BYU over Indiana (+0.0429, Kalani Sitake 6-2 vs Curt Cignetti 3-1), Iowa over Tennessee (-0.0714, Kirk Ferentz 11-11 vs Josh Heupel 3-5), Texas over Boise State (+0.1667, Steve Sarkisian 5-5 vs Spencer Danielson 0-3), and Even in Miami vs Texas Tech (0.0000, Mario Cristobal 6-6 vs Joey McGuire 2-2). Note Wake Forest has interim HC Justin Kramer (0-0) in the quarterfinals.",
+   "caveats": "5 of 487 games in history.json are cancelled 0-0 COVID bowls (left blank); Wikipedia CFB Yearly Record tables exclude lower-division playoffs and use strict pre-game chronological ordering. Secondary diagnostic shows interim coach status (avoiding interims) has weak ATS signal (r=+0.1021, p=0.0245) even though career bowl winning record does not.",
+   "sources": "Wikipedia bowl game articles (2014-2025, 535 cached pages), Wikipedia coach CFB Yearly Record tables (292 cached pages), and ESPN 2026 team coaches API for current bracket verification."
+  },
+  {
+   "slug": "travel-distance",
+   "name": "Travel Distance",
+   "mode": null,
+   "branch": "research/travel-distance",
+   "verdict": "none",
+   "ats": 0.4844,
+   "atsN": 481,
+   "top": 0.4375,
+   "permP": 0.5134,
+   "coverage": 1,
+   "su": 0.6263,
+   "llGain": -0.00256,
+   "flips": 10,
+   "flipWin": 0.5,
+   "feature": "x = away_miles - home_miles, where miles are Haversine great-circle statute miles (R = 3958.7613 mi) from each team's campus/home-venue city to the bowl/playoff game venue city (positive x favors home).",
+   "finding": "Travel distance shows no measurable edge against the Vegas closing line across 487 bowl and playoff games (r = 0.0299, permutation p = 0.5134, 48.44% ATS on 481 non-push games, log-loss gain -0.00256). Closing spreads already reflect proximity (r = 0.1176 vs -spreadClose), leaving no exploitable residual.",
+   "take": "All four 2026-27 first-round CFP games are campus-site matchups, so raw travel differential favors every home host: BYU over Indiana (+1,333.1 mi), Tennessee over Iowa (+568.7 mi), Texas over Boise State (+1,367.6 mi), and Miami over Texas Tech (+1,380.4 mi). Because the historical verdict is 'none', these travel gaps should not be used to shade against the closing line.",
+   "caveats": "City-level geocoding approximates campus-to-stadium distance within a few miles (Miami's Coral Gables campus is ~16.6 mi from Hard Rock Stadium). One ESPN game record (2019 Hawai'i Bowl, id 401135269) lacked venue address and was filled as Honolulu, HI. Bowl teams typically arrive 4-7 days early, which likely neutralizes acute travel fatigue; closing lines already correlate with travel differential (r=0.1176). Only 23 of 487 historical games are non-neutral campus sites.",
+   "sources": "ESPN Summary API (gameInfo.venue for 487 games), ESPN Core Teams API (home venue address for 137 teams), Open-Meteo Geocoding API with OpenStreetMap Nominatim fallback for exact city matches, and src/lib/bracket.ts coordinates for the 2026-27 CFP bracket."
+  },
+  {
+   "slug": "motivation-gap",
+   "name": "Motivation Gap",
+   "mode": null,
+   "branch": "research/motivation-gap",
+   "verdict": "none",
+   "ats": 0.4719,
+   "atsN": 481,
+   "top": 0.4938,
+   "permP": 0.6548,
+   "coverage": 1,
+   "su": 0.6222,
+   "llGain": -0.00204,
+   "flips": 2,
+   "flipWin": 0,
+   "feature": "x = motivation(home) - motivation(away), where motivation = exp_delta + bowl_hunger - consolation_penalty; exp_delta = (AP_prebowl_score - AP_preseason_score)/25, bowl_hunger = (5 - prior_5yr_bowls)/5, consolation_penalty = AP_preseason_score/25 for non-CFP bowls (0 for CFP).",
+   "finding": "Motivation gap shows no measurable predictive edge beyond the Vegas closing line across 487 bowl and CFP games (2014-2025): correlation with ATS residual is -0.0206 (perm_p = 0.6548), LOSO ATS accuracy is 47.19%, and log-loss worsens by 0.00204. All sub-component ablations also return verdict = none.",
+   "take": "For the 2026-27 CFP first round, the lens favors Indiana over BYU (x = -0.16), Tennessee over Iowa (x = +0.08), Boise State over Texas (x = -0.20), and Miami over Texas Tech (x = +0.32), though with verdict = none these leanings are not backed by historical ATS signal.",
+   "caveats": "Uses AP Top 25 ranks (unranked = 0) rather than full receiving-votes or opt-out/transfer-portal counts; benchmarked against closing lines rather than opening lines; all 12 teams in the 2026-27 bracket are CFP participants so consolation_penalty = 0 for current-season matchups.",
+   "sources": "ESPN public college football rankings API (preseason and final pre-bowl AP Top 25, 2014-2026) and ESPN postseason scoreboard API (completed FBS bowls, 2009-2025) unioned with src/data/history.json."
+  },
+  {
+   "slug": "special-teams",
+   "name": "Special Teams",
+   "mode": null,
+   "branch": "research/special-teams",
+   "verdict": "none",
+   "ats": 0.4678,
+   "atsN": 481,
+   "top": 0.3812,
+   "permP": 0.8988,
+   "coverage": 1,
+   "su": 0.6263,
+   "llGain": 0.00124,
+   "flips": 20,
+   "flipWin": 0.5,
+   "feature": "Equal-weighted 3-pillar Special Teams differential (home - away): 1/3 Bayesian-shrunk FG% ((FGM + 5*0.75)/(FGA + 5), scale 0.08), 1/3 net punting avg (scale 2.65), and 1/3 return game (half shrunk KR avg, scale 2.50; half shrunk PR avg, scale 3.00). Positive x favors home.",
+   "finding": "Regular-season special teams efficiency shows no measurable edge over the closing Vegas line across 487 bowl and playoff games (r = +0.0063, perm p = 0.8988, 46.78% ATS, verdict none). Neither individual pillars (FG%, net/gross punting, returns) nor close-spread subsets (|spread| <= 7 or <= 3.5) yield signal.",
+   "take": "Favors BYU over Indiana (+1.224, large edge), Tennessee over Iowa (+0.161, slight edge), Boise State over Texas (-0.142, slight edge), and Texas Tech over Miami (-0.398, moderate edge); however, given the historical 'none' verdict, these differentials do not represent a verified edge over the closing line.",
+   "caveats": "In ESPN's 2014 and 2026 types/2 feeds, netAvgPuntYards equals grossAvgPuntYards because punt return yards allowed are not populated (offset cancels in home-minus-away; 2015-2025 subset also yields verdict none). ESPN lacks distance-adjusted FG% and consistent puntsInside20/touchbackPct across all 12 seasons. One game of 487 (2024 Salute to Veterans Bowl, id=401677077) was tagged type=2 by ESPN (13 vs 12 GP).",
+   "sources": "ESPN Core College Football API regular-season (types/2) team statistics (kicking, punting, returning) for all 934 historical team-seasons (2014-2025) and all 12 2026-27 CFP bracket teams, cached in research/special-teams/data/espn_stats.json."
+  },
+  {
+   "slug": "poll-vs-line",
+   "name": "Poll vs. Line",
+   "mode": null,
+   "branch": "research/poll-vs-line",
+   "verdict": "none",
+   "ats": 0.4678,
+   "atsN": 481,
+   "top": 0.4625,
+   "permP": 0.2907,
+   "coverage": 0.612,
+   "su": 0.6222,
+   "llGain": -0.00146,
+   "flips": 2,
+   "flipWin": 0,
+   "feature": "x = (-spreadClose - hfa) - 18.0 * (s_home - s_away), where s(i) = 0.5 * (AP_points_i / max_AP_points + max(0, (26 - cfp_rank_i)/25)) and hfa = 2.5 if not neutral else 0; blank when neither team is ranked or receiving votes. Positive x favors the home team.",
+   "finding": "Poll-vs-line discrepancy shows no measurable edge against the closing spread (verdict: none, 46.78% ATS across n=481, top-tercile 46.25%, permutation p=0.2907, log-loss gain -0.00146). The closing line already absorbs public poll bias before kickoff.",
+   "take": "On the 2026-27 first-round campus games, the lens leans Indiana over BYU (x = -3.72), Iowa over Tennessee (x = -1.23), Texas over Boise State (x = +2.83), and Miami over Texas Tech (x = +4.06), though given the 'none' backtest verdict these are descriptive poll-vs-line gaps rather than actionable edges.",
+   "caveats": "Closing spreads only (spreadOpen is null in history.json); harness.py imputes missing x to the training mean (direct sign accuracy on the 296 covered non-push games is 47.64%, confirming the null result); 2020 AP poll is from Dec 13 (pre-conference-championships) while 2020 CFP is from Dec 20 (Selection Sunday), both strictly pre-bowl.",
+   "sources": "ESPN College Football Rankings API (final pre-bowl regular-season AP Top 25 + Receiving Votes and CFP Top 25, 2014-2026), cached in research/poll-vs-line/data/; spreads from src/data/history.json and src/data/seed.json."
+  },
+  {
+   "slug": "recruiting-talent",
+   "name": "Recruiting Talent",
+   "mode": null,
+   "branch": "research/recruiting-talent",
+   "verdict": "none",
+   "ats": 0.4595,
+   "atsN": 481,
+   "top": 0.4437,
+   "permP": 0.5514,
+   "coverage": 1,
+   "su": 0.6304,
+   "llGain": -0.00032,
+   "flips": 18,
+   "flipWin": 0.5556,
+   "feature": "home_pts4 - away_pts4, where pts4 is the mean 247Sports Composite Team Recruiting Ranking points over the 4 active recruiting classes [S-3, S-2, S-1, S] (requiring >=3 of 4 classes); positive favors home.",
+   "finding": "Four-year 247Sports Composite recruiting talent predicts game margins (r = +0.166) but is already priced into the Vegas closing line (r = +0.357), leaving no measurable ATS edge across 487 bowl and playoff games (r = +0.027, perm_p = 0.5514, 45.95% ATS). All sensitivity variants (blue-chip ratio, average recruit rating, class rank, strict 4-of-4 classes) also return verdict 'none'.",
+   "take": "Favors all four campus hosts in the 2026-27 CFP first round: Texas over Boise State (+110.82 pts), Tennessee over Iowa (+64.08 pts), Miami over Texas Tech (+52.27 pts), and BYU over Indiana (+12.88 pts).",
+   "caveats": "High-school recruiting class points omit transfer-portal additions/attrition (notably understating portal-built rosters like Indiana and Texas Tech in 2026-27) and do not adjust for NFL Draft bowl opt-outs in non-CFP bowls.",
+   "sources": "247Sports Composite Team Recruiting Rankings (high-school classes 2011-2026), cached in research/recruiting-talent/data/247_composite_{year}.json"
+  }
+ ],
+ "inputs": {
+  "qb": {
+   "61": {
+    "qb": "Gunner Stockton",
+    "starts": 31
+   },
+   "254": {
+    "qb": "Devon Dampier",
+    "starts": 39
+   },
+   "87": {
+    "qb": "CJ Carr",
+    "starts": 23
+   },
+   "154": {
+    "qb": "Gio Lopez",
+    "starts": 37
+   },
+   "251": {
+    "qb": "Arch Manning",
+    "starts": 29
+   },
+   "2633": {
+    "qb": "George MacIntyre",
+    "starts": 8
+   },
+   "2390": {
+    "qb": "Darian Mensah",
+    "starts": 40
+   },
+   "252": {
+    "qb": "Bear Bachmeier",
+    "starts": 26
+   },
+   "84": {
+    "qb": "Josh Hoover",
+    "starts": 44
+   },
+   "2641": {
+    "qb": "Thomas Castellanos",
+    "starts": 39
+   },
+   "2294": {
+    "qb": "Hank Brown",
+    "starts": 14
+   },
+   "68": {
+    "qb": "Maddux Madsen",
+    "starts": 42
+   }
+  },
+  "turmoil": {
+   "61": {
+    "score": 1.0,
+    "events": [
+     "Coordinator Glenn Schumann (Georgia defensive coordinator) hired as HC by Florida State (2026-11-23)"
+    ]
+   },
+   "254": {
+    "score": 0.0,
+    "events": []
+   },
+   "87": {
+    "score": 0.0,
+    "events": []
+   },
+   "154": {
+    "score": 2.0,
+    "events": [
+     "HC Jake Dickert (Hired by Michigan, 2026-12-11) -> Justin Kramer (interim, bowl)"
+    ]
+   },
+   "251": {
+    "score": 0.0,
+    "events": []
+   },
+   "2633": {
+    "score": 0.0,
+    "events": []
+   },
+   "2390": {
+    "score": 1.0,
+    "events": [
+     "Coordinator Shannon Dawson (Miami (FL) offensive coordinator) hired as HC by Florida Atlantic (2026-12-10)"
+    ]
+   },
+   "252": {
+    "score": 0.0,
+    "events": []
+   },
+   "84": {
+    "score": 0.0,
+    "events": []
+   },
+   "2641": {
+    "score": 0.0,
+    "events": []
+   },
+   "2294": {
+    "score": 0.0,
+    "events": []
+   },
+   "68": {
+    "score": 0.0,
+    "events": []
+   }
+  },
+  "cold": {
+   "61": 44.2,
+   "254": 23.2,
+   "87": 28.3,
+   "154": 40.2,
+   "251": 49.9,
+   "2633": 39.3,
+   "2390": 72.6,
+   "252": 24.4,
+   "84": 32.2,
+   "2641": 39.8,
+   "2294": 25.2,
+   "68": 28.7
+  }
+ },
+ "slopes": {
+  "qb": 1.184,
+  "turmoil": 1.765,
+  "cold": 0.246
+ }
+}

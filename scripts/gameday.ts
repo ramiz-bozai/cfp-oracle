@@ -36,7 +36,7 @@ function recap(slot: Slot, fin: Final, lock: SlotLock | undefined, ledger: Ledge
   if (!lock) return `${name(fin.winner)} beat ${name(loser)} ${ws}–${ls} in the ${slot.label}. No picks were locked before kickoff.`;
   const mkt = fin.winner === lock.a ? lock.market.pA : 1 - lock.market.pA;
   const upset = mkt < 0.5;
-  const callers = (set: "anchored" | "free") => MODE_IDS.filter((m) => lock[set][m].winner === fin.winner).map((m) => MODES[m].name);
+  const callers = (set: "anchored" | "free") => MODE_IDS.filter((m) => lock[set][m]?.winner === fin.winner).map((m) => MODES[m].name);
   const anchored = callers("anchored");
   const freeOnly = callers("free").filter((n) => !anchored.includes(n));
   let text = `${name(fin.winner)} ${upset ? "upset" : "beat"} ${name(loser)} ${ws}–${ls} in the ${slot.label}. The market had ${name(fin.winner)} at ${pct(mkt)}.`;

@@ -31,6 +31,7 @@ export function grade(ledger: Ledger, set: "anchored" | "free"): Standing[] {
     const upset = pOf(lock, lock.market.pA, fin.winner) < 0.5;
     for (const row of rows) {
       const pick = row.id === "market" ? { pA: lock.market.pA, winner: lock.market.pA >= 0.5 ? lock.a : lock.b } : lock[set][row.id];
+      if (!pick) continue;
       const p = pOf(lock, pick.pA, fin.winner);
       const hit = pick.winner === fin.winner;
       if (hit) row.w++;
