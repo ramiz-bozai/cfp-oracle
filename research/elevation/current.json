@@ -1,0 +1,220 @@
+{
+  "lens": "elevation",
+  "specification": "x = max(0, V - C_away) - max(0, V - C_home) in feet (positive favors home)",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "city": "Athens, GA",
+      "campusElevFt": 748.0,
+      "bracketElevFt": 650
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "city": "Salt Lake City, UT",
+      "campusElevFt": 4261.8,
+      "bracketElevFt": 4650
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "city": "Notre Dame, IN",
+      "campusElevFt": 692.3,
+      "bracketElevFt": 720
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "city": "Winston-Salem, NC",
+      "campusElevFt": 961.3,
+      "bracketElevFt": 970
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "city": "Austin, TX",
+      "campusElevFt": 488.8,
+      "bracketElevFt": 500
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "city": "Knoxville, TN",
+      "campusElevFt": 905.5,
+      "bracketElevFt": 890
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "city": "Miami Gardens, FL",
+      "campusElevFt": 6.6,
+      "bracketElevFt": 10
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "city": "Provo, UT",
+      "campusElevFt": 4550.5,
+      "bracketElevFt": 4550
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "city": "Bloomington, IN",
+      "campusElevFt": 771.0,
+      "bracketElevFt": 770
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "city": "Lubbock, TX",
+      "campusElevFt": 3202.1,
+      "bracketElevFt": 3250
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "city": "Iowa City, IA",
+      "campusElevFt": 669.3,
+      "bracketElevFt": 690
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "city": "Boise, ID",
+      "campusElevFt": 2700.1,
+      "bracketElevFt": 2730
+    }
+  },
+  "firstRound": [
+    {
+      "slotId": "R1A",
+      "espnId": "401874295",
+      "matchup": "BYU vs Indiana",
+      "venue": "LaVell Edwards Stadium",
+      "venueCity": "Provo, UT",
+      "venueElevFt": 4550.5,
+      "home": {
+        "id": "252",
+        "name": "BYU",
+        "abbr": "BYU",
+        "campusElevFt": 4550.5,
+        "upwardShockFt": 0.0
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana",
+        "abbr": "IU",
+        "campusElevFt": 771.0,
+        "upwardShockFt": 3779.5
+      },
+      "x": 3779.5,
+      "favors": "BYU",
+      "favorsId": "252",
+      "note": "Away climbs +3780 ft vs home +0 ft"
+    },
+    {
+      "slotId": "R1B",
+      "espnId": "401874296",
+      "matchup": "Tennessee vs Iowa",
+      "venue": "Neyland Stadium",
+      "venueCity": "Knoxville, TN",
+      "venueElevFt": 905.5,
+      "home": {
+        "id": "2633",
+        "name": "Tennessee",
+        "abbr": "TENN",
+        "campusElevFt": 905.5,
+        "upwardShockFt": 0.0
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa",
+        "abbr": "IOWA",
+        "campusElevFt": 669.3,
+        "upwardShockFt": 236.2
+      },
+      "x": 236.2,
+      "favors": "Tennessee",
+      "favorsId": "2633",
+      "note": "Away climbs +236 ft vs home +0 ft"
+    },
+    {
+      "slotId": "R1C",
+      "espnId": "401874297",
+      "matchup": "Texas vs Boise State",
+      "venue": "DKR\u2013Texas Memorial Stadium",
+      "venueCity": "Austin, TX",
+      "venueElevFt": 488.8,
+      "home": {
+        "id": "251",
+        "name": "Texas",
+        "abbr": "TEX",
+        "campusElevFt": 488.8,
+        "upwardShockFt": 0.0
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State",
+        "abbr": "BSU",
+        "campusElevFt": 2700.1,
+        "upwardShockFt": 0.0
+      },
+      "x": 0.0,
+      "favors": "Even",
+      "favorsId": null,
+      "note": "Neither team climbs above its campus elevation (low-altitude venue)"
+    },
+    {
+      "slotId": "R1D",
+      "espnId": "401874298",
+      "matchup": "Miami vs Texas Tech",
+      "venue": "Hard Rock Stadium",
+      "venueCity": "Miami Gardens, FL",
+      "venueElevFt": 6.6,
+      "home": {
+        "id": "2390",
+        "name": "Miami",
+        "abbr": "MIA",
+        "campusElevFt": 6.6,
+        "upwardShockFt": 0.0
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech",
+        "abbr": "TTU",
+        "campusElevFt": 3202.1,
+        "upwardShockFt": 0.0
+      },
+      "x": 0.0,
+      "favors": "Even",
+      "favorsId": null,
+      "note": "Neither team climbs above its campus elevation (low-altitude venue)"
+    }
+  ]
+}
