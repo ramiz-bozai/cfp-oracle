@@ -1,0 +1,2056 @@
+{
+  "103": {
+    "id": "103",
+    "location": "Boston College",
+    "name": "Eagles",
+    "abbreviation": "BC",
+    "venueId": "3615",
+    "venueName": "Alumni Stadium (Chestnut Hill, MA)",
+    "address": {
+      "city": "Chestnut Hill",
+      "state": "MA",
+      "zipCode": "02467",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "12": {
+    "id": "12",
+    "location": "Arizona",
+    "name": "Wildcats",
+    "abbreviation": "ARIZ",
+    "venueId": "3619",
+    "venueName": "Casino Del Sol Stadium",
+    "address": {
+      "city": "Tucson",
+      "state": "AZ",
+      "zipCode": "85719",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "120": {
+    "id": "120",
+    "location": "Maryland",
+    "name": "Terrapins",
+    "abbreviation": "MD",
+    "venueId": "3665",
+    "venueName": "SECU Stadium",
+    "address": {
+      "city": "College Park",
+      "state": "MD",
+      "zipCode": "20742",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "127": {
+    "id": "127",
+    "location": "Michigan State",
+    "name": "Spartans",
+    "abbreviation": "MSU",
+    "venueId": "3936",
+    "venueName": "Spartan Stadium",
+    "address": {
+      "city": "East Lansing",
+      "state": "MI",
+      "zipCode": "48824",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "130": {
+    "id": "130",
+    "location": "Michigan",
+    "name": "Wolverines",
+    "abbreviation": "MICH",
+    "venueId": "3558",
+    "venueName": "Michigan Stadium",
+    "address": {
+      "city": "Ann Arbor",
+      "state": "MI",
+      "zipCode": "48104",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "135": {
+    "id": "135",
+    "location": "Minnesota",
+    "name": "Golden Gophers",
+    "abbreviation": "MINN",
+    "venueId": "3953",
+    "venueName": "Huntington Bank Stadium",
+    "address": {
+      "city": "Minneapolis",
+      "state": "MN",
+      "zipCode": "55455",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "142": {
+    "id": "142",
+    "location": "Missouri",
+    "name": "Tigers",
+    "abbreviation": "MIZ",
+    "venueId": "3838",
+    "venueName": "Memorial Stadium",
+    "address": {
+      "city": "Columbia",
+      "state": "MO",
+      "zipCode": "65203",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "145": {
+    "id": "145",
+    "location": "Ole Miss",
+    "name": "Rebels",
+    "abbreviation": "MISS",
+    "venueId": "3974",
+    "venueName": "Vaught-Hemingway Stadium",
+    "address": {
+      "city": "Oxford",
+      "state": "MS",
+      "zipCode": "38655",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "150": {
+    "id": "150",
+    "location": "Duke",
+    "name": "Blue Devils",
+    "abbreviation": "DUKE",
+    "venueId": "3982",
+    "venueName": "Wallace Wade Stadium",
+    "address": {
+      "city": "Durham",
+      "state": "NC",
+      "zipCode": "27708",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "151": {
+    "id": "151",
+    "location": "East Carolina",
+    "name": "Pirates",
+    "abbreviation": "ECU",
+    "venueId": "3699",
+    "venueName": "Dowdy-Ficklen Stadium",
+    "address": {
+      "city": "Greenville",
+      "state": "NC",
+      "zipCode": "37604",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "152": {
+    "id": "152",
+    "location": "NC State",
+    "name": "Wolfpack",
+    "abbreviation": "NCSU",
+    "venueId": "3670",
+    "venueName": "Carter-Finley Stadium",
+    "address": {
+      "city": "Raleigh",
+      "state": "NC",
+      "zipCode": "27607",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "153": {
+    "id": "153",
+    "location": "North Carolina",
+    "name": "Tar Heels",
+    "abbreviation": "UNC",
+    "venueId": "3787",
+    "venueName": "Kenan Stadium",
+    "address": {
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zipCode": "27514",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "154": {
+    "id": "154",
+    "location": "Wake Forest",
+    "name": "Demon Deacons",
+    "abbreviation": "WAKE",
+    "venueId": "3630",
+    "venueName": "Allegacy Federal Credit Union Stadium",
+    "address": {
+      "city": "Winston-Salem",
+      "state": "NC",
+      "zipCode": "27105",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "158": {
+    "id": "158",
+    "location": "Nebraska",
+    "name": "Cornhuskers",
+    "abbreviation": "NEB",
+    "venueId": "3834",
+    "venueName": "Memorial Stadium (Lincoln, NE)",
+    "address": {
+      "city": "Lincoln",
+      "state": "NE",
+      "zipCode": "68508",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "164": {
+    "id": "164",
+    "location": "Rutgers",
+    "name": "Scarlet Knights",
+    "abbreviation": "RUTG",
+    "venueId": "3754",
+    "venueName": "HighPoint.com Stadium",
+    "address": {
+      "city": "Piscataway",
+      "state": "NJ",
+      "zipCode": "08854",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "166": {
+    "id": "166",
+    "location": "New Mexico State",
+    "name": "Aggies",
+    "abbreviation": "NMSU",
+    "venueId": "3601",
+    "venueName": "Aggie Memorial Stadium",
+    "address": {
+      "city": "Las Cruces",
+      "state": "NM",
+      "zipCode": "88003",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "167": {
+    "id": "167",
+    "location": "New Mexico",
+    "name": "Lobos",
+    "abbreviation": "UNM",
+    "venueId": "3971",
+    "venueName": "University Stadium (NM)",
+    "address": {
+      "city": "Albuquerque",
+      "state": "NM",
+      "zipCode": "87106",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "183": {
+    "id": "183",
+    "location": "Syracuse",
+    "name": "Orange",
+    "abbreviation": "SYR",
+    "venueId": "1964",
+    "venueName": "JMA Wireless Dome",
+    "address": {
+      "city": "Syracuse",
+      "state": "NY",
+      "zipCode": "13244",
+      "country": "USA"
+    },
+    "indoor": true
+  },
+  "189": {
+    "id": "189",
+    "location": "Bowling Green",
+    "name": "Falcons",
+    "abbreviation": "BGSU",
+    "venueId": "3700",
+    "venueName": "Doyt L. Perry Stadium",
+    "address": {
+      "city": "Bowling Green",
+      "state": "OH",
+      "zipCode": "43403",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "193": {
+    "id": "193",
+    "location": "Miami (OH)",
+    "name": "RedHawks",
+    "abbreviation": "M-OH",
+    "venueId": "3996",
+    "venueName": "Yager Stadium",
+    "address": {
+      "city": "Oxford",
+      "state": "OH",
+      "zipCode": "45056",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "194": {
+    "id": "194",
+    "location": "Ohio State",
+    "name": "Buckeyes",
+    "abbreviation": "OSU",
+    "venueId": "3861",
+    "venueName": "Ohio Stadium",
+    "address": {
+      "city": "Columbus",
+      "state": "OH",
+      "zipCode": "43210",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "195": {
+    "id": "195",
+    "location": "Ohio",
+    "name": "Bobcats",
+    "abbreviation": "OHIO",
+    "venueId": "3876",
+    "venueName": "Peden Stadium",
+    "address": {
+      "city": "Athens",
+      "state": "OH",
+      "zipCode": "45701",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "197": {
+    "id": "197",
+    "location": "Oklahoma State",
+    "name": "Cowboys",
+    "abbreviation": "OKST",
+    "venueId": "3646",
+    "venueName": "Boone Pickens Stadium",
+    "address": {
+      "city": "Stillwater",
+      "state": "OK",
+      "zipCode": "74075",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2": {
+    "id": "2",
+    "location": "Auburn",
+    "name": "Tigers",
+    "abbreviation": "AUB",
+    "venueId": "3785",
+    "venueName": "Jordan-Hare Stadium",
+    "address": {
+      "city": "Auburn",
+      "state": "AL",
+      "zipCode": "36849",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2005": {
+    "id": "2005",
+    "location": "Air Force",
+    "name": "Falcons",
+    "abbreviation": "AFA",
+    "venueId": "3713",
+    "venueName": "Falcon Stadium",
+    "address": {
+      "city": "USAF Academy",
+      "state": "CO",
+      "zipCode": "80840",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2006": {
+    "id": "2006",
+    "location": "Akron",
+    "name": "Zips",
+    "abbreviation": "AKR",
+    "venueId": "3768",
+    "venueName": "InfoCision Stadium",
+    "address": {
+      "city": "Akron",
+      "state": "OH",
+      "zipCode": "44304",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "201": {
+    "id": "201",
+    "location": "Oklahoma",
+    "name": "Sooners",
+    "abbreviation": "OU",
+    "venueId": "3835",
+    "venueName": "Memorial Stadium (Norman, OK)",
+    "address": {
+      "city": "Norman",
+      "state": "OK",
+      "zipCode": "73019",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "202": {
+    "id": "202",
+    "location": "Tulsa",
+    "name": "Golden Hurricane",
+    "abbreviation": "TLSA",
+    "venueId": "3674",
+    "venueName": "H. A. Chapman Stadium",
+    "address": {
+      "city": "Tulsa",
+      "state": "OK",
+      "zipCode": "74104",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2026": {
+    "id": "2026",
+    "location": "App State",
+    "name": "Mountaineers",
+    "abbreviation": "APP",
+    "venueId": "3792",
+    "venueName": "Kidd Brewer Stadium",
+    "address": {
+      "city": "Boone",
+      "state": "NC",
+      "zipCode": "28607",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2032": {
+    "id": "2032",
+    "location": "Arkansas State",
+    "name": "Red Wolves",
+    "abbreviation": "ARST",
+    "venueId": "3625",
+    "venueName": "Centennial Bank Stadium",
+    "address": {
+      "city": "Jonesboro",
+      "state": "AR",
+      "zipCode": "72401",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "204": {
+    "id": "204",
+    "location": "Oregon State",
+    "name": "Beavers",
+    "abbreviation": "ORST",
+    "venueId": "3893",
+    "venueName": "Reser Stadium",
+    "address": {
+      "city": "Corvallis",
+      "state": "OR",
+      "zipCode": "97331",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2050": {
+    "id": "2050",
+    "location": "Ball State",
+    "name": "Cardinals",
+    "abbreviation": "BALL",
+    "venueId": "3919",
+    "venueName": "Scheumann Stadium",
+    "address": {
+      "city": "Muncie",
+      "state": "IN",
+      "zipCode": "47304",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2084": {
+    "id": "2084",
+    "location": "Buffalo",
+    "name": "Bulls",
+    "abbreviation": "BUFF",
+    "venueId": "3965",
+    "venueName": "Broadview Stadium",
+    "address": {
+      "city": "Buffalo",
+      "state": "NY",
+      "zipCode": "14228",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "21": {
+    "id": "21",
+    "location": "San Diego State",
+    "name": "Aztecs",
+    "abbreviation": "SDSU",
+    "venueId": "3932",
+    "venueName": "SDCCU Stadium",
+    "address": {
+      "city": "San Diego",
+      "state": "CA",
+      "zipCode": "92108",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2116": {
+    "id": "2116",
+    "location": "UCF",
+    "name": "Knights",
+    "abbreviation": "UCF",
+    "venueId": "3652",
+    "venueName": "Acrisure Bounce House",
+    "address": {
+      "city": "Orlando",
+      "state": "FL",
+      "zipCode": "32816",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2117": {
+    "id": "2117",
+    "location": "Central Michigan",
+    "name": "Chippewas",
+    "abbreviation": "CMU",
+    "venueId": "3786",
+    "venueName": "Kelly/Shorts Stadium",
+    "address": {
+      "city": "Mount Pleasant",
+      "state": "MI",
+      "zipCode": "48858",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "213": {
+    "id": "213",
+    "location": "Penn State",
+    "name": "Nittany Lions",
+    "abbreviation": "PSU",
+    "venueId": "3632",
+    "venueName": "Beaver Stadium",
+    "address": {
+      "city": "University Park",
+      "state": "PA",
+      "zipCode": "16802",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2132": {
+    "id": "2132",
+    "location": "Cincinnati",
+    "name": "Bearcats",
+    "abbreviation": "CIN",
+    "venueId": "3854",
+    "venueName": "Nippert Stadium",
+    "address": {
+      "city": "Cincinnati",
+      "state": "OH",
+      "zipCode": "45221",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "218": {
+    "id": "218",
+    "location": "Temple",
+    "name": "Owls",
+    "abbreviation": "TEM",
+    "venueId": "3806",
+    "venueName": "Lincoln Financial Field",
+    "address": {
+      "city": "Philadelphia",
+      "state": "PA",
+      "zipCode": "19148",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2199": {
+    "id": "2199",
+    "location": "Eastern Michigan",
+    "name": "Eagles",
+    "abbreviation": "EMU",
+    "venueId": "3912",
+    "venueName": "Rynearson Stadium",
+    "address": {
+      "city": "Ypsilanti",
+      "state": "MI",
+      "zipCode": "48197",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "221": {
+    "id": "221",
+    "location": "Pittsburgh",
+    "name": "Panthers",
+    "abbreviation": "PITT",
+    "venueId": "3752",
+    "venueName": "Acrisure Stadium",
+    "address": {
+      "city": "Pittsburgh",
+      "state": "PA",
+      "zipCode": "15212",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2226": {
+    "id": "2226",
+    "location": "Florida Atlantic",
+    "name": "Owls",
+    "abbreviation": "FAU",
+    "venueId": "3715",
+    "venueName": "Flagler Credit Union Stadium",
+    "address": {
+      "city": "Boca Raton",
+      "state": "FL",
+      "zipCode": "33431",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2229": {
+    "id": "2229",
+    "location": "Florida International",
+    "name": "Panthers",
+    "abbreviation": "FIU",
+    "venueId": "218",
+    "venueName": "Riccardo Silva Stadium",
+    "address": {
+      "city": "Miami",
+      "state": "FL",
+      "zipCode": "33199",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2247": {
+    "id": "2247",
+    "location": "Georgia State",
+    "name": "Panthers",
+    "abbreviation": "GAST",
+    "venueId": "4246",
+    "venueName": "Center Parc Stadium",
+    "address": {
+      "city": "Atlanta",
+      "state": "GA",
+      "zipCode": "30315",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "228": {
+    "id": "228",
+    "location": "Clemson",
+    "name": "Tigers",
+    "abbreviation": "CLEM",
+    "venueId": "3836",
+    "venueName": "Memorial Stadium (Clemson, SC)",
+    "address": {
+      "city": "Clemson",
+      "state": "SC",
+      "zipCode": "29634",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2294": {
+    "id": "2294",
+    "location": "Iowa",
+    "name": "Hawkeyes",
+    "abbreviation": "IOWA",
+    "venueId": "3793",
+    "venueName": "Kinnick Stadium",
+    "address": {
+      "city": "Iowa City",
+      "state": "IA",
+      "zipCode": "52240",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "23": {
+    "id": "23",
+    "location": "San Jos\u00e9 State",
+    "name": "Spartans",
+    "abbreviation": "SJSU",
+    "venueId": "3935",
+    "venueName": "CEFCU Stadium",
+    "address": {
+      "city": "San Jose",
+      "state": "CA",
+      "zipCode": "95112",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2305": {
+    "id": "2305",
+    "location": "Kansas",
+    "name": "Jayhawks",
+    "abbreviation": "KU",
+    "venueId": "3833",
+    "venueName": "David Booth Kansas Memorial Stadium",
+    "address": {
+      "city": "Lawrence",
+      "state": "KS",
+      "zipCode": "66044",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2306": {
+    "id": "2306",
+    "location": "Kansas State",
+    "name": "Wildcats",
+    "abbreviation": "KSU",
+    "venueId": "3636",
+    "venueName": "Bill Snyder Family Stadium",
+    "address": {
+      "city": "Manhattan",
+      "state": "KS",
+      "zipCode": "66502",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2309": {
+    "id": "2309",
+    "location": "Kent State",
+    "name": "Golden Flashes",
+    "abbreviation": "KENT",
+    "venueId": "3696",
+    "venueName": "Zoeller Field at Dix Stadium",
+    "address": {
+      "city": "Kent",
+      "state": "OH",
+      "zipCode": "44242",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2335": {
+    "id": "2335",
+    "location": "Liberty",
+    "name": "Flames",
+    "abbreviation": "LIB",
+    "venueId": "3992",
+    "venueName": "Williams Stadium (VA)",
+    "address": {
+      "city": "Lynchburg",
+      "state": "VA",
+      "zipCode": "24502",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2348": {
+    "id": "2348",
+    "location": "Louisiana Tech",
+    "name": "Bulldogs",
+    "abbreviation": "LT",
+    "venueId": "3776",
+    "venueName": "Joe Aillet Stadium",
+    "address": {
+      "city": "Ruston",
+      "state": "LA",
+      "zipCode": "71270",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "235": {
+    "id": "235",
+    "location": "Memphis",
+    "name": "Tigers",
+    "abbreviation": "MEM",
+    "venueId": "3805",
+    "venueName": "Simmons Bank Liberty Stadium",
+    "address": {
+      "city": "Memphis",
+      "state": "TN",
+      "zipCode": "38104",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "238": {
+    "id": "238",
+    "location": "Vanderbilt",
+    "name": "Commodores",
+    "abbreviation": "VAN",
+    "venueId": "3973",
+    "venueName": "FirstBank Stadium",
+    "address": {
+      "city": "Nashville",
+      "state": "TN",
+      "zipCode": "37212",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "239": {
+    "id": "239",
+    "location": "Baylor",
+    "name": "Bears",
+    "abbreviation": "BAY",
+    "venueId": "3724",
+    "venueName": "Floyd Casey Stadium",
+    "address": {
+      "city": "Waco",
+      "state": "TX",
+      "zipCode": "76798",
+      "country": "USA"
+    },
+    "indoor": true
+  },
+  "2390": {
+    "id": "2390",
+    "location": "Miami",
+    "name": "Hurricanes",
+    "abbreviation": "MIA",
+    "venueId": "3948",
+    "venueName": "Hard Rock Stadium",
+    "address": {
+      "city": "Miami Gardens",
+      "state": "FL",
+      "zipCode": "33056",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2393": {
+    "id": "2393",
+    "location": "Middle Tennessee",
+    "name": "Blue Raiders",
+    "abbreviation": "MTSU",
+    "venueId": "3725",
+    "venueName": "Johnny \"Red\" Floyd Stadium",
+    "address": {
+      "city": "Murfreesboro",
+      "state": "TN",
+      "zipCode": "37130",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "24": {
+    "id": "24",
+    "location": "Stanford",
+    "name": "Cardinal",
+    "abbreviation": "STAN",
+    "venueId": "3940",
+    "venueName": "Stanford Stadium",
+    "address": {
+      "city": "Stanford",
+      "state": "CA",
+      "zipCode": "94305",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "242": {
+    "id": "242",
+    "location": "Rice",
+    "name": "Owls",
+    "abbreviation": "RICE",
+    "venueId": "3895",
+    "venueName": "First Community Stadium",
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zipCode": "77005",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2426": {
+    "id": "2426",
+    "location": "Navy",
+    "name": "Midshipmen",
+    "abbreviation": "NAVY",
+    "venueId": "3852",
+    "venueName": "Navy-Marine Corps Memorial Stadium",
+    "address": {
+      "city": "Annapolis",
+      "state": "MD",
+      "zipCode": "21401",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2429": {
+    "id": "2429",
+    "location": "Charlotte",
+    "name": "49ers",
+    "abbreviation": "CLT",
+    "venueId": "4418",
+    "venueName": "Jerry Richardson Stadium",
+    "address": {
+      "city": "Charlotte",
+      "state": "NC",
+      "zipCode": "28223",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2439": {
+    "id": "2439",
+    "location": "UNLV",
+    "name": "Rebels",
+    "abbreviation": "UNLV",
+    "venueId": "3914",
+    "venueName": "Sam Boyd Stadium",
+    "address": {
+      "city": "Las Vegas",
+      "state": "NV",
+      "zipCode": "89122",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2440": {
+    "id": "2440",
+    "location": "Nevada",
+    "name": "Wolf Pack",
+    "abbreviation": "NEV",
+    "venueId": "3816",
+    "venueName": "Mackay Stadium",
+    "address": {
+      "city": "Reno",
+      "state": "NV",
+      "zipCode": "89557",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "245": {
+    "id": "245",
+    "location": "Texas A&M",
+    "name": "Aggies",
+    "abbreviation": "TA&M",
+    "venueId": "3795",
+    "venueName": "Kyle Field",
+    "address": {
+      "city": "College Station",
+      "state": "TX",
+      "zipCode": "77840",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2459": {
+    "id": "2459",
+    "location": "Northern Illinois",
+    "name": "Huskies",
+    "abbreviation": "NIU",
+    "venueId": "3764",
+    "venueName": "Huskie Stadium",
+    "address": {
+      "city": "Dekalb",
+      "state": "IL",
+      "zipCode": "60115",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "248": {
+    "id": "248",
+    "location": "Houston",
+    "name": "Cougars",
+    "abbreviation": "HOU",
+    "venueId": "453",
+    "venueName": "Robertson Stadium",
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zipCode": "77004",
+      "country": "USA"
+    },
+    "indoor": true
+  },
+  "2483": {
+    "id": "2483",
+    "location": "Oregon",
+    "name": "Ducks",
+    "abbreviation": "ORE",
+    "venueId": "3626",
+    "venueName": "Autzen Stadium",
+    "address": {
+      "city": "Eugene",
+      "state": "OR",
+      "zipCode": "97401",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "249": {
+    "id": "249",
+    "location": "North Texas",
+    "name": "Mean Green",
+    "abbreviation": "UNT",
+    "venueId": "3825",
+    "venueName": "DATCU Stadium",
+    "address": {
+      "city": "Denton",
+      "state": "TX",
+      "zipCode": "76205",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "25": {
+    "id": "25",
+    "location": "California",
+    "name": "Golden Bears",
+    "abbreviation": "CAL",
+    "venueId": "3831",
+    "venueName": "California Memorial Stadium",
+    "address": {
+      "city": "Berkeley",
+      "state": "CA",
+      "zipCode": "94720",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2509": {
+    "id": "2509",
+    "location": "Purdue",
+    "name": "Boilermakers",
+    "abbreviation": "PUR",
+    "venueId": "3907",
+    "venueName": "Ross-Ade Stadium",
+    "address": {
+      "city": "West Lafayette",
+      "state": "IN",
+      "zipCode": "47906",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "251": {
+    "id": "251",
+    "location": "Texas",
+    "name": "Longhorns",
+    "abbreviation": "TEX",
+    "venueId": "3910",
+    "venueName": "DKR-Texas Memorial Stadium",
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zipCode": "78712",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "252": {
+    "id": "252",
+    "location": "BYU",
+    "name": "Cougars",
+    "abbreviation": "BYU",
+    "venueId": "3801",
+    "venueName": "LaVell Edwards Stadium",
+    "address": {
+      "city": "Provo",
+      "state": "UT",
+      "zipCode": "84604",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2534": {
+    "id": "2534",
+    "location": "Sam Houston",
+    "name": "Bearkats",
+    "abbreviation": "SHSU",
+    "venueId": "3647",
+    "venueName": "Elliott T. Bowers Stadium",
+    "address": {
+      "city": "Huntsville",
+      "state": "TX",
+      "zipCode": "77340",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "254": {
+    "id": "254",
+    "location": "Utah",
+    "name": "Utes",
+    "abbreviation": "UTAH",
+    "venueId": "587",
+    "venueName": "Rice-Eccles Stadium",
+    "address": {
+      "city": "Salt Lake City",
+      "state": "UT",
+      "zipCode": "84112",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "256": {
+    "id": "256",
+    "location": "James Madison",
+    "name": "Dukes",
+    "abbreviation": "JMU",
+    "venueId": "3651",
+    "venueName": "Bridgeforth Stadium",
+    "address": {
+      "city": "Harrisonburg",
+      "state": "VA",
+      "zipCode": "22807",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2567": {
+    "id": "2567",
+    "location": "SMU",
+    "name": "Mustangs",
+    "abbreviation": "SMU",
+    "venueId": "3735",
+    "venueName": "Gerald J. Ford Stadium",
+    "address": {
+      "city": "Dallas",
+      "state": "TX",
+      "zipCode": "75205",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2572": {
+    "id": "2572",
+    "location": "Southern Miss",
+    "name": "Golden Eagles",
+    "abbreviation": "USM",
+    "venueId": "3815",
+    "venueName": "M. M. Roberts Stadium",
+    "address": {
+      "city": "Hattiesburg",
+      "state": "MS",
+      "zipCode": "39406",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2579": {
+    "id": "2579",
+    "location": "South Carolina",
+    "name": "Gamecocks",
+    "abbreviation": "SC",
+    "venueId": "3994",
+    "venueName": "Williams-Brice Stadium",
+    "address": {
+      "city": "Columbia",
+      "state": "SC",
+      "zipCode": "29201",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "258": {
+    "id": "258",
+    "location": "Virginia",
+    "name": "Cavaliers",
+    "abbreviation": "UVA",
+    "venueId": "3923",
+    "venueName": "Scott Stadium",
+    "address": {
+      "city": "Charlottesville",
+      "state": "VA",
+      "zipCode": "22903",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "259": {
+    "id": "259",
+    "location": "Virginia Tech",
+    "name": "Hokies",
+    "abbreviation": "VT",
+    "venueId": "3799",
+    "venueName": "Lane Stadium",
+    "address": {
+      "city": "Blacksburg",
+      "state": "VA",
+      "zipCode": "24060",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "26": {
+    "id": "26",
+    "location": "UCLA",
+    "name": "Bruins",
+    "abbreviation": "UCLA",
+    "venueId": "1056",
+    "venueName": "Rose Bowl",
+    "address": {
+      "city": "Pasadena",
+      "state": "CA",
+      "zipCode": "91103",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2623": {
+    "id": "2623",
+    "location": "Missouri State",
+    "name": "Bears",
+    "abbreviation": "MOST",
+    "venueId": "3878",
+    "venueName": "Robert W. Plaster Stadium",
+    "address": {
+      "city": "Springfield",
+      "state": "MO",
+      "zipCode": "65897",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2628": {
+    "id": "2628",
+    "location": "TCU",
+    "name": "Horned Frogs",
+    "abbreviation": "TCU",
+    "venueId": "3616",
+    "venueName": "Amon G. Carter Stadium",
+    "address": {
+      "city": "Fort Worth",
+      "state": "TX",
+      "zipCode": "76129",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2633": {
+    "id": "2633",
+    "location": "Tennessee",
+    "name": "Volunteers",
+    "abbreviation": "TENN",
+    "venueId": "3853",
+    "venueName": "Neyland Stadium",
+    "address": {
+      "city": "Knoxville",
+      "state": "TN",
+      "zipCode": "37996",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2636": {
+    "id": "2636",
+    "location": "UTSA",
+    "name": "Roadrunners",
+    "abbreviation": "UTSA",
+    "venueId": "3604",
+    "venueName": "Alamodome",
+    "address": {
+      "city": "San Antonio",
+      "state": "TX",
+      "zipCode": "78203",
+      "country": "USA"
+    },
+    "indoor": true
+  },
+  "2638": {
+    "id": "2638",
+    "location": "UTEP",
+    "name": "Miners",
+    "abbreviation": "UTEP",
+    "venueId": "3946",
+    "venueName": "Sun Bowl",
+    "address": {
+      "city": "El Paso",
+      "state": "TX",
+      "zipCode": "79902",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "264": {
+    "id": "264",
+    "location": "Washington",
+    "name": "Huskies",
+    "abbreviation": "WASH",
+    "venueId": "3765",
+    "venueName": "Husky Stadium",
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zipCode": "98195",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2641": {
+    "id": "2641",
+    "location": "Texas Tech",
+    "name": "Red Raiders",
+    "abbreviation": "TTU",
+    "venueId": "3784",
+    "venueName": "Galaxy Stadium",
+    "address": {
+      "city": "Lubbock",
+      "state": "TX",
+      "zipCode": "79407",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2649": {
+    "id": "2649",
+    "location": "Toledo",
+    "name": "Rockets",
+    "abbreviation": "TOL",
+    "venueId": "3739",
+    "venueName": "Glass Bowl",
+    "address": {
+      "city": "Toledo",
+      "state": "OH",
+      "zipCode": "43606",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "265": {
+    "id": "265",
+    "location": "Washington State",
+    "name": "Cougars",
+    "abbreviation": "WSU",
+    "venueId": "3820",
+    "venueName": "Martin Stadium",
+    "address": {
+      "city": "Pullman",
+      "state": "WA",
+      "zipCode": "99164",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2653": {
+    "id": "2653",
+    "location": "Troy",
+    "name": "Trojans",
+    "abbreviation": "TROY",
+    "venueId": "3975",
+    "venueName": "Veterans Memorial Stadium (AL)",
+    "address": {
+      "city": "Troy",
+      "state": "AL",
+      "zipCode": "36082",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2655": {
+    "id": "2655",
+    "location": "Tulane",
+    "name": "Green Wave",
+    "abbreviation": "TULN",
+    "venueId": "4729",
+    "venueName": "Yulman Stadium",
+    "address": {
+      "city": "New Orleans",
+      "state": "LA",
+      "zipCode": "70118",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2711": {
+    "id": "2711",
+    "location": "Western Michigan",
+    "name": "Broncos",
+    "abbreviation": "WMU",
+    "venueId": "3980",
+    "venueName": "Waldo Stadium",
+    "address": {
+      "city": "Kalamazoo",
+      "state": "MI",
+      "zipCode": "49008",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "275": {
+    "id": "275",
+    "location": "Wisconsin",
+    "name": "Badgers",
+    "abbreviation": "WIS",
+    "venueId": "347",
+    "venueName": "Camp Randall Stadium",
+    "address": {
+      "city": "Madison",
+      "state": "WI",
+      "zipCode": "53711",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "2751": {
+    "id": "2751",
+    "location": "Wyoming",
+    "name": "Cowboys",
+    "abbreviation": "WYO",
+    "venueId": "3984",
+    "venueName": "War Memorial Stadium",
+    "address": {
+      "city": "Laramie",
+      "state": "WY",
+      "zipCode": "82070",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "276": {
+    "id": "276",
+    "location": "Marshall",
+    "name": "Thundering Herd",
+    "abbreviation": "MRSH",
+    "venueId": "3775",
+    "venueName": "Joan C. Edwards Stadium",
+    "address": {
+      "city": "Huntington",
+      "state": "WV",
+      "zipCode": "25703",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "277": {
+    "id": "277",
+    "location": "West Virginia",
+    "name": "Mountaineers",
+    "abbreviation": "WVU",
+    "venueId": "3842",
+    "venueName": "Milan Puskar Stadium",
+    "address": {
+      "city": "Morgantown",
+      "state": "WV",
+      "zipCode": "26505",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "278": {
+    "id": "278",
+    "location": "Fresno State",
+    "name": "Bulldogs",
+    "abbreviation": "FRES",
+    "venueId": "3660",
+    "venueName": "Valley Children's Stadium",
+    "address": {
+      "city": "Fresno",
+      "state": "CA",
+      "zipCode": "93710",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "290": {
+    "id": "290",
+    "location": "Georgia Southern",
+    "name": "Eagles",
+    "abbreviation": "GASO",
+    "venueId": "3608",
+    "venueName": "Allen E. Paulson Stadium",
+    "address": {
+      "city": "Statesboro",
+      "state": "GA",
+      "zipCode": "30458",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "295": {
+    "id": "295",
+    "location": "Old Dominion",
+    "name": "Monarchs",
+    "abbreviation": "ODU",
+    "venueId": "3918",
+    "venueName": "S.B. Ballard Stadium",
+    "address": {
+      "city": "Norfolk",
+      "state": "VA",
+      "zipCode": "23508",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "30": {
+    "id": "30",
+    "location": "USC",
+    "name": "Trojans",
+    "abbreviation": "USC",
+    "venueId": "477",
+    "venueName": "Los Angeles Memorial Coliseum",
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zipCode": "90037",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "309": {
+    "id": "309",
+    "location": "Louisiana",
+    "name": "Ragin' Cajuns",
+    "abbreviation": "UL",
+    "venueId": "3666",
+    "venueName": "Our Lady of Lourdes Stadium",
+    "address": {
+      "city": "Lafayette",
+      "state": "LA",
+      "zipCode": "70506",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "324": {
+    "id": "324",
+    "location": "Coastal Carolina",
+    "name": "Chanticleers",
+    "abbreviation": "CCU",
+    "venueId": "3654",
+    "venueName": "Brooks Stadium (SC)",
+    "address": {
+      "city": "Conway",
+      "state": "SC",
+      "zipCode": "29526",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "326": {
+    "id": "326",
+    "location": "Texas State",
+    "name": "Bobcats",
+    "abbreviation": "TXST",
+    "venueId": "3644",
+    "venueName": "UFCU Stadium",
+    "address": {
+      "city": "San Marcos",
+      "state": "TX",
+      "zipCode": "78666",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "328": {
+    "id": "328",
+    "location": "Utah State",
+    "name": "Aggies",
+    "abbreviation": "USU",
+    "venueId": "3905",
+    "venueName": "Maverik Stadium",
+    "address": {
+      "city": "Logan",
+      "state": "UT",
+      "zipCode": "84341",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "333": {
+    "id": "333",
+    "location": "Alabama",
+    "name": "Crimson Tide",
+    "abbreviation": "ALA",
+    "venueId": "3657",
+    "venueName": "Bryant-Denny Stadium",
+    "address": {
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zipCode": "35401",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "338": {
+    "id": "338",
+    "location": "Kennesaw State",
+    "name": "Owls",
+    "abbreviation": "KENN",
+    "venueId": "4899",
+    "venueName": "Walens Family Field at Fifth Third Stadium",
+    "address": {
+      "city": "Kennesaw",
+      "state": "GA",
+      "zipCode": "30144",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "344": {
+    "id": "344",
+    "location": "Mississippi State",
+    "name": "Bulldogs",
+    "abbreviation": "MSST",
+    "venueId": "3693",
+    "venueName": "Davis Wade Stadium",
+    "address": {
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39762",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "349": {
+    "id": "349",
+    "location": "Army",
+    "name": "Black Knights",
+    "abbreviation": "ARMY",
+    "venueId": "3841",
+    "venueName": "Michie Stadium",
+    "address": {
+      "city": "West Point",
+      "state": "NY",
+      "zipCode": "10996",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "356": {
+    "id": "356",
+    "location": "Illinois",
+    "name": "Fighting Illini",
+    "abbreviation": "ILL",
+    "venueId": "3597",
+    "venueName": "Foster Stadium",
+    "address": {
+      "city": "Lexington",
+      "state": "VA",
+      "zipCode": "24450",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "36": {
+    "id": "36",
+    "location": "Colorado State",
+    "name": "Rams",
+    "abbreviation": "CSU",
+    "venueId": "3761",
+    "venueName": "Hughes Stadium (CO)",
+    "address": {
+      "city": "Fort Collins",
+      "state": "CO",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "38": {
+    "id": "38",
+    "location": "Colorado",
+    "name": "Buffaloes",
+    "abbreviation": "COLO",
+    "venueId": "3726",
+    "venueName": "Folsom Field",
+    "address": {
+      "city": "Boulder",
+      "state": "CO",
+      "zipCode": "80305",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "41": {
+    "id": "41",
+    "location": "UConn",
+    "name": "Huskies",
+    "abbreviation": "CONN",
+    "venueId": "3892",
+    "venueName": "Pratt & Whitney Stadium",
+    "address": {
+      "city": "East Hartford",
+      "state": "CT",
+      "zipCode": "06118",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "47": {
+    "id": "47",
+    "location": "Howard",
+    "name": "Bison",
+    "abbreviation": "HOW",
+    "venueId": "3990",
+    "venueName": "Greene Stadium",
+    "address": {
+      "city": "Washington",
+      "state": "DC",
+      "zipCode": "20059",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "48": {
+    "id": "48",
+    "location": "Delaware",
+    "name": "Blue Hens",
+    "abbreviation": "DEL",
+    "venueId": "3695",
+    "venueName": "Delaware Stadium",
+    "address": {
+      "city": "Newark",
+      "state": "DE",
+      "zipCode": "19713",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "5": {
+    "id": "5",
+    "location": "UAB",
+    "name": "Blazers",
+    "abbreviation": "UAB",
+    "venueId": "3803",
+    "venueName": "Legion Field (AL)",
+    "address": {
+      "city": "Birmingham",
+      "state": "AL",
+      "zipCode": "35204",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "50": {
+    "id": "50",
+    "location": "Florida A&M",
+    "name": "Rattlers",
+    "abbreviation": "FAMU",
+    "venueId": "3650",
+    "venueName": "Bragg Memorial Stadium",
+    "address": {
+      "city": "Tallahassee",
+      "state": "FL",
+      "zipCode": "32307",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "52": {
+    "id": "52",
+    "location": "Florida State",
+    "name": "Seminoles",
+    "abbreviation": "FSU",
+    "venueId": "3697",
+    "venueName": "Doak Campbell Stadium",
+    "address": {
+      "city": "Tallahassee",
+      "state": "FL",
+      "zipCode": "32304",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "55": {
+    "id": "55",
+    "location": "Jacksonville State",
+    "name": "Gamecocks",
+    "abbreviation": "JXST",
+    "venueId": "3662",
+    "venueName": "AmFirst Stadium",
+    "address": {
+      "city": "Jacksonville",
+      "state": "AL",
+      "zipCode": "36265",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "57": {
+    "id": "57",
+    "location": "Florida",
+    "name": "Gators",
+    "abbreviation": "FLA",
+    "venueId": "3634",
+    "venueName": "Ben Hill Griffin Stadium",
+    "address": {
+      "city": "Gainesville",
+      "state": "FL",
+      "zipCode": "32611",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "58": {
+    "id": "58",
+    "location": "South Florida",
+    "name": "Bulls",
+    "abbreviation": "USF",
+    "venueId": "3886",
+    "venueName": "Raymond James Stadium",
+    "address": {
+      "city": "Tampa",
+      "state": "FL",
+      "zipCode": "33607",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "59": {
+    "id": "59",
+    "location": "Georgia Tech",
+    "name": "Yellow Jackets",
+    "abbreviation": "GT",
+    "venueId": "721",
+    "venueName": "Bobby Dodd Stadium",
+    "address": {
+      "city": "Atlanta",
+      "state": "GA",
+      "zipCode": "30332",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "6": {
+    "id": "6",
+    "location": "South Alabama",
+    "name": "Jaguars",
+    "abbreviation": "USA",
+    "venueId": "6526",
+    "venueName": "Hancock Whitney Stadium",
+    "address": {
+      "city": "Mobile",
+      "state": "AL",
+      "zipCode": "36688",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "61": {
+    "id": "61",
+    "location": "Georgia",
+    "name": "Bulldogs",
+    "abbreviation": "UGA",
+    "venueId": "3917",
+    "venueName": "Sanford Stadium",
+    "address": {
+      "city": "Athens",
+      "state": "GA",
+      "zipCode": "30602",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "62": {
+    "id": "62",
+    "location": "Hawai'i",
+    "name": "Rainbow Warriors",
+    "abbreviation": "HAW",
+    "venueId": "3610",
+    "venueName": "Aloha Stadium",
+    "address": {
+      "city": "Honolulu",
+      "state": "HI",
+      "zipCode": "96818",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "66": {
+    "id": "66",
+    "location": "Iowa State",
+    "name": "Cyclones",
+    "abbreviation": "ISU",
+    "venueId": "3772",
+    "venueName": "Jack Trice Stadium",
+    "address": {
+      "city": "Ames",
+      "state": "IA",
+      "zipCode": "50011",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "68": {
+    "id": "68",
+    "location": "Boise State",
+    "name": "Broncos",
+    "abbreviation": "BOIS",
+    "venueId": "3653",
+    "venueName": "Albertsons Stadium",
+    "address": {
+      "city": "Boise",
+      "state": "ID",
+      "zipCode": "83706",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "70": {
+    "id": "70",
+    "location": "Idaho",
+    "name": "Vandals",
+    "abbreviation": "IDHO",
+    "venueId": "3791",
+    "venueName": "Kibbie Dome",
+    "address": {
+      "city": "Moscow",
+      "state": "ID",
+      "zipCode": "83844",
+      "country": "USA"
+    },
+    "indoor": true
+  },
+  "77": {
+    "id": "77",
+    "location": "Northwestern",
+    "name": "Wildcats",
+    "abbreviation": "NU",
+    "venueId": "3911",
+    "venueName": "Ryan Field (1926)",
+    "address": {
+      "city": "Evanston",
+      "state": "IL",
+      "zipCode": "60208",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "8": {
+    "id": "8",
+    "location": "Arkansas",
+    "name": "Razorbacks",
+    "abbreviation": "ARK",
+    "venueId": "3887",
+    "venueName": "Donald W. Reynolds Razorback Stadium",
+    "address": {
+      "city": "Fayetteville",
+      "state": "AR",
+      "zipCode": "72701",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "84": {
+    "id": "84",
+    "location": "Indiana",
+    "name": "Hoosiers",
+    "abbreviation": "IU",
+    "venueId": "3830",
+    "venueName": "Memorial Stadium (Bloomington, IN)",
+    "address": {
+      "city": "Bloomington",
+      "state": "IN",
+      "zipCode": "47408",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "87": {
+    "id": "87",
+    "location": "Notre Dame",
+    "name": "Fighting Irish",
+    "abbreviation": "ND",
+    "venueId": "3855",
+    "venueName": "Notre Dame Stadium",
+    "address": {
+      "city": "Notre Dame",
+      "state": "IN",
+      "zipCode": "46556",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "9": {
+    "id": "9",
+    "location": "Arizona State",
+    "name": "Sun Devils",
+    "abbreviation": "ASU",
+    "venueId": "3947",
+    "venueName": "Mountain America Stadium",
+    "address": {
+      "city": "Tempe",
+      "state": "AZ",
+      "zipCode": "85287",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "96": {
+    "id": "96",
+    "location": "Kentucky",
+    "name": "Wildcats",
+    "abbreviation": "UK",
+    "venueId": "3683",
+    "venueName": "Kroger Field",
+    "address": {
+      "city": "Lexington",
+      "state": "KY",
+      "zipCode": "40506",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "97": {
+    "id": "97",
+    "location": "Louisville",
+    "name": "Cardinals",
+    "abbreviation": "LOU",
+    "venueId": "3873",
+    "venueName": "L&N Federal Credit Union Stadium",
+    "address": {
+      "city": "Louisville",
+      "state": "KY",
+      "zipCode": "40208",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "98": {
+    "id": "98",
+    "location": "Western Kentucky",
+    "name": "Hilltoppers",
+    "abbreviation": "WKU",
+    "venueId": "3796",
+    "venueName": "Houchens Industries-L.T. Smith Stadium",
+    "address": {
+      "city": "Bowling Green",
+      "state": "KY",
+      "zipCode": "42101",
+      "country": "USA"
+    },
+    "indoor": false
+  },
+  "99": {
+    "id": "99",
+    "location": "LSU",
+    "name": "Tigers",
+    "abbreviation": "LSU",
+    "venueId": "3958",
+    "venueName": "Tiger Stadium (LA)",
+    "address": {
+      "city": "Baton Rouge",
+      "state": "LA",
+      "zipCode": "70803",
+      "country": "USA"
+    },
+    "indoor": false
+  }
+}

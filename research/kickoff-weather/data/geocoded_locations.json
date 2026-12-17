@@ -1,0 +1,888 @@
+{
+  "Akron|OH|USA": {
+    "lat": 41.0814,
+    "lon": -81.519,
+    "matched": "Akron, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Albuquerque|NM|USA": {
+    "lat": 35.0845,
+    "lon": -106.6511,
+    "matched": "Albuquerque, New Mexico, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Ames|IA|USA": {
+    "lat": 42.0347,
+    "lon": -93.6199,
+    "matched": "Ames, Iowa, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Ann Arbor|MI|USA": {
+    "lat": 42.2776,
+    "lon": -83.7409,
+    "matched": "Ann Arbor, Michigan, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Annapolis|MD|USA": {
+    "lat": 38.9786,
+    "lon": -76.4918,
+    "matched": "Annapolis, Maryland, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Arlington|TX|USA": {
+    "lat": 32.7357,
+    "lon": -97.1081,
+    "matched": "Arlington, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Athens|GA|USA": {
+    "lat": 33.9609,
+    "lon": -83.3779,
+    "matched": "Athens, Georgia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Athens|OH|USA": {
+    "lat": 39.3292,
+    "lon": -82.1013,
+    "matched": "Athens, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Atlanta|GA|USA": {
+    "lat": 33.749,
+    "lon": -84.388,
+    "matched": "Atlanta, Georgia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Auburn|AL|USA": {
+    "lat": 32.6099,
+    "lon": -85.4808,
+    "matched": "Auburn, Alabama, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Austin|TX|USA": {
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "matched": "Austin, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Baton Rouge|LA|USA": {
+    "lat": 30.4433,
+    "lon": -91.1875,
+    "matched": "Baton Rouge, Louisiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Berkeley|CA|USA": {
+    "lat": 37.8716,
+    "lon": -122.2728,
+    "matched": "Berkeley, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Birmingham|AL|USA": {
+    "lat": 33.5207,
+    "lon": -86.8025,
+    "matched": "Birmingham, Alabama, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Blacksburg|VA|USA": {
+    "lat": 37.2296,
+    "lon": -80.4139,
+    "matched": "Blacksburg, Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Bloomington|IN|USA": {
+    "lat": 39.1653,
+    "lon": -86.5264,
+    "matched": "Bloomington, Indiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Boca Raton|FL|USA": {
+    "lat": 26.3587,
+    "lon": -80.0831,
+    "matched": "Boca Raton, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Boise|ID|USA": {
+    "lat": 43.6135,
+    "lon": -116.2035,
+    "matched": "Boise, Idaho, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Boone|NC|USA": {
+    "lat": 36.2168,
+    "lon": -81.6745,
+    "matched": "Boone, North Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Boston|MA|USA": {
+    "lat": 42.3584,
+    "lon": -71.0598,
+    "matched": "Boston, Massachusetts, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Boulder|CO|USA": {
+    "lat": 40.015,
+    "lon": -105.2706,
+    "matched": "Boulder, Colorado, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Bowling Green|KY|USA": {
+    "lat": 36.9903,
+    "lon": -86.4436,
+    "matched": "Bowling Green, Kentucky, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Bowling Green|OH|USA": {
+    "lat": 41.3748,
+    "lon": -83.6513,
+    "matched": "Bowling Green, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Bronx|NY|USA": {
+    "lat": 40.9382,
+    "lon": -73.8321,
+    "matched": "Bronxville, New York, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Buffalo|NY|USA": {
+    "lat": 42.8865,
+    "lon": -78.8784,
+    "matched": "Buffalo, New York, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Chapel Hill|NC|USA": {
+    "lat": 35.9132,
+    "lon": -79.0558,
+    "matched": "Chapel Hill, North Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Charlotte|NC|USA": {
+    "lat": 35.2271,
+    "lon": -80.8431,
+    "matched": "Charlotte, North Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Charlottesville|VA|USA": {
+    "lat": 38.0293,
+    "lon": -78.4767,
+    "matched": "Charlottesville, Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Chestnut Hill|MA|USA": {
+    "lat": 42.3355,
+    "lon": -71.1685,
+    "source": "manual"
+  },
+  "Cincinnati|OH|USA": {
+    "lat": 39.1271,
+    "lon": -84.5144,
+    "matched": "Cincinnati, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Clemson|SC|USA": {
+    "lat": 34.6834,
+    "lon": -82.8374,
+    "matched": "Clemson, South Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "College Park|MD|USA": {
+    "lat": 38.9807,
+    "lon": -76.9369,
+    "matched": "College Park, Maryland, US",
+    "source": "open-meteo-geocoding"
+  },
+  "College Station|TX|USA": {
+    "lat": 30.628,
+    "lon": -96.3344,
+    "matched": "College Station, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Columbia|MO|USA": {
+    "lat": 38.9517,
+    "lon": -92.3341,
+    "matched": "Columbia, Missouri, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Columbia|SC|USA": {
+    "lat": 34.0007,
+    "lon": -81.0348,
+    "matched": "Columbia, South Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Columbus|OH|USA": {
+    "lat": 39.9612,
+    "lon": -82.9988,
+    "matched": "Columbus, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Conway|SC|USA": {
+    "lat": 33.836,
+    "lon": -79.0478,
+    "matched": "Conway, South Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Corvallis|OR|USA": {
+    "lat": 44.5646,
+    "lon": -123.262,
+    "matched": "Corvallis, Oregon, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Dallas|TX|USA": {
+    "lat": 32.7831,
+    "lon": -96.8067,
+    "matched": "Dallas, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Dekalb|IL|USA": {
+    "lat": 41.9295,
+    "lon": -88.7504,
+    "matched": "DeKalb, Illinois, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Denton|TX|USA": {
+    "lat": 33.2148,
+    "lon": -97.1331,
+    "matched": "Denton, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Detroit|MI|USA": {
+    "lat": 42.3314,
+    "lon": -83.0457,
+    "matched": "Detroit, Michigan, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Durham|NC|USA": {
+    "lat": 35.994,
+    "lon": -78.8986,
+    "matched": "Durham, North Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "East Hartford|CT|USA": {
+    "lat": 41.7595,
+    "lon": -72.6188,
+    "source": "manual"
+  },
+  "East Lansing|MI|USA": {
+    "lat": 42.737,
+    "lon": -84.4839,
+    "matched": "East Lansing, Michigan, US",
+    "source": "open-meteo-geocoding"
+  },
+  "El Paso|TX|USA": {
+    "lat": 31.7587,
+    "lon": -106.4869,
+    "matched": "El Paso, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Eugene|OR|USA": {
+    "lat": 44.0521,
+    "lon": -123.0867,
+    "matched": "Eugene, Oregon, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Evanston|IL|USA": {
+    "lat": 42.0411,
+    "lon": -87.6901,
+    "matched": "Evanston, Illinois, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Fayetteville|AR|USA": {
+    "lat": 36.0626,
+    "lon": -94.1574,
+    "matched": "Fayetteville, Arkansas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Fort Collins|CO|USA": {
+    "lat": 40.5853,
+    "lon": -105.0844,
+    "matched": "Fort Collins, Colorado, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Fort Worth|TX|USA": {
+    "lat": 32.7254,
+    "lon": -97.3208,
+    "matched": "Fort Worth, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Fresno|CA|USA": {
+    "lat": 36.7477,
+    "lon": -119.7724,
+    "matched": "Fresno, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Frisco|TX|USA": {
+    "lat": 33.1507,
+    "lon": -96.8236,
+    "matched": "Frisco, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Gainesville|FL|USA": {
+    "lat": 29.6516,
+    "lon": -82.3248,
+    "matched": "Gainesville, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Glendale|AZ|USA": {
+    "lat": 33.5386,
+    "lon": -112.186,
+    "matched": "Glendale, Arizona, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Greenville|NC|USA": {
+    "lat": 35.6127,
+    "lon": -77.3663,
+    "matched": "Greenville, North Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Harrisonburg|VA|USA": {
+    "lat": 38.4496,
+    "lon": -78.8689,
+    "matched": "Harrisonburg, Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Hattiesburg|MS|USA": {
+    "lat": 31.3271,
+    "lon": -89.2903,
+    "matched": "Hattiesburg, Mississippi, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Honolulu|HI|USA": {
+    "lat": 21.3069,
+    "lon": -157.8583,
+    "matched": "Honolulu, Hawaii, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Houston|TX|USA": {
+    "lat": 29.7633,
+    "lon": -95.3633,
+    "matched": "Houston, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Huntington|WV|USA": {
+    "lat": 38.4192,
+    "lon": -82.4451,
+    "matched": "Huntington, West Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Huntsville|TX|USA": {
+    "lat": 30.7235,
+    "lon": -95.5508,
+    "matched": "Huntsville, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Indianapolis|IN|USA": {
+    "lat": 39.7684,
+    "lon": -86.158,
+    "matched": "Indianapolis, Indiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Inglewood|CA|USA": {
+    "lat": 33.9617,
+    "lon": -118.3531,
+    "matched": "Inglewood, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Iowa City|IA|USA": {
+    "lat": 41.6611,
+    "lon": -91.5302,
+    "matched": "Iowa City, Iowa, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Jacksonville|AL|USA": {
+    "lat": 33.8138,
+    "lon": -85.7613,
+    "matched": "Jacksonville, Alabama, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Jacksonville|FL|USA": {
+    "lat": 30.3322,
+    "lon": -81.6556,
+    "matched": "Jacksonville, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Jonesboro|AR|USA": {
+    "lat": 35.8423,
+    "lon": -90.7043,
+    "matched": "Jonesboro, Arkansas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Kalamazoo|MI|USA": {
+    "lat": 42.2917,
+    "lon": -85.5872,
+    "matched": "Kalamazoo, Michigan, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Kennesaw|GA|USA": {
+    "lat": 34.0234,
+    "lon": -84.6155,
+    "matched": "Kennesaw, Georgia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Kent|OH|USA": {
+    "lat": 41.1537,
+    "lon": -81.3579,
+    "matched": "Kent, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Knoxville|TN|USA": {
+    "lat": 35.9606,
+    "lon": -83.9207,
+    "matched": "Knoxville, Tennessee, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Lafayette|LA|USA": {
+    "lat": 30.2241,
+    "lon": -92.0198,
+    "matched": "Lafayette, Louisiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Laramie|WY|USA": {
+    "lat": 41.3114,
+    "lon": -105.5911,
+    "matched": "Laramie, Wyoming, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Las Cruces|NM|USA": {
+    "lat": 32.3123,
+    "lon": -106.7783,
+    "matched": "Las Cruces, New Mexico, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Las Vegas|NV|USA": {
+    "lat": 36.175,
+    "lon": -115.1372,
+    "matched": "Las Vegas, Nevada, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Lawrence|KS|USA": {
+    "lat": 38.9717,
+    "lon": -95.2352,
+    "matched": "Lawrence, Kansas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Lexington|KY|USA": {
+    "lat": 37.9887,
+    "lon": -84.4777,
+    "matched": "Lexington, Kentucky, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Lexington|VA|USA": {
+    "lat": 37.784,
+    "lon": -79.4428,
+    "matched": "Lexington, Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Lincoln|NE|USA": {
+    "lat": 40.8,
+    "lon": -96.667,
+    "matched": "Lincoln, Nebraska, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Logan|UT|USA": {
+    "lat": 41.7355,
+    "lon": -111.8344,
+    "matched": "Logan, Utah, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Los Angeles|CA|USA": {
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "matched": "Los Angeles, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Louisville|KY|USA": {
+    "lat": 38.2542,
+    "lon": -85.7594,
+    "matched": "Louisville, Kentucky, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Lubbock|TX|USA": {
+    "lat": 33.5779,
+    "lon": -101.8552,
+    "matched": "Lubbock, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Lynchburg|VA|USA": {
+    "lat": 37.4138,
+    "lon": -79.1423,
+    "matched": "Lynchburg, Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Madison|WI|USA": {
+    "lat": 43.0731,
+    "lon": -89.4012,
+    "matched": "Madison, Wisconsin, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Manhattan|KS|USA": {
+    "lat": 39.1836,
+    "lon": -96.5717,
+    "matched": "Manhattan, Kansas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Memphis|TN|USA": {
+    "lat": 35.1495,
+    "lon": -90.049,
+    "matched": "Memphis, Tennessee, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Miami|FL|USA": {
+    "lat": 25.7743,
+    "lon": -80.1937,
+    "matched": "Miami, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Miami Gardens|FL|USA": {
+    "lat": 25.942,
+    "lon": -80.2456,
+    "matched": "Miami Gardens, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Minneapolis|MN|USA": {
+    "lat": 44.98,
+    "lon": -93.2638,
+    "matched": "Minneapolis, Minnesota, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Mobile|AL|USA": {
+    "lat": 30.6944,
+    "lon": -88.043,
+    "matched": "Mobile, Alabama, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Montgomery|AL|USA": {
+    "lat": 32.3668,
+    "lon": -86.3,
+    "matched": "Montgomery, Alabama, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Morgantown|WV|USA": {
+    "lat": 39.6295,
+    "lon": -79.9559,
+    "matched": "Morgantown, West Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Moscow|ID|USA": {
+    "lat": 46.7324,
+    "lon": -117.0002,
+    "matched": "Moscow, Idaho, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Mount Pleasant|MI|USA": {
+    "lat": 43.5978,
+    "lon": -84.7675,
+    "matched": "Mount Pleasant, Michigan, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Muncie|IN|USA": {
+    "lat": 40.1934,
+    "lon": -85.3864,
+    "matched": "Muncie, Indiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Murfreesboro|TN|USA": {
+    "lat": 35.8456,
+    "lon": -86.3903,
+    "matched": "Murfreesboro, Tennessee, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Nashville|TN|USA": {
+    "lat": 36.1659,
+    "lon": -86.7844,
+    "matched": "Nashville, Tennessee, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Nassau||Bahamas": {
+    "lat": 25.0443,
+    "lon": -77.3554,
+    "source": "manual"
+  },
+  "New Orleans|LA|USA": {
+    "lat": 29.9547,
+    "lon": -90.0751,
+    "matched": "New Orleans, Louisiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Newark|DE|USA": {
+    "lat": 39.6837,
+    "lon": -75.7497,
+    "matched": "Newark, Delaware, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Norfolk|VA|USA": {
+    "lat": 36.8468,
+    "lon": -76.2852,
+    "matched": "Norfolk, Virginia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Norman|OK|USA": {
+    "lat": 35.2226,
+    "lon": -97.4395,
+    "matched": "Norman, Oklahoma, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Notre Dame|IN|USA": {
+    "lat": 41.6984,
+    "lon": -86.2339,
+    "source": "manual"
+  },
+  "Orlando|FL|USA": {
+    "lat": 28.5383,
+    "lon": -81.3792,
+    "matched": "Orlando, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Oxford|MS|USA": {
+    "lat": 34.3665,
+    "lon": -89.5192,
+    "matched": "Oxford, Mississippi, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Oxford|OH|USA": {
+    "lat": 39.507,
+    "lon": -84.7452,
+    "matched": "Oxford, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Pasadena|CA|USA": {
+    "lat": 34.1478,
+    "lon": -118.1445,
+    "matched": "Pasadena, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Philadelphia|PA|USA": {
+    "lat": 39.9524,
+    "lon": -75.1636,
+    "matched": "Philadelphia, Pennsylvania, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Phoenix|AZ|USA": {
+    "lat": 33.4484,
+    "lon": -112.074,
+    "matched": "Phoenix, Arizona, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Piscataway|NJ|USA": {
+    "lat": 40.4993,
+    "lon": -74.399,
+    "matched": "Piscataway, New Jersey, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Pittsburgh|PA|USA": {
+    "lat": 40.4406,
+    "lon": -79.9959,
+    "matched": "Pittsburgh, Pennsylvania, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Provo|UT|USA": {
+    "lat": 40.2338,
+    "lon": -111.6585,
+    "matched": "Provo, Utah, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Pullman|WA|USA": {
+    "lat": 46.7313,
+    "lon": -117.1796,
+    "matched": "Pullman, Washington, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Raleigh|NC|USA": {
+    "lat": 35.7721,
+    "lon": -78.6386,
+    "matched": "Raleigh, North Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Reno|NV|USA": {
+    "lat": 39.5296,
+    "lon": -119.8138,
+    "matched": "Reno, Nevada, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Ruston|LA|USA": {
+    "lat": 32.5232,
+    "lon": -92.6379,
+    "matched": "Ruston, Louisiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Salt Lake City|UT|USA": {
+    "lat": 40.7608,
+    "lon": -111.8911,
+    "matched": "Salt Lake City, Utah, US",
+    "source": "open-meteo-geocoding"
+  },
+  "San Antonio|TX|USA": {
+    "lat": 29.4241,
+    "lon": -98.4936,
+    "matched": "San Antonio, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "San Diego|CA|USA": {
+    "lat": 32.7157,
+    "lon": -117.1647,
+    "matched": "San Diego, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "San Jose|CA|USA": {
+    "lat": 37.3394,
+    "lon": -121.895,
+    "matched": "San Jose, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "San Marcos|TX|USA": {
+    "lat": 29.8833,
+    "lon": -97.9414,
+    "matched": "San Marcos, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Santa Clara|CA|USA": {
+    "lat": 37.3541,
+    "lon": -121.9552,
+    "matched": "Santa Clara, California, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Seattle|WA|USA": {
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "matched": "Seattle, Washington, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Shreveport|LA|USA": {
+    "lat": 32.5251,
+    "lon": -93.7502,
+    "matched": "Shreveport, Louisiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Springfield|MO|USA": {
+    "lat": 37.2153,
+    "lon": -93.2982,
+    "matched": "Springfield, Missouri, US",
+    "source": "open-meteo-geocoding"
+  },
+  "St. Petersburg|FL|USA": {
+    "lat": 27.7709,
+    "lon": -82.6793,
+    "matched": "St. Petersburg, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Stanford|CA|USA": {
+    "lat": 37.4346,
+    "lon": -122.1611,
+    "source": "manual"
+  },
+  "Starkville|MS|USA": {
+    "lat": 33.4505,
+    "lon": -88.8196,
+    "matched": "Starkville, Mississippi, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Statesboro|GA|USA": {
+    "lat": 32.4488,
+    "lon": -81.7832,
+    "matched": "Statesboro, Georgia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Stillwater|OK|USA": {
+    "lat": 36.1156,
+    "lon": -97.0584,
+    "matched": "Stillwater, Oklahoma, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Syracuse|NY|USA": {
+    "lat": 43.0481,
+    "lon": -76.1474,
+    "matched": "Syracuse, New York, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Tallahassee|FL|USA": {
+    "lat": 30.4383,
+    "lon": -84.2807,
+    "matched": "Tallahassee, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Tampa|FL|USA": {
+    "lat": 27.9475,
+    "lon": -82.4584,
+    "matched": "Tampa, Florida, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Tempe|AZ|USA": {
+    "lat": 33.4148,
+    "lon": -111.9093,
+    "matched": "Tempe, Arizona, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Toledo|OH|USA": {
+    "lat": 41.6639,
+    "lon": -83.5552,
+    "matched": "Toledo, Ohio, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Troy|AL|USA": {
+    "lat": 31.8088,
+    "lon": -85.9699,
+    "matched": "Troy, Alabama, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Tucson|AZ|USA": {
+    "lat": 32.2217,
+    "lon": -110.9265,
+    "matched": "Tucson, Arizona, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Tulsa|OK|USA": {
+    "lat": 36.154,
+    "lon": -95.9928,
+    "matched": "Tulsa, Oklahoma, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Tuscaloosa|AL|USA": {
+    "lat": 33.2098,
+    "lon": -87.5692,
+    "matched": "Tuscaloosa, Alabama, US",
+    "source": "open-meteo-geocoding"
+  },
+  "USAF Academy|CO|USA": {
+    "lat": 38.9969,
+    "lon": -104.8436,
+    "source": "manual"
+  },
+  "University Park|PA|USA": {
+    "lat": 40.8122,
+    "lon": -77.8561,
+    "source": "manual"
+  },
+  "Waco|TX|USA": {
+    "lat": 31.5493,
+    "lon": -97.1467,
+    "matched": "Waco, Texas, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Washington|DC|USA": {
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "matched": "Washington D.C., District of Columbia, US",
+    "source": "open-meteo-geocoding"
+  },
+  "West Lafayette|IN|USA": {
+    "lat": 40.4259,
+    "lon": -86.9081,
+    "matched": "West Lafayette, Indiana, US",
+    "source": "open-meteo-geocoding"
+  },
+  "West Point|NY|USA": {
+    "lat": 41.3875,
+    "lon": -73.964,
+    "source": "manual"
+  },
+  "Winston-Salem|NC|USA": {
+    "lat": 36.0999,
+    "lon": -80.2442,
+    "matched": "Winston-Salem, North Carolina, US",
+    "source": "open-meteo-geocoding"
+  },
+  "Ypsilanti|MI|USA": {
+    "lat": 42.2411,
+    "lon": -83.613,
+    "matched": "Ypsilanti, Michigan, US",
+    "source": "open-meteo-geocoding"
+  }
+}

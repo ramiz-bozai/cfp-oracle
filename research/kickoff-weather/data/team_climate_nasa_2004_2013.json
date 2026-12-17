@@ -1,0 +1,1235 @@
+{
+  "62": {
+    "lat": 21.3069,
+    "lon": -157.8583,
+    "dec_temp_mean_f": 74.73,
+    "dec_apparent_mean_f": 73.62,
+    "dec_wind_mean_mph": 12.79,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2229": {
+    "lat": 25.7743,
+    "lon": -80.1937,
+    "dec_temp_mean_f": 72.59,
+    "dec_apparent_mean_f": 71.03,
+    "dec_wind_mean_mph": 12.33,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2390": {
+    "lat": 25.942,
+    "lon": -80.2456,
+    "dec_temp_mean_f": 72.59,
+    "dec_apparent_mean_f": 71.03,
+    "dec_wind_mean_mph": 12.33,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2226": {
+    "lat": 26.3587,
+    "lon": -80.0831,
+    "dec_temp_mean_f": 71.08,
+    "dec_apparent_mean_f": 69.73,
+    "dec_wind_mean_mph": 11.18,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "58": {
+    "lat": 27.9475,
+    "lon": -82.4584,
+    "dec_temp_mean_f": 62.59,
+    "dec_apparent_mean_f": 59.52,
+    "dec_wind_mean_mph": 9.42,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2116": {
+    "lat": 28.5383,
+    "lon": -81.3792,
+    "dec_temp_mean_f": 62.28,
+    "dec_apparent_mean_f": 59.59,
+    "dec_wind_mean_mph": 8.51,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2636": {
+    "lat": 29.4241,
+    "lon": -98.4936,
+    "dec_temp_mean_f": 51.34,
+    "dec_apparent_mean_f": 44.44,
+    "dec_wind_mean_mph": 9.19,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "57": {
+    "lat": 29.6516,
+    "lon": -82.3248,
+    "dec_temp_mean_f": 57.04,
+    "dec_apparent_mean_f": 54.5,
+    "dec_wind_mean_mph": 5.98,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "242": {
+    "lat": 29.7633,
+    "lon": -95.3633,
+    "dec_temp_mean_f": 52.19,
+    "dec_apparent_mean_f": 47.31,
+    "dec_wind_mean_mph": 7.92,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "248": {
+    "lat": 29.7633,
+    "lon": -95.3633,
+    "dec_temp_mean_f": 52.19,
+    "dec_apparent_mean_f": 47.31,
+    "dec_wind_mean_mph": 7.92,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "326": {
+    "lat": 29.8833,
+    "lon": -97.9414,
+    "dec_temp_mean_f": 50.3,
+    "dec_apparent_mean_f": 42.91,
+    "dec_wind_mean_mph": 9.9,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2655": {
+    "lat": 29.9547,
+    "lon": -90.0751,
+    "dec_temp_mean_f": 55.8,
+    "dec_apparent_mean_f": 50.34,
+    "dec_wind_mean_mph": 10.76,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "309": {
+    "lat": 30.2241,
+    "lon": -92.0198,
+    "dec_temp_mean_f": 53.4,
+    "dec_apparent_mean_f": 47.46,
+    "dec_wind_mean_mph": 10.85,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "251": {
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "dec_temp_mean_f": 49.88,
+    "dec_apparent_mean_f": 42.65,
+    "dec_wind_mean_mph": 9.77,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "50": {
+    "lat": 30.4383,
+    "lon": -84.2807,
+    "dec_temp_mean_f": 52.57,
+    "dec_apparent_mean_f": 49.9,
+    "dec_wind_mean_mph": 4.43,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "52": {
+    "lat": 30.4383,
+    "lon": -84.2807,
+    "dec_temp_mean_f": 52.57,
+    "dec_apparent_mean_f": 49.9,
+    "dec_wind_mean_mph": 4.43,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "99": {
+    "lat": 30.4433,
+    "lon": -91.1875,
+    "dec_temp_mean_f": 51.37,
+    "dec_apparent_mean_f": 46.8,
+    "dec_wind_mean_mph": 7.6,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "245": {
+    "lat": 30.628,
+    "lon": -96.3344,
+    "dec_temp_mean_f": 50.35,
+    "dec_apparent_mean_f": 44.34,
+    "dec_wind_mean_mph": 8.79,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "6": {
+    "lat": 30.6944,
+    "lon": -88.043,
+    "dec_temp_mean_f": 55.4,
+    "dec_apparent_mean_f": 50.36,
+    "dec_wind_mean_mph": 9.97,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2534": {
+    "lat": 30.7235,
+    "lon": -95.5508,
+    "dec_temp_mean_f": 50.49,
+    "dec_apparent_mean_f": 46.23,
+    "dec_wind_mean_mph": 6.12,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2572": {
+    "lat": 31.3271,
+    "lon": -89.2903,
+    "dec_temp_mean_f": 48.32,
+    "dec_apparent_mean_f": 45.04,
+    "dec_wind_mean_mph": 4.24,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "239": {
+    "lat": 31.5493,
+    "lon": -97.1467,
+    "dec_temp_mean_f": 47.76,
+    "dec_apparent_mean_f": 40.24,
+    "dec_wind_mean_mph": 9.85,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2638": {
+    "lat": 31.7587,
+    "lon": -106.4869,
+    "dec_temp_mean_f": 41.94,
+    "dec_apparent_mean_f": 32.78,
+    "dec_wind_mean_mph": 8.39,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2653": {
+    "lat": 31.8088,
+    "lon": -85.9699,
+    "dec_temp_mean_f": 47.74,
+    "dec_apparent_mean_f": 44.09,
+    "dec_wind_mean_mph": 4.43,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "12": {
+    "lat": 32.2217,
+    "lon": -110.9265,
+    "dec_temp_mean_f": 44.95,
+    "dec_apparent_mean_f": 36.05,
+    "dec_wind_mean_mph": 8.3,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "166": {
+    "lat": 32.3123,
+    "lon": -106.7783,
+    "dec_temp_mean_f": 41.17,
+    "dec_apparent_mean_f": 31.93,
+    "dec_wind_mean_mph": 8.39,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "290": {
+    "lat": 32.4488,
+    "lon": -81.7832,
+    "dec_temp_mean_f": 49.86,
+    "dec_apparent_mean_f": 44.11,
+    "dec_wind_mean_mph": 8.29,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2348": {
+    "lat": 32.5232,
+    "lon": -92.6379,
+    "dec_temp_mean_f": 46.35,
+    "dec_apparent_mean_f": 42.18,
+    "dec_wind_mean_mph": 4.77,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2": {
+    "lat": 32.6099,
+    "lon": -85.4808,
+    "dec_temp_mean_f": 46.87,
+    "dec_apparent_mean_f": 42.62,
+    "dec_wind_mean_mph": 5.04,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "21": {
+    "lat": 32.7157,
+    "lon": -117.1647,
+    "dec_temp_mean_f": 53.25,
+    "dec_apparent_mean_f": 46.76,
+    "dec_wind_mean_mph": 8.16,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2628": {
+    "lat": 32.7254,
+    "lon": -97.3208,
+    "dec_temp_mean_f": 45.09,
+    "dec_apparent_mean_f": 36.51,
+    "dec_wind_mean_mph": 10.3,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2567": {
+    "lat": 32.7831,
+    "lon": -96.8067,
+    "dec_temp_mean_f": 44.41,
+    "dec_apparent_mean_f": 35.88,
+    "dec_wind_mean_mph": 10.39,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "333": {
+    "lat": 33.2098,
+    "lon": -87.5692,
+    "dec_temp_mean_f": 45.71,
+    "dec_apparent_mean_f": 41.55,
+    "dec_wind_mean_mph": 4.4,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "249": {
+    "lat": 33.2148,
+    "lon": -97.1331,
+    "dec_temp_mean_f": 44.41,
+    "dec_apparent_mean_f": 35.88,
+    "dec_wind_mean_mph": 10.39,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "9": {
+    "lat": 33.4148,
+    "lon": -111.9093,
+    "dec_temp_mean_f": 51.13,
+    "dec_apparent_mean_f": 43.62,
+    "dec_wind_mean_mph": 6.64,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "344": {
+    "lat": 33.4505,
+    "lon": -88.8196,
+    "dec_temp_mean_f": 44.15,
+    "dec_apparent_mean_f": 38.21,
+    "dec_wind_mean_mph": 7.14,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "5": {
+    "lat": 33.5207,
+    "lon": -86.8025,
+    "dec_temp_mean_f": 44.22,
+    "dec_apparent_mean_f": 39.64,
+    "dec_wind_mean_mph": 4.7,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2641": {
+    "lat": 33.5779,
+    "lon": -101.8552,
+    "dec_temp_mean_f": 39.82,
+    "dec_apparent_mean_f": 29.37,
+    "dec_wind_mean_mph": 10.87,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2247": {
+    "lat": 33.749,
+    "lon": -84.388,
+    "dec_temp_mean_f": 44.31,
+    "dec_apparent_mean_f": 38.47,
+    "dec_wind_mean_mph": 6.82,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "59": {
+    "lat": 33.749,
+    "lon": -84.388,
+    "dec_temp_mean_f": 44.31,
+    "dec_apparent_mean_f": 38.47,
+    "dec_wind_mean_mph": 6.82,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "55": {
+    "lat": 33.8138,
+    "lon": -85.7613,
+    "dec_temp_mean_f": 42.89,
+    "dec_apparent_mean_f": 37.91,
+    "dec_wind_mean_mph": 4.96,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "324": {
+    "lat": 33.836,
+    "lon": -79.0478,
+    "dec_temp_mean_f": 49.79,
+    "dec_apparent_mean_f": 43.44,
+    "dec_wind_mean_mph": 9.85,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "61": {
+    "lat": 33.9609,
+    "lon": -83.3779,
+    "dec_temp_mean_f": 44.23,
+    "dec_apparent_mean_f": 39.81,
+    "dec_wind_mean_mph": 4.27,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2579": {
+    "lat": 34.0007,
+    "lon": -81.0348,
+    "dec_temp_mean_f": 46.14,
+    "dec_apparent_mean_f": 40.7,
+    "dec_wind_mean_mph": 6.4,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "338": {
+    "lat": 34.0234,
+    "lon": -84.6155,
+    "dec_temp_mean_f": 43.01,
+    "dec_apparent_mean_f": 37.04,
+    "dec_wind_mean_mph": 6.61,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "30": {
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "dec_temp_mean_f": 52.61,
+    "dec_apparent_mean_f": 45.81,
+    "dec_wind_mean_mph": 7.59,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "26": {
+    "lat": 34.1478,
+    "lon": -118.1445,
+    "dec_temp_mean_f": 52.61,
+    "dec_apparent_mean_f": 45.81,
+    "dec_wind_mean_mph": 7.59,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "145": {
+    "lat": 34.3665,
+    "lon": -89.5192,
+    "dec_temp_mean_f": 41.98,
+    "dec_apparent_mean_f": 36.03,
+    "dec_wind_mean_mph": 6.45,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "228": {
+    "lat": 34.6834,
+    "lon": -82.8374,
+    "dec_temp_mean_f": 42.42,
+    "dec_apparent_mean_f": 37.62,
+    "dec_wind_mean_mph": 4.3,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "167": {
+    "lat": 35.0845,
+    "lon": -106.6511,
+    "dec_temp_mean_f": 34.28,
+    "dec_apparent_mean_f": 25.41,
+    "dec_wind_mean_mph": 7.01,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "235": {
+    "lat": 35.1495,
+    "lon": -90.049,
+    "dec_temp_mean_f": 41.27,
+    "dec_apparent_mean_f": 33.27,
+    "dec_wind_mean_mph": 9.78,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "201": {
+    "lat": 35.2226,
+    "lon": -97.4395,
+    "dec_temp_mean_f": 38.55,
+    "dec_apparent_mean_f": 28.63,
+    "dec_wind_mean_mph": 11.06,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2429": {
+    "lat": 35.2271,
+    "lon": -80.8431,
+    "dec_temp_mean_f": 43.06,
+    "dec_apparent_mean_f": 37.75,
+    "dec_wind_mean_mph": 5.23,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "151": {
+    "lat": 35.6127,
+    "lon": -77.3663,
+    "dec_temp_mean_f": 44.15,
+    "dec_apparent_mean_f": 37.54,
+    "dec_wind_mean_mph": 8.32,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "152": {
+    "lat": 35.7721,
+    "lon": -78.6386,
+    "dec_temp_mean_f": 41.63,
+    "dec_apparent_mean_f": 36.14,
+    "dec_wind_mean_mph": 5.19,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2032": {
+    "lat": 35.8423,
+    "lon": -90.7043,
+    "dec_temp_mean_f": 38.92,
+    "dec_apparent_mean_f": 30.82,
+    "dec_wind_mean_mph": 9.13,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2393": {
+    "lat": 35.8456,
+    "lon": -86.3903,
+    "dec_temp_mean_f": 39.0,
+    "dec_apparent_mean_f": 31.67,
+    "dec_wind_mean_mph": 7.92,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "153": {
+    "lat": 35.9132,
+    "lon": -79.0558,
+    "dec_temp_mean_f": 41.63,
+    "dec_apparent_mean_f": 36.14,
+    "dec_wind_mean_mph": 5.19,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2633": {
+    "lat": 35.9606,
+    "lon": -83.9207,
+    "dec_temp_mean_f": 39.26,
+    "dec_apparent_mean_f": 33.18,
+    "dec_wind_mean_mph": 5.61,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "150": {
+    "lat": 35.994,
+    "lon": -78.8986,
+    "dec_temp_mean_f": 41.63,
+    "dec_apparent_mean_f": 36.14,
+    "dec_wind_mean_mph": 5.19,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "8": {
+    "lat": 36.0626,
+    "lon": -94.1574,
+    "dec_temp_mean_f": 36.5,
+    "dec_apparent_mean_f": 29.48,
+    "dec_wind_mean_mph": 6.4,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "154": {
+    "lat": 36.0999,
+    "lon": -80.2442,
+    "dec_temp_mean_f": 40.25,
+    "dec_apparent_mean_f": 33.06,
+    "dec_wind_mean_mph": 7.69,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "197": {
+    "lat": 36.1156,
+    "lon": -97.0584,
+    "dec_temp_mean_f": 37.08,
+    "dec_apparent_mean_f": 27.14,
+    "dec_wind_mean_mph": 10.96,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "202": {
+    "lat": 36.154,
+    "lon": -95.9928,
+    "dec_temp_mean_f": 37.12,
+    "dec_apparent_mean_f": 27.35,
+    "dec_wind_mean_mph": 10.99,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "238": {
+    "lat": 36.1659,
+    "lon": -86.7844,
+    "dec_temp_mean_f": 38.75,
+    "dec_apparent_mean_f": 31.35,
+    "dec_wind_mean_mph": 8.0,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2439": {
+    "lat": 36.175,
+    "lon": -115.1372,
+    "dec_temp_mean_f": 43.79,
+    "dec_apparent_mean_f": 34.89,
+    "dec_wind_mean_mph": 8.09,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2026": {
+    "lat": 36.2168,
+    "lon": -81.6745,
+    "dec_temp_mean_f": 36.01,
+    "dec_apparent_mean_f": 29.49,
+    "dec_wind_mean_mph": 5.51,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "278": {
+    "lat": 36.7477,
+    "lon": -119.7724,
+    "dec_temp_mean_f": 47.81,
+    "dec_apparent_mean_f": 42.04,
+    "dec_wind_mean_mph": 5.8,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "295": {
+    "lat": 36.8468,
+    "lon": -76.2852,
+    "dec_temp_mean_f": 44.15,
+    "dec_apparent_mean_f": 35.47,
+    "dec_wind_mean_mph": 11.6,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "98": {
+    "lat": 36.9903,
+    "lon": -86.4436,
+    "dec_temp_mean_f": 36.64,
+    "dec_apparent_mean_f": 28.92,
+    "dec_wind_mean_mph": 8.08,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2623": {
+    "lat": 37.2153,
+    "lon": -93.2982,
+    "dec_temp_mean_f": 34.21,
+    "dec_apparent_mean_f": 26.06,
+    "dec_wind_mean_mph": 8.04,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "259": {
+    "lat": 37.2296,
+    "lon": -80.4139,
+    "dec_temp_mean_f": 34.42,
+    "dec_apparent_mean_f": 27.82,
+    "dec_wind_mean_mph": 5.33,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "23": {
+    "lat": 37.3394,
+    "lon": -121.895,
+    "dec_temp_mean_f": 46.17,
+    "dec_apparent_mean_f": 40.35,
+    "dec_wind_mean_mph": 6.58,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2335": {
+    "lat": 37.4138,
+    "lon": -79.1423,
+    "dec_temp_mean_f": 35.44,
+    "dec_apparent_mean_f": 29.48,
+    "dec_wind_mean_mph": 4.4,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "24": {
+    "lat": 37.4346,
+    "lon": -122.1611,
+    "dec_temp_mean_f": 46.17,
+    "dec_apparent_mean_f": 40.35,
+    "dec_wind_mean_mph": 6.58,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "356": {
+    "lat": 37.784,
+    "lon": -79.4428,
+    "dec_temp_mean_f": 32.52,
+    "dec_apparent_mean_f": 25.6,
+    "dec_wind_mean_mph": 5.48,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "25": {
+    "lat": 37.8716,
+    "lon": -122.2728,
+    "dec_temp_mean_f": 48.28,
+    "dec_apparent_mean_f": 42.44,
+    "dec_wind_mean_mph": 7.5,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "96": {
+    "lat": 37.9887,
+    "lon": -84.4777,
+    "dec_temp_mean_f": 34.57,
+    "dec_apparent_mean_f": 26.24,
+    "dec_wind_mean_mph": 8.66,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "258": {
+    "lat": 38.0293,
+    "lon": -78.4767,
+    "dec_temp_mean_f": 35.09,
+    "dec_apparent_mean_f": 28.8,
+    "dec_wind_mean_mph": 4.85,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "97": {
+    "lat": 38.2542,
+    "lon": -85.7594,
+    "dec_temp_mean_f": 33.45,
+    "dec_apparent_mean_f": 25.09,
+    "dec_wind_mean_mph": 8.47,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "276": {
+    "lat": 38.4192,
+    "lon": -82.4451,
+    "dec_temp_mean_f": 34.72,
+    "dec_apparent_mean_f": 28.57,
+    "dec_wind_mean_mph": 4.78,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "256": {
+    "lat": 38.4496,
+    "lon": -78.8689,
+    "dec_temp_mean_f": 32.44,
+    "dec_apparent_mean_f": 25.0,
+    "dec_wind_mean_mph": 6.37,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "47": {
+    "lat": 38.8951,
+    "lon": -77.0364,
+    "dec_temp_mean_f": 36.34,
+    "dec_apparent_mean_f": 27.43,
+    "dec_wind_mean_mph": 9.85,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "142": {
+    "lat": 38.9517,
+    "lon": -92.3341,
+    "dec_temp_mean_f": 31.02,
+    "dec_apparent_mean_f": 21.36,
+    "dec_wind_mean_mph": 9.99,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2305": {
+    "lat": 38.9717,
+    "lon": -95.2352,
+    "dec_temp_mean_f": 30.24,
+    "dec_apparent_mean_f": 19.73,
+    "dec_wind_mean_mph": 11.12,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2426": {
+    "lat": 38.9786,
+    "lon": -76.4918,
+    "dec_temp_mean_f": 37.68,
+    "dec_apparent_mean_f": 28.54,
+    "dec_wind_mean_mph": 10.59,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "120": {
+    "lat": 38.9807,
+    "lon": -76.9369,
+    "dec_temp_mean_f": 36.34,
+    "dec_apparent_mean_f": 27.43,
+    "dec_wind_mean_mph": 9.85,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2005": {
+    "lat": 38.9969,
+    "lon": -104.8436,
+    "dec_temp_mean_f": 24.62,
+    "dec_apparent_mean_f": 13.56,
+    "dec_wind_mean_mph": 9.83,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2132": {
+    "lat": 39.1271,
+    "lon": -84.5144,
+    "dec_temp_mean_f": 33.12,
+    "dec_apparent_mean_f": 26.1,
+    "dec_wind_mean_mph": 5.97,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "84": {
+    "lat": 39.1653,
+    "lon": -86.5264,
+    "dec_temp_mean_f": 32.24,
+    "dec_apparent_mean_f": 24.19,
+    "dec_wind_mean_mph": 7.66,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2306": {
+    "lat": 39.1836,
+    "lon": -96.5717,
+    "dec_temp_mean_f": 29.85,
+    "dec_apparent_mean_f": 19.15,
+    "dec_wind_mean_mph": 11.06,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "195": {
+    "lat": 39.3292,
+    "lon": -82.1013,
+    "dec_temp_mean_f": 32.41,
+    "dec_apparent_mean_f": 25.74,
+    "dec_wind_mean_mph": 5.17,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "193": {
+    "lat": 39.507,
+    "lon": -84.7452,
+    "dec_temp_mean_f": 30.97,
+    "dec_apparent_mean_f": 21.21,
+    "dec_wind_mean_mph": 10.36,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2440": {
+    "lat": 39.5296,
+    "lon": -119.8138,
+    "dec_temp_mean_f": 28.91,
+    "dec_apparent_mean_f": 20.47,
+    "dec_wind_mean_mph": 6.53,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "277": {
+    "lat": 39.6295,
+    "lon": -79.9559,
+    "dec_temp_mean_f": 31.69,
+    "dec_apparent_mean_f": 24.58,
+    "dec_wind_mean_mph": 5.81,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "48": {
+    "lat": 39.6837,
+    "lon": -75.7497,
+    "dec_temp_mean_f": 36.2,
+    "dec_apparent_mean_f": 27.38,
+    "dec_wind_mean_mph": 9.78,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "218": {
+    "lat": 39.9524,
+    "lon": -75.1636,
+    "dec_temp_mean_f": 34.86,
+    "dec_apparent_mean_f": 26.66,
+    "dec_wind_mean_mph": 8.37,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "194": {
+    "lat": 39.9612,
+    "lon": -82.9988,
+    "dec_temp_mean_f": 30.7,
+    "dec_apparent_mean_f": 20.54,
+    "dec_wind_mean_mph": 10.9,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "38": {
+    "lat": 40.015,
+    "lon": -105.2706,
+    "dec_temp_mean_f": 29.03,
+    "dec_apparent_mean_f": 18.57,
+    "dec_wind_mean_mph": 9.24,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2050": {
+    "lat": 40.1934,
+    "lon": -85.3864,
+    "dec_temp_mean_f": 29.88,
+    "dec_apparent_mean_f": 19.18,
+    "dec_wind_mean_mph": 11.78,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "252": {
+    "lat": 40.2338,
+    "lon": -111.6585,
+    "dec_temp_mean_f": 24.37,
+    "dec_apparent_mean_f": 15.89,
+    "dec_wind_mean_mph": 6.02,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2509": {
+    "lat": 40.4259,
+    "lon": -86.9081,
+    "dec_temp_mean_f": 29.3,
+    "dec_apparent_mean_f": 18.41,
+    "dec_wind_mean_mph": 11.95,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "221": {
+    "lat": 40.4406,
+    "lon": -79.9959,
+    "dec_temp_mean_f": 30.89,
+    "dec_apparent_mean_f": 23.72,
+    "dec_wind_mean_mph": 5.66,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "164": {
+    "lat": 40.4993,
+    "lon": -74.399,
+    "dec_temp_mean_f": 35.06,
+    "dec_apparent_mean_f": 27.05,
+    "dec_wind_mean_mph": 8.05,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "36": {
+    "lat": 40.5853,
+    "lon": -105.0844,
+    "dec_temp_mean_f": 28.19,
+    "dec_apparent_mean_f": 17.23,
+    "dec_wind_mean_mph": 10.13,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "254": {
+    "lat": 40.7608,
+    "lon": -111.8911,
+    "dec_temp_mean_f": 23.17,
+    "dec_apparent_mean_f": 15.15,
+    "dec_wind_mean_mph": 5.31,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "158": {
+    "lat": 40.8,
+    "lon": -96.667,
+    "dec_temp_mean_f": 25.68,
+    "dec_apparent_mean_f": 14.42,
+    "dec_wind_mean_mph": 11.44,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "213": {
+    "lat": 40.8122,
+    "lon": -77.8561,
+    "dec_temp_mean_f": 27.89,
+    "dec_apparent_mean_f": 20.24,
+    "dec_wind_mean_mph": 6.0,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2006": {
+    "lat": 41.0814,
+    "lon": -81.519,
+    "dec_temp_mean_f": 29.36,
+    "dec_apparent_mean_f": 21.0,
+    "dec_wind_mean_mph": 7.5,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2309": {
+    "lat": 41.1537,
+    "lon": -81.3579,
+    "dec_temp_mean_f": 29.36,
+    "dec_apparent_mean_f": 21.0,
+    "dec_wind_mean_mph": 7.5,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2751": {
+    "lat": 41.3114,
+    "lon": -105.5911,
+    "dec_temp_mean_f": 19.59,
+    "dec_apparent_mean_f": 4.6,
+    "dec_wind_mean_mph": 17.0,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "189": {
+    "lat": 41.3748,
+    "lon": -83.6513,
+    "dec_temp_mean_f": 29.05,
+    "dec_apparent_mean_f": 18.16,
+    "dec_wind_mean_mph": 11.78,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "349": {
+    "lat": 41.3875,
+    "lon": -73.964,
+    "dec_temp_mean_f": 30.44,
+    "dec_apparent_mean_f": 23.34,
+    "dec_wind_mean_mph": 5.5,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2294": {
+    "lat": 41.6611,
+    "lon": -91.5302,
+    "dec_temp_mean_f": 25.18,
+    "dec_apparent_mean_f": 14.23,
+    "dec_wind_mean_mph": 11.17,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2649": {
+    "lat": 41.6639,
+    "lon": -83.5552,
+    "dec_temp_mean_f": 29.05,
+    "dec_apparent_mean_f": 18.16,
+    "dec_wind_mean_mph": 11.78,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "87": {
+    "lat": 41.6984,
+    "lon": -86.2339,
+    "dec_temp_mean_f": 28.33,
+    "dec_apparent_mean_f": 17.36,
+    "dec_wind_mean_mph": 11.87,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "328": {
+    "lat": 41.7355,
+    "lon": -111.8344,
+    "dec_temp_mean_f": 22.48,
+    "dec_apparent_mean_f": 14.65,
+    "dec_wind_mean_mph": 4.93,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "41": {
+    "lat": 41.7595,
+    "lon": -72.6188,
+    "dec_temp_mean_f": 29.81,
+    "dec_apparent_mean_f": 22.66,
+    "dec_wind_mean_mph": 5.46,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2459": {
+    "lat": 41.9295,
+    "lon": -88.7504,
+    "dec_temp_mean_f": 24.45,
+    "dec_apparent_mean_f": 13.34,
+    "dec_wind_mean_mph": 11.49,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "66": {
+    "lat": 42.0347,
+    "lon": -93.6199,
+    "dec_temp_mean_f": 23.32,
+    "dec_apparent_mean_f": 11.93,
+    "dec_wind_mean_mph": 11.54,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "77": {
+    "lat": 42.0411,
+    "lon": -87.6901,
+    "dec_temp_mean_f": 31.62,
+    "dec_apparent_mean_f": 18.81,
+    "dec_wind_mean_mph": 15.68,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2199": {
+    "lat": 42.2411,
+    "lon": -83.613,
+    "dec_temp_mean_f": 28.19,
+    "dec_apparent_mean_f": 17.06,
+    "dec_wind_mean_mph": 12.07,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "130": {
+    "lat": 42.2776,
+    "lon": -83.7409,
+    "dec_temp_mean_f": 26.64,
+    "dec_apparent_mean_f": 15.41,
+    "dec_wind_mean_mph": 11.98,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2711": {
+    "lat": 42.2917,
+    "lon": -85.5872,
+    "dec_temp_mean_f": 27.6,
+    "dec_apparent_mean_f": 16.49,
+    "dec_wind_mean_mph": 12.0,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "103": {
+    "lat": 42.3355,
+    "lon": -71.1685,
+    "dec_temp_mean_f": 31.47,
+    "dec_apparent_mean_f": 23.78,
+    "dec_wind_mean_mph": 6.69,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "127": {
+    "lat": 42.737,
+    "lon": -84.4839,
+    "dec_temp_mean_f": 26.53,
+    "dec_apparent_mean_f": 15.17,
+    "dec_wind_mean_mph": 12.19,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2084": {
+    "lat": 42.8865,
+    "lon": -78.8784,
+    "dec_temp_mean_f": 30.07,
+    "dec_apparent_mean_f": 20.15,
+    "dec_wind_mean_mph": 10.27,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "183": {
+    "lat": 43.0481,
+    "lon": -76.1474,
+    "dec_temp_mean_f": 27.74,
+    "dec_apparent_mean_f": 19.66,
+    "dec_wind_mean_mph": 6.74,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "275": {
+    "lat": 43.0731,
+    "lon": -89.4012,
+    "dec_temp_mean_f": 21.44,
+    "dec_apparent_mean_f": 10.09,
+    "dec_wind_mean_mph": 11.43,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2117": {
+    "lat": 43.5978,
+    "lon": -84.7675,
+    "dec_temp_mean_f": 24.52,
+    "dec_apparent_mean_f": 13.36,
+    "dec_wind_mean_mph": 11.53,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "68": {
+    "lat": 43.6135,
+    "lon": -116.2035,
+    "dec_temp_mean_f": 28.73,
+    "dec_apparent_mean_f": 20.01,
+    "dec_wind_mean_mph": 7.25,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "2483": {
+    "lat": 44.0521,
+    "lon": -123.0867,
+    "dec_temp_mean_f": 38.65,
+    "dec_apparent_mean_f": 33.39,
+    "dec_wind_mean_mph": 4.53,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "204": {
+    "lat": 44.5646,
+    "lon": -123.262,
+    "dec_temp_mean_f": 38.66,
+    "dec_apparent_mean_f": 32.6,
+    "dec_wind_mean_mph": 5.95,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "135": {
+    "lat": 44.98,
+    "lon": -93.2638,
+    "dec_temp_mean_f": 16.95,
+    "dec_apparent_mean_f": 6.21,
+    "dec_wind_mean_mph": 9.57,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "265": {
+    "lat": 46.7313,
+    "lon": -117.1796,
+    "dec_temp_mean_f": 28.24,
+    "dec_apparent_mean_f": 20.09,
+    "dec_wind_mean_mph": 6.71,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "70": {
+    "lat": 46.7324,
+    "lon": -117.0002,
+    "dec_temp_mean_f": 28.24,
+    "dec_apparent_mean_f": 20.09,
+    "dec_wind_mean_mph": 6.71,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  },
+  "264": {
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "dec_temp_mean_f": 37.99,
+    "dec_apparent_mean_f": 32.09,
+    "dec_wind_mean_mph": 5.29,
+    "n_days": 310,
+    "source": "nasa-power-merra2"
+  }
+}

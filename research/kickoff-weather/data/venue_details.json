@@ -1,0 +1,743 @@
+{
+  "1056": {
+    "id": "1056",
+    "fullName": "Rose Bowl",
+    "address": {
+      "city": "Pasadena",
+      "state": "CA",
+      "zipCode": "91103",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "1400": {
+    "id": "1400",
+    "fullName": "Toyota Stadium",
+    "address": {
+      "city": "Frisco",
+      "state": "TX",
+      "zipCode": "75033",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3493": {
+    "id": "3493",
+    "fullName": "Caesars Superdome",
+    "address": {
+      "city": "New Orleans",
+      "state": "LA",
+      "zipCode": "70112",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "3495": {
+    "id": "3495",
+    "fullName": "Georgia Dome",
+    "address": {
+      "city": "Atlanta",
+      "state": "GA",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "3604": {
+    "id": "3604",
+    "fullName": "Alamodome",
+    "address": {
+      "city": "San Antonio",
+      "state": "TX",
+      "zipCode": "78203",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "3610": {
+    "id": "3610",
+    "fullName": "Aloha Stadium",
+    "address": {
+      "city": "Honolulu",
+      "state": "HI",
+      "zipCode": "96818",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3616": {
+    "id": "3616",
+    "fullName": "Amon G. Carter Stadium",
+    "address": {
+      "city": "Fort Worth",
+      "state": "TX",
+      "zipCode": "76129",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3619": {
+    "id": "3619",
+    "fullName": "Casino Del Sol Stadium",
+    "address": {
+      "city": "Tucson",
+      "state": "AZ",
+      "zipCode": "85719",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3626": {
+    "id": "3626",
+    "fullName": "Autzen Stadium",
+    "address": {
+      "city": "Eugene",
+      "state": "OR",
+      "zipCode": "97401",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3628": {
+    "id": "3628",
+    "fullName": "Bank of America Stadium",
+    "address": {
+      "city": "Charlotte",
+      "state": "NC",
+      "zipCode": "28202",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3632": {
+    "id": "3632",
+    "fullName": "Beaver Stadium",
+    "address": {
+      "city": "University Park",
+      "state": "PA",
+      "zipCode": "16802",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3652": {
+    "id": "3652",
+    "fullName": "Acrisure Bounce House",
+    "address": {
+      "city": "Orlando",
+      "state": "FL",
+      "zipCode": "32816",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3653": {
+    "id": "3653",
+    "fullName": "Albertsons Stadium",
+    "address": {
+      "city": "Boise",
+      "state": "ID",
+      "zipCode": "83706",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3654": {
+    "id": "3654",
+    "fullName": "Brooks Stadium (SC)",
+    "address": {
+      "city": "Conway",
+      "state": "SC",
+      "zipCode": "29526",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3687": {
+    "id": "3687",
+    "fullName": "AT&T Stadium",
+    "address": {
+      "city": "Arlington",
+      "state": "TX",
+      "zipCode": "76011",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "3689": {
+    "id": "3689",
+    "fullName": "Cramton Bowl",
+    "address": {
+      "city": "Montgomery",
+      "state": "AL",
+      "zipCode": "36107",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3712": {
+    "id": "3712",
+    "fullName": "EverBank Stadium",
+    "address": {
+      "city": "Jacksonville",
+      "state": "FL",
+      "zipCode": "32202",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3715": {
+    "id": "3715",
+    "fullName": "Flagler Credit Union Stadium",
+    "address": {
+      "city": "Boca Raton",
+      "state": "FL",
+      "zipCode": "33431",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3727": {
+    "id": "3727",
+    "fullName": "Ford Field",
+    "address": {
+      "city": "Detroit",
+      "state": "MI",
+      "zipCode": "48226",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "3735": {
+    "id": "3735",
+    "fullName": "Gerald J. Ford Stadium",
+    "address": {
+      "city": "Dallas",
+      "state": "TX",
+      "zipCode": "75205",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3766": {
+    "id": "3766",
+    "fullName": "Independence Stadium",
+    "address": {
+      "city": "Shreveport",
+      "state": "LA",
+      "zipCode": "71109",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3795": {
+    "id": "3795",
+    "fullName": "Kyle Field",
+    "address": {
+      "city": "College Station",
+      "state": "TX",
+      "zipCode": "77840",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3797": {
+    "id": "3797",
+    "fullName": "Ladd-Peebles Stadium",
+    "address": {
+      "city": "Mobile",
+      "state": "AL",
+      "zipCode": "36604",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3803": {
+    "id": "3803",
+    "fullName": "Legion Field (AL)",
+    "address": {
+      "city": "Birmingham",
+      "state": "AL",
+      "zipCode": "35204",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3805": {
+    "id": "3805",
+    "fullName": "Simmons Bank Liberty Stadium",
+    "address": {
+      "city": "Memphis",
+      "state": "TN",
+      "zipCode": "38104",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3810": {
+    "id": "3810",
+    "fullName": "Nissan Stadium",
+    "address": {
+      "city": "Nashville",
+      "state": "TN",
+      "zipCode": "37213",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3812": {
+    "id": "3812",
+    "fullName": "Lucas Oil Stadium",
+    "address": {
+      "city": "Indianapolis",
+      "state": "IN",
+      "zipCode": "46225",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "3835": {
+    "id": "3835",
+    "fullName": "Memorial Stadium (Norman, OK)",
+    "address": {
+      "city": "Norman",
+      "state": "OK",
+      "zipCode": "73019",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3852": {
+    "id": "3852",
+    "fullName": "Navy-Marine Corps Memorial Stadium",
+    "address": {
+      "city": "Annapolis",
+      "state": "MD",
+      "zipCode": "21401",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3855": {
+    "id": "3855",
+    "fullName": "Notre Dame Stadium",
+    "address": {
+      "city": "Notre Dame",
+      "state": "IN",
+      "zipCode": "46556",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3861": {
+    "id": "3861",
+    "fullName": "Ohio Stadium",
+    "address": {
+      "city": "Columbus",
+      "state": "OH",
+      "zipCode": "43210",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3886": {
+    "id": "3886",
+    "fullName": "Raymond James Stadium",
+    "address": {
+      "city": "Tampa",
+      "state": "FL",
+      "zipCode": "33607",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3891": {
+    "id": "3891",
+    "fullName": "Reliant Stadium",
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zipCode": "77054",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "3910": {
+    "id": "3910",
+    "fullName": "DKR-Texas Memorial Stadium",
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zipCode": "78712",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3914": {
+    "id": "3914",
+    "fullName": "Sam Boyd Stadium",
+    "address": {
+      "city": "Las Vegas",
+      "state": "NV",
+      "zipCode": "89122",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3932": {
+    "id": "3932",
+    "fullName": "SDCCU Stadium",
+    "address": {
+      "city": "San Diego",
+      "state": "CA",
+      "zipCode": "92108",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3946": {
+    "id": "3946",
+    "fullName": "Sun Bowl",
+    "address": {
+      "city": "El Paso",
+      "state": "TX",
+      "zipCode": "79902",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3947": {
+    "id": "3947",
+    "fullName": "Mountain America Stadium",
+    "address": {
+      "city": "Tempe",
+      "state": "AZ",
+      "zipCode": "85287",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3948": {
+    "id": "3948",
+    "fullName": "Hard Rock Stadium",
+    "address": {
+      "city": "Miami Gardens",
+      "state": "FL",
+      "zipCode": "33056",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "3970": {
+    "id": "3970",
+    "fullName": "State Farm Stadium",
+    "address": {
+      "city": "Glendale",
+      "state": "AZ",
+      "zipCode": "85305",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": true
+  },
+  "3971": {
+    "id": "3971",
+    "fullName": "University Stadium (NM)",
+    "address": {
+      "city": "Albuquerque",
+      "state": "NM",
+      "zipCode": "87106",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "3974": {
+    "id": "3974",
+    "fullName": "Vaught-Hemingway Stadium",
+    "address": {
+      "city": "Oxford",
+      "state": "MS",
+      "zipCode": "38655",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "4013": {
+    "id": "4013",
+    "fullName": "Camping World Stadium",
+    "address": {
+      "city": "Orlando",
+      "state": "FL",
+      "zipCode": "32805",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "4102": {
+    "id": "4102",
+    "fullName": "Yankee Stadium",
+    "address": {
+      "city": "Bronx",
+      "state": "NY",
+      "zipCode": "10451",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "4113": {
+    "id": "4113",
+    "fullName": "Tropicana Field",
+    "address": {
+      "city": "St. Petersburg",
+      "state": "FL",
+      "zipCode": "33705",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "4205": {
+    "id": "4205",
+    "fullName": "Petco Park",
+    "address": {
+      "city": "San Diego",
+      "state": "CA",
+      "zipCode": "92101",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "4223": {
+    "id": "4223",
+    "fullName": "loanDepot park",
+    "address": {
+      "city": "Miami",
+      "state": "FL",
+      "zipCode": "33125",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": true
+  },
+  "4245": {
+    "id": "4245",
+    "fullName": "Fenway Park",
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zipCode": "02297",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "4251": {
+    "id": "4251",
+    "fullName": "Chase Field",
+    "address": {
+      "city": "Phoenix",
+      "state": "AZ",
+      "zipCode": "85004",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": true
+  },
+  "4418": {
+    "id": "4418",
+    "fullName": "Jerry Richardson Stadium",
+    "address": {
+      "city": "Charlotte",
+      "state": "NC",
+      "zipCode": "28223",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "4738": {
+    "id": "4738",
+    "fullName": "Levi's Stadium",
+    "address": {
+      "city": "Santa Clara",
+      "state": "CA",
+      "zipCode": "95054",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "4779": {
+    "id": "4779",
+    "fullName": "Thomas A. Robinson National Stadium",
+    "address": {
+      "city": "Nassau",
+      "country": "Bahamas"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "499": {
+    "id": "499",
+    "fullName": "Cotton Bowl",
+    "address": {
+      "city": "Dallas",
+      "state": "TX",
+      "zipCode": "75215",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "5348": {
+    "id": "5348",
+    "fullName": "Mercedes-Benz Stadium",
+    "address": {
+      "city": "Atlanta",
+      "state": "GA",
+      "zipCode": "30313",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "5403": {
+    "id": "5403",
+    "fullName": "Inter&Co Stadium",
+    "address": {
+      "city": "Orlando",
+      "state": "FL",
+      "zipCode": "32805",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "5455": {
+    "id": "5455",
+    "fullName": "Ford Center At The Star",
+    "address": {
+      "city": "Frisco",
+      "state": "TX",
+      "zipCode": "75034",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": false
+  },
+  "6501": {
+    "id": "6501",
+    "fullName": "Allegiant Stadium",
+    "address": {
+      "city": "Las Vegas",
+      "state": "NV",
+      "zipCode": "89118",
+      "country": "USA"
+    },
+    "indoor": true,
+    "grass": true
+  },
+  "6526": {
+    "id": "6526",
+    "fullName": "Hancock Whitney Stadium",
+    "address": {
+      "city": "Mobile",
+      "state": "AL",
+      "zipCode": "36688",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "7065": {
+    "id": "7065",
+    "fullName": "SoFi Stadium",
+    "address": {
+      "city": "Inglewood",
+      "state": "CA",
+      "zipCode": "90301",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  },
+  "7220": {
+    "id": "7220",
+    "fullName": "Clarence T.C. Ching Athletics Complex",
+    "address": {
+      "city": "Honolulu",
+      "state": "HI",
+      "zipCode": "96822",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "7221": {
+    "id": "7221",
+    "fullName": "Protective Stadium",
+    "address": {
+      "city": "Birmingham",
+      "state": "AL",
+      "zipCode": "35203",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": true
+  },
+  "7311": {
+    "id": "7311",
+    "fullName": "Snapdragon Stadium",
+    "address": {
+      "city": "San Diego",
+      "state": "CA",
+      "zipCode": "92108",
+      "country": "USA"
+    },
+    "indoor": false,
+    "grass": false
+  }
+}

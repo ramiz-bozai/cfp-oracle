@@ -1,0 +1,259 @@
+{
+  "lens": "kickoff-weather",
+  "feature_definition": "x = shock_away - shock_home (positive favors home), where shock_i = 0 if indoor else max(0, T_dec_i - T_apparent_kickoff)",
+  "climate_baseline": "NASA POWER MERRA-2 2004-2013 December mean temperature (F)",
+  "forecast_source": "src/data/seed.json (updatedAt: 2026-12-16T23:43:30.550Z)",
+  "teams": {
+    "61": {
+      "id": "61",
+      "seed": 1,
+      "name": "Georgia",
+      "abbr": "UGA",
+      "city": "Athens, GA",
+      "dec_temp_mean_f": 44.23,
+      "dec_apparent_mean_f": 39.81,
+      "dec_wind_mean_mph": 4.27
+    },
+    "254": {
+      "id": "254",
+      "seed": 2,
+      "name": "Utah",
+      "abbr": "UTAH",
+      "city": "Salt Lake City, UT",
+      "dec_temp_mean_f": 23.17,
+      "dec_apparent_mean_f": 15.15,
+      "dec_wind_mean_mph": 5.31
+    },
+    "87": {
+      "id": "87",
+      "seed": 3,
+      "name": "Notre Dame",
+      "abbr": "ND",
+      "city": "South Bend, IN",
+      "dec_temp_mean_f": 28.33,
+      "dec_apparent_mean_f": 17.36,
+      "dec_wind_mean_mph": 11.87
+    },
+    "154": {
+      "id": "154",
+      "seed": 4,
+      "name": "Wake Forest",
+      "abbr": "WAKE",
+      "city": "Winston-Salem, NC",
+      "dec_temp_mean_f": 40.25,
+      "dec_apparent_mean_f": 33.06,
+      "dec_wind_mean_mph": 7.69
+    },
+    "251": {
+      "id": "251",
+      "seed": 5,
+      "name": "Texas",
+      "abbr": "TEX",
+      "city": "Austin, TX",
+      "dec_temp_mean_f": 49.88,
+      "dec_apparent_mean_f": 42.65,
+      "dec_wind_mean_mph": 9.77
+    },
+    "2633": {
+      "id": "2633",
+      "seed": 6,
+      "name": "Tennessee",
+      "abbr": "TENN",
+      "city": "Knoxville, TN",
+      "dec_temp_mean_f": 39.26,
+      "dec_apparent_mean_f": 33.18,
+      "dec_wind_mean_mph": 5.61
+    },
+    "2390": {
+      "id": "2390",
+      "seed": 7,
+      "name": "Miami",
+      "abbr": "MIA",
+      "city": "Coral Gables, FL",
+      "dec_temp_mean_f": 72.59,
+      "dec_apparent_mean_f": 71.03,
+      "dec_wind_mean_mph": 12.33
+    },
+    "252": {
+      "id": "252",
+      "seed": 8,
+      "name": "BYU",
+      "abbr": "BYU",
+      "city": "Provo, UT",
+      "dec_temp_mean_f": 24.37,
+      "dec_apparent_mean_f": 15.89,
+      "dec_wind_mean_mph": 6.02
+    },
+    "84": {
+      "id": "84",
+      "seed": 9,
+      "name": "Indiana",
+      "abbr": "IU",
+      "city": "Bloomington, IN",
+      "dec_temp_mean_f": 32.24,
+      "dec_apparent_mean_f": 24.19,
+      "dec_wind_mean_mph": 7.66
+    },
+    "2641": {
+      "id": "2641",
+      "seed": 10,
+      "name": "Texas Tech",
+      "abbr": "TTU",
+      "city": "Lubbock, TX",
+      "dec_temp_mean_f": 39.82,
+      "dec_apparent_mean_f": 29.37,
+      "dec_wind_mean_mph": 10.87
+    },
+    "2294": {
+      "id": "2294",
+      "seed": 11,
+      "name": "Iowa",
+      "abbr": "IOWA",
+      "city": "Iowa City, IA",
+      "dec_temp_mean_f": 25.18,
+      "dec_apparent_mean_f": 14.23,
+      "dec_wind_mean_mph": 11.17
+    },
+    "68": {
+      "id": "68",
+      "seed": 12,
+      "name": "Boise State",
+      "abbr": "BSU",
+      "city": "Boise, ID",
+      "dec_temp_mean_f": 28.73,
+      "dec_apparent_mean_f": 20.01,
+      "dec_wind_mean_mph": 7.25
+    }
+  },
+  "first_round": [
+    {
+      "slot": "R1A",
+      "matchup": "BYU vs Indiana",
+      "venue": "LaVell Edwards Stadium",
+      "city": "Provo, UT",
+      "indoor": false,
+      "forecast": {
+        "source": "forecast",
+        "temp_f": 38.6,
+        "apparent_f": 31.8,
+        "wind_mph": 3.1,
+        "summary": "Partly cloudy \u00b7 39\u00b0F \u00b7 wind 3 mph"
+      },
+      "home": {
+        "id": "252",
+        "name": "BYU",
+        "abbr": "BYU",
+        "dec_temp_mean_f": 24.37,
+        "cold_shock_f": 0.0
+      },
+      "away": {
+        "id": "84",
+        "name": "Indiana",
+        "abbr": "IU",
+        "dec_temp_mean_f": 32.24,
+        "cold_shock_f": 0.44
+      },
+      "x": 0.44,
+      "favored_id": "252",
+      "favored": "BYU",
+      "vegas_details": "IU -1.5"
+    },
+    {
+      "slot": "R1B",
+      "matchup": "Tennessee vs Iowa",
+      "venue": "Neyland Stadium",
+      "city": "Knoxville, TN",
+      "indoor": false,
+      "forecast": {
+        "source": "forecast",
+        "temp_f": 43.3,
+        "apparent_f": 37.6,
+        "wind_mph": 2.9,
+        "summary": "Clear \u00b7 43\u00b0F \u00b7 wind 3 mph"
+      },
+      "home": {
+        "id": "2633",
+        "name": "Tennessee",
+        "abbr": "TENN",
+        "dec_temp_mean_f": 39.26,
+        "cold_shock_f": 1.66
+      },
+      "away": {
+        "id": "2294",
+        "name": "Iowa",
+        "abbr": "IOWA",
+        "dec_temp_mean_f": 25.18,
+        "cold_shock_f": 0.0
+      },
+      "x": -1.66,
+      "favored_id": "2294",
+      "favored": "Iowa",
+      "vegas_details": "TENN -4.5"
+    },
+    {
+      "slot": "R1C",
+      "matchup": "Texas vs Boise State",
+      "venue": "DKR-Texas Memorial Stadium",
+      "city": "Austin, TX",
+      "indoor": false,
+      "forecast": {
+        "source": "forecast",
+        "temp_f": 62.5,
+        "apparent_f": 55.7,
+        "wind_mph": 3.8,
+        "summary": "Clear \u00b7 63\u00b0F \u00b7 wind 4 mph"
+      },
+      "home": {
+        "id": "251",
+        "name": "Texas",
+        "abbr": "TEX",
+        "dec_temp_mean_f": 49.88,
+        "cold_shock_f": 0.0
+      },
+      "away": {
+        "id": "68",
+        "name": "Boise State",
+        "abbr": "BSU",
+        "dec_temp_mean_f": 28.73,
+        "cold_shock_f": 0.0
+      },
+      "x": 0.0,
+      "favored_id": null,
+      "favored": "Neutral (tie)",
+      "vegas_details": "TEX -18.5"
+    },
+    {
+      "slot": "R1D",
+      "matchup": "Miami vs Texas Tech",
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens, FL",
+      "indoor": false,
+      "forecast": {
+        "source": "forecast",
+        "temp_f": 64.3,
+        "apparent_f": 56.4,
+        "wind_mph": 16.2,
+        "summary": "Clear \u00b7 64\u00b0F \u00b7 wind 16 mph"
+      },
+      "home": {
+        "id": "2390",
+        "name": "Miami",
+        "abbr": "MIA",
+        "dec_temp_mean_f": 72.59,
+        "cold_shock_f": 16.19
+      },
+      "away": {
+        "id": "2641",
+        "name": "Texas Tech",
+        "abbr": "TTU",
+        "dec_temp_mean_f": 39.82,
+        "cold_shock_f": 0.0
+      },
+      "x": -16.19,
+      "favored_id": "2641",
+      "favored": "Texas Tech",
+      "vegas_details": "MIA -8.5"
+    }
+  ],
+  "later_rounds_note": "Peach, Cotton, Fiesta, Sugar, and National Championship are all indoors (dome -> x = 0, neutralized). Rose Bowl (outdoor, Pasadena climatology 48.0F feels-like) and Orange Bowl (outdoor, Miami Gardens climatology 58.8F feels-like) remain weather-active if a warm-climate team faces a colder-climate team."
+}
