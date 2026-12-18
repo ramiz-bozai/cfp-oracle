@@ -97,9 +97,26 @@ async function load(): Promise<Snapshot> {
   try {
     current = JSON.parse(await fs.readFile(CACHE, "utf8")) as Snapshot;
   } catch {
-    current = seed as unknown as Snapshot;
+    current = await remoteSeed();
   }
   return current;
+}
+
+const SEED_URL = process.env.CFP_SEED_URL || "https://raw.githubusercontent.com/ramiz-bozai/cfp-oracle/main/src/data/seed.json";
+
+/** Cold start with no local cache (e.g. a fresh serverless instance): prefer the latest snapshot committed by the game-day autopilot. */
+async function remoteSeed(): Promise<Snapshot> {
+  const local = seed as unknown as Snapshot;
+  try {
+    const res = await fetch(SEED_URL, { cache: "no-store", signal: AbortSignal.timeout(4000) });
+    if (res.ok) {
+      const remote = (await res.json()) as Snapshot;
+      if ((remote.updatedAt ?? "") > (local.updatedAt ?? "")) return remote;
+    }
+  } catch (e) {
+    console.warn("[data] seed fetch failed:", (e as Error).message);
+  }
+  return local;
 }
 
 function kick() {
