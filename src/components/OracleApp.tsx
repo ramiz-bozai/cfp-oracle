@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { GamePick } from "@/lib/engines";
 import type { Final, LockedPick } from "@/lib/ledger";
@@ -27,8 +28,8 @@ const timeAgo = (iso: string | null) => {
 const kickoffLabel = (iso: string) =>
   new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET";
 
-export default function OracleApp({ data }: { data: ViewData }) {
-  const [mode, setMode] = useState<ModeId>("smart");
+export default function OracleApp({ data, initialMode }: { data: ViewData; initialMode?: ModeId }) {
+  const [mode, setMode] = useState<ModeId>(initialMode ?? "smart");
   const [openSlot, setOpenSlot] = useState<string | null>(null);
   const [runId, setRunId] = useState(0);
   const [edgeScope, setEdgeScope] = useState<"all" | "mode">("all");
@@ -90,6 +91,9 @@ export default function OracleApp({ data }: { data: ViewData }) {
           The <span>Oracle</span>
         </h1>
         <p className="subtitle">The bracket is set. Pick a lens and watch it fill itself out.</p>
+        <Link href="/lab" className="lab-link">
+          <span className="lab-link-dot" aria-hidden /> Research Lab: 15 lenses tested by 15 Devins →
+        </Link>
       </header>
 
       <section className="modes" aria-label="Prediction modes">
@@ -128,6 +132,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
                         <ModeIcon mode={m} />
                       </span>
                       <span className="mode-kicker">{mm.kicker}</span>
+                      {mm.lab && nFinal === 0 && <span className="mode-new" title="Added from the Research Lab">New</span>}
                       {nFinal > 0 && (
                         <span className="mode-live" title="Live record in this year's playoff">
                           {live.w}-{live.l}

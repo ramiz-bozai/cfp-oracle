@@ -3,6 +3,7 @@ import type { Snapshot } from "./data";
 import { features, type Features } from "./features";
 import { edgeFromProb, fitMarketRatings, hfa, probFromEdge } from "./marketRatings";
 import history from "../data/history.json";
+import research from "../data/research.json";
 
 export type Factor = { label: string; detail: string; pts: number; ref?: number };
 export type Twin = { title: string; result: string; aSide: string; aWon: boolean; similarity: number };
@@ -57,6 +58,12 @@ function shortLabel(label: string) {
     .replace(/^CFP (Quarterfinal|Semifinal) at the /, "CFP $1, ")
     .trim();
 }
+
+type ResearchInputs = {
+  inputs: { qb: Record<string, { qb: string; starts: number }>; turmoil: Record<string, { score: number; events: string[] }>; cold: Record<string, number> };
+  slopes: { qb: number; turmoil: number; cold: number };
+};
+const LAB = research as unknown as ResearchInputs;
 
 const CHAOS_AMP = 1.5;
 const CHAOS = {
@@ -309,5 +316,67 @@ export function buildLenses(ctx: Ctx) {
     return finish(a, b, factors, projectedTotal(a, b, slot), headline);
   }
 
-  return { lenses: { luck, rest, smart, dejavu, distraction, chaos }, market };
+  const byDefault = (id: string) => (anchored ? `${name(id)} at the market price.` : `Coin flip, ${name(id)} by default.`);
+
+  function qb(a: string, b: string, slot: Slot) {
+    const m = base(a, b, slot);
+    const qa = LAB.inputs.qb[a], qz = LAB.inputs.qb[b];
+    const x = Math.log1p(qa.starts) - Math.log1p(qz.starts);
+    const factors: Factor[] = [
+      m,
+      { label: "QB experience", detail: `${qa.qb} (${name(a)}) ${qa.starts} career starts · ${qz.qb} (${name(b)}) ${qz.starts}`, pts: LAB.slopes.qb * x },
+    ];
+    const total = factors.reduce((s, f) => s + f.pts, 0);
+    const pick = leader(total, a, b);
+    const vet = x >= 0 ? a : b;
+    const v = vet === a ? qa : qz;
+    let headline: string;
+    if (Math.abs(x) < 0.15) headline = `Even experience under center. ${byDefault(pick)}`;
+    else if (pick !== leader(m.ref, a, b)) headline = `Trust the veteran: ${v.qb}'s ${v.starts} starts flip it to ${name(pick)}.`;
+    else if (vet === pick) headline = `${name(pick)} has the better team and the more seasoned QB in ${v.qb}.`;
+    else headline = `${name(vet)} has the more seasoned QB, but not enough to flip it.`;
+    return finish(a, b, factors, projectedTotal(a, b, slot), headline);
+  }
+
+  function turmoil(a: string, b: string, slot: Slot) {
+    const m = base(a, b, slot);
+    const ta = LAB.inputs.turmoil[a], tb = LAB.inputs.turmoil[b];
+    const desc = (id: string, t: typeof ta) => `${name(id)}: ${t.events.length ? t.events.join("; ") : "staff intact"}`;
+    const factors: Factor[] = [m, { label: "Coaching turmoil", detail: `${desc(a, ta)} · ${desc(b, tb)}`, pts: LAB.slopes.turmoil * (tb.score - ta.score) }];
+    const total = factors.reduce((s, f) => s + f.pts, 0);
+    const pick = leader(total, a, b);
+    const shaken = ta.score >= tb.score ? a : b;
+    let headline: string;
+    if (ta.score === tb.score) headline = ta.score ? `Both staffs are in flux. ${byDefault(pick)}` : `Both staffs are intact. ${byDefault(pick)}`;
+    else if (pick !== leader(m.ref, a, b)) headline = `Staff exodus: ${name(shaken)}'s coaching changes flip it to ${name(pick)}.`;
+    else if (shaken === pick) headline = `${name(pick)} is good enough to survive its coaching changes.`;
+    else headline = `${name(pick)} has the stable staff, and the better team.`;
+    return finish(a, b, factors, projectedTotal(a, b, slot), headline);
+  }
+
+  function cold(a: string, b: string, slot: Slot) {
+    const m = base(a, b, slot);
+    const w = snap.weather[slot.id];
+    const feels = w?.kickoffFeelsF ?? w?.feelsF ?? w?.tempF ?? null;
+    const indoor = slot.venue.indoor || !w || w.source === "dome" || feels == null;
+    const shock = (id: string) => (indoor ? 0 : Math.max(0, LAB.inputs.cold[id] - feels!));
+    const sa = shock(a), sb = shock(b);
+    const detail = indoor
+      ? `Indoors at ${slot.venue.name}: no cold shock for either team`
+      : `Feels like ${Math.round(feels!)}°F at kickoff${w!.source === "climatology" ? " (December normal)" : ""}. December at home: ${name(a)} ${Math.round(LAB.inputs.cold[a])}°F, ${name(b)} ${Math.round(LAB.inputs.cold[b])}°F`;
+    const factors: Factor[] = [m, { label: "Cold shock", detail, pts: LAB.slopes.cold * (sb - sa) }];
+    const total = factors.reduce((s, f) => s + f.pts, 0);
+    const pick = leader(total, a, b);
+    const shocked = sa >= sb ? a : b;
+    const gap = Math.abs(sa - sb);
+    let headline: string;
+    if (indoor) headline = `Dome game, so the weather is neutral. ${byDefault(pick)}`;
+    else if (gap < 1) headline = `Nobody is out of their element. ${byDefault(pick)}`;
+    else if (pick !== leader(m.ref, a, b)) headline = `Cold shock: ${name(shocked)} plays ${Math.round(gap)}°F below its winter normal, and that flips it to ${name(pick)}.`;
+    else if (shocked === pick) headline = `${name(pick)} is out of its element, but good enough to survive it.`;
+    else headline = `${name(other(shocked, a, b))} is used to this, and ${name(shocked)} isn't.`;
+    return finish(a, b, factors, projectedTotal(a, b, slot), headline);
+  }
+
+  return { lenses: { luck, rest, smart, dejavu, distraction, chaos, qb, turmoil, cold }, market };
 }

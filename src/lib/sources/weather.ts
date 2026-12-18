@@ -5,6 +5,8 @@ export type Weather = {
   source: "forecast" | "climatology" | "dome";
   tempF: number | null;
   feelsF: number | null;
+  /** Feels-like at the kickoff hour; `feelsF` is the midgame sample. */
+  kickoffFeelsF?: number | null;
   windMph: number | null;
   precipProb: number | null;
   code: number | null;
@@ -36,19 +38,25 @@ export async function fetchGameWeather(venue: Venue, kickoffIso: string): Promis
   const mid = new Date(kickoff.getTime() + 90 * 60000);
   const date = mid.toISOString().slice(0, 10);
   const hour = mid.getUTCHours();
+  const kickDate = kickoff.toISOString().slice(0, 10);
+  const kickHour = kickoff.getUTCHours();
   const horizon = Date.now() + 15 * 86400000;
   const common = `latitude=${venue.lat}&longitude=${venue.lon}&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=GMT`;
 
   if (mid.getTime() < horizon) {
-    const d = await getJson<Hourly>(`${FORECAST}?${common}&hourly=${VARS}&start_date=${date}&end_date=${date}`);
+    const d = await getJson<Hourly>(`${FORECAST}?${common}&hourly=${VARS}&start_date=${kickDate}&end_date=${date}`);
     const h = d.hourly;
-    const code = h.weather_code[hour] ?? null;
+    const at = (t: Date) => h.time.indexOf(`${t.toISOString().slice(0, 13)}:00`);
+    const k = at(kickoff);
+    const i = at(mid);
+    const code = h.weather_code[i] ?? null;
     const w: Weather = {
       source: "forecast",
-      tempF: h.temperature_2m[hour] ?? null,
-      feelsF: h.apparent_temperature[hour] ?? null,
-      windMph: h.wind_speed_10m[hour] ?? null,
-      precipProb: h.precipitation_probability[hour] ?? null,
+      tempF: h.temperature_2m[i] ?? null,
+      feelsF: h.apparent_temperature[i] ?? null,
+      kickoffFeelsF: h.apparent_temperature[k] ?? null,
+      windMph: h.wind_speed_10m[i] ?? null,
+      precipProb: h.precipitation_probability[i] ?? null,
       code,
       summary: "",
     };
@@ -64,8 +72,8 @@ export async function fetchGameWeather(venue: Venue, kickoffIso: string): Promis
     ),
   );
   const got = results.filter((r): r is Hourly => !!r);
-  const avg = (k: string) => {
-    const vals = got.map((r) => r.hourly[k][hour]).filter((v): v is number => typeof v === "number");
+  const avg = (k: string, hr = hour) => {
+    const vals = got.map((r) => r.hourly[k][hr]).filter((v): v is number => typeof v === "number");
     return vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null;
   };
   const wet = got.filter((r) => (r.hourly.precipitation[hour] ?? 0) > 0.1).length;
@@ -73,6 +81,7 @@ export async function fetchGameWeather(venue: Venue, kickoffIso: string): Promis
     source: "climatology",
     tempF: avg("temperature_2m"),
     feelsF: avg("apparent_temperature"),
+    kickoffFeelsF: kickDate === date ? avg("apparent_temperature", kickHour) : null,
     windMph: avg("wind_speed_10m"),
     precipProb: got.length ? Math.round((wet / got.length) * 100) : null,
     code: null,

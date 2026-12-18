@@ -47,6 +47,29 @@ export function ModeIcon({ mode }: { mode: ModeId }) {
         <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" />
       </svg>
     );
+  if (mode === "qb")
+    return (
+      <svg {...p}>
+        <ellipse cx="12" cy="12" rx="9.5" ry="5.5" transform="rotate(-35 12 12)" />
+        <path d="M9 15l6-6M10.5 10.5l1.5 1.5M12 9l1.5 1.5M9 12l1.5 1.5" />
+      </svg>
+    );
+  if (mode === "turmoil")
+    return (
+      <svg {...p}>
+        <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+        <rect x="2.5" y="13" width="4" height="6" rx="1.5" />
+        <rect x="17.5" y="13" width="4" height="6" rx="1.5" />
+        <path d="M14 4.5l2-2M10 4.5l-2-2" />
+      </svg>
+    );
+  if (mode === "cold")
+    return (
+      <svg {...p}>
+        <path d="M12 2v20M4 7l16 10M20 7L4 17" />
+        <path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5" />
+      </svg>
+    );
   if (mode === "crowd")
     return (
       <svg {...p}>
