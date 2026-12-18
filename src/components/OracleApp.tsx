@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useMemo, useState } from "react";
 import type { GamePick } from "@/lib/engines";
+import type { Final, LockedPick } from "@/lib/ledger";
 import { MODE_IDS, type ModeId } from "@/lib/modes";
 import type { ViewData, ViewSlot, ViewTeam } from "@/lib/view";
 import GameDrawer from "./GameDrawer";
@@ -35,6 +36,10 @@ export default function OracleApp({ data }: { data: ViewData }) {
   const set = free ? data.free : data;
   const result = set.results[mode];
   const meta = MODES[mode];
+  const { results: finals, picks: locks, recaps } = data.ledger;
+  const nFinal = Object.keys(finals).length;
+  const lockOf = (id: string) => locks[id]?.[free ? "free" : "anchored"][mode];
+  const nextUp = data.slots.find((s) => !finals[s.id]);
   const slotById = useMemo(() => Object.fromEntries(data.slots.map((s) => [s.id, s])), [data.slots]);
 
   const choose = (m: ModeId) => {
@@ -70,6 +75,8 @@ export default function OracleApp({ data }: { data: ViewData }) {
       teams={data.teams}
       side={side}
       accent={meta.accent}
+      final={finals[id]}
+      lock={lockOf(id)}
       onOpen={() => setOpenSlot(id)}
     />
   );
@@ -113,6 +120,7 @@ export default function OracleApp({ data }: { data: ViewData }) {
                 const c = data.teams[set.results[m].champion];
                 const active = m === mode;
                 const dist = set.distance[m];
+                const live = set.standings.find((r) => r.id === m)!;
                 return (
                   <button key={m} className={`mode ${active ? "active" : ""}`} style={{ ["--accent" as string]: mm.accent }} onClick={() => choose(m)} aria-pressed={active}>
                     <div className="mode-top">
@@ -120,6 +128,11 @@ export default function OracleApp({ data }: { data: ViewData }) {
                         <ModeIcon mode={m} />
                       </span>
                       <span className="mode-kicker">{mm.kicker}</span>
+                      {nFinal > 0 && (
+                        <span className="mode-live" title="Live record in this year's playoff">
+                          {live.w}-{live.l}
+                        </span>
+                      )}
                     </div>
                     <div className="mode-name">{mm.name}</div>
                     <p className="mode-desc">{mm.desc}</p>
@@ -223,6 +236,79 @@ export default function OracleApp({ data }: { data: ViewData }) {
           </div>
         </div>
         <p className="hint">Tap any game for the full breakdown.</p>
+      </section>
+
+      <section className="board-wrap" aria-label="Live lens leaderboard">
+        <div className="board-head">
+          <div>
+            <div className="board-title">
+              <span className="live-dot" aria-hidden /> Live scoreboard
+            </div>
+            <p>Every lens&apos;s pick is locked before kickoff and graded when the game goes final. Showing {free ? "unanchored" : "anchored"} picks.</p>
+          </div>
+          <div className="board-count">
+            <b>{nFinal}</b>/11 final
+          </div>
+        </div>
+        <div className="board-grid">
+          <div className="board-table">
+            <div className="board-row head">
+              <span>#</span>
+              <span>Lens</span>
+              <span>Record</span>
+              <span title="Average squared error of the win probability given to the actual winner. Lower is better.">Brier</span>
+              <span>Upsets called</span>
+            </div>
+            {set.standings.map((r, i) => {
+              const isMkt = r.id === "market";
+              const mm = isMkt ? null : MODES[r.id as ModeId];
+              return (
+                <motion.button
+                  key={`${free}-${r.id}`}
+                  className={`board-row ${isMkt ? "bench" : ""} ${r.id === mode ? "on" : ""}`}
+                  style={{ ["--accent" as string]: mm?.accent ?? "#94a3b8" }}
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.03 * i }}
+                  onClick={() => !isMkt && choose(r.id as ModeId)}
+                  disabled={isMkt}
+                >
+                  <span className="rank">{i + 1}</span>
+                  <span className="lens">{isMkt ? "Vegas / market favorite" : mm!.name}</span>
+                  <span className="rec">
+                    {r.w}-{r.l}
+                  </span>
+                  <span className="num">{r.brier == null ? "—" : r.brier.toFixed(3)}</span>
+                  <span className="ups" title={r.called.join("\n")}>
+                    {r.upsets || "—"}
+                  </span>
+                </motion.button>
+              );
+            })}
+          </div>
+          <div className="wire">
+            <div className="panel-title">Oracle wire</div>
+            {recaps.length ? (
+              recaps.slice(0, 6).map((r) => (
+                <div key={`${r.slotId}-${r.at}`} className="wire-item">
+                  <time>{kickoffLabel(r.at)}</time>
+                  <p>{r.text}</p>
+                </div>
+              ))
+            ) : (
+              <p className="wire-empty">
+                No games final yet.
+                {nextUp && result.games[nextUp.id] && (
+                  <>
+                    {" "}
+                    Next up: {data.teams[result.games[nextUp.id].a].school} vs. {data.teams[result.games[nextUp.id].b].school}, {kickoffLabel(nextUp.kickoff)}.
+                  </>
+                )}{" "}
+                Recaps land here after every final whistle.
+              </p>
+            )}
+          </div>
+        </div>
       </section>
 
       <section className="edge-wrap" aria-label="Edge board">
@@ -388,6 +474,8 @@ export default function OracleApp({ data }: { data: ViewData }) {
             key={openSlot}
             slot={slotById[openSlot]}
             game={result.games[openSlot]}
+            final={finals[openSlot]}
+            lock={lockOf(openSlot)}
             teams={data.teams}
             mode={mode}
             quotes={data.quotes}
@@ -401,16 +489,17 @@ export default function OracleApp({ data }: { data: ViewData }) {
 }
 
 function GameCard({
-  slot, game, teams, side, accent, onOpen,
-}: { slot: ViewSlot; game: GamePick; teams: Record<string, ViewTeam>; side: "left" | "right" | "center"; accent: string; onOpen: () => void }) {
+  slot, game, teams, side, accent, final, lock, onOpen,
+}: { slot: ViewSlot; game: GamePick; teams: Record<string, ViewTeam>; side: "left" | "right" | "center"; accent: string; final?: Final; lock?: LockedPick; onOpen: () => void }) {
   const delay = ROUND_DELAY[slot.round];
+  const called = final && lock ? lock.winner === final.winner : null;
   const rows: [string, number][] = [
     [game.a, game.pA],
     [game.b, 1 - game.pA],
   ];
   return (
     <motion.button
-      className={`game ${side} round-${slot.round}`}
+      className={`game ${side} round-${slot.round} ${final ? "final" : ""}`}
       onClick={onOpen}
       initial={{ opacity: 0, y: 14, filter: "blur(6px)" }}
       animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
@@ -420,11 +509,15 @@ function GameCard({
     >
       <div className="game-label">
         <span>{slot.label}</span>
-        <span className="game-venue">{slot.city.split(",")[0]}</span>
+        {final ? (
+          <span className={`game-verdict ${called ? "hit" : called === false ? "miss" : ""}`}>{called ? "✓ Called" : called === false ? "✗ Missed" : "Final"}</span>
+        ) : (
+          <span className="game-venue">{slot.city.split(",")[0]}</span>
+        )}
       </div>
       {rows.map(([id, p], i) => {
         const t = teams[id];
-        const win = game.winner === id;
+        const win = (final?.winner ?? game.winner) === id;
         return (
           <motion.div
             key={id}
@@ -446,8 +539,8 @@ function GameCard({
               <span className="full">{t.school}</span>
               <span className="short">{t.abbr}</span>
             </span>
-            <span className="score" title={`${pct(p)} win probability`}>
-              {i === 0 ? game.scoreA : game.scoreB}
+            <span className={`score ${final ? "actual" : ""}`} title={final ? "Final score" : `${pct(p)} win probability`}>
+              {final ? (id === final.a ? final.scoreA : final.scoreB) : i === 0 ? game.scoreA : game.scoreB}
             </span>
             <motion.span className="prob-bar" initial={{ width: 0 }} animate={{ width: pct(p) }} transition={{ delay: delay + 0.3, duration: 0.6 }} />
           </motion.div>

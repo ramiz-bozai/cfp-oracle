@@ -335,7 +335,7 @@ export function buildModel(snap: Snapshot, anchored = true) {
   return { engines, profiles: P, market };
 }
 
-export function runMode(snap: Snapshot, mode: ModeId, model = buildModel(snap)): ModeResult {
+export function runMode(snap: Snapshot, mode: ModeId, model = buildModel(snap), actual: Record<string, string> = {}): ModeResult {
   const engine = model.engines[mode];
   const cache = new Map<string, Matchup>();
   const match = (a: string, b: string, slot: Slot) => {
@@ -349,12 +349,16 @@ export function runMode(snap: Snapshot, mode: ModeId, model = buildModel(snap)):
   for (const slot of SLOTS) {
     const [a, b] = slot.feeds.map((f) => ("team" in f ? f.team : winnerOf(f.winnerOf))) as [string, string];
     const m = match(a, b, slot);
-    games[slot.id] = { ...m, slotId: slot.id, winner: m.pA >= 0.5 ? a : b };
+    games[slot.id] = { ...m, slotId: slot.id, winner: actual[slot.id] ?? (m.pA >= 0.5 ? a : b) };
   }
 
   const dist: Record<string, Record<string, number>> = {};
   const feedDist = (f: Slot["feeds"][number]) => ("team" in f ? { [f.team]: 1 } : dist[f.winnerOf]);
   for (const slot of SLOTS) {
+    if (actual[slot.id]) {
+      dist[slot.id] = { [actual[slot.id]]: 1 };
+      continue;
+    }
     const [da, db] = slot.feeds.map(feedDist);
     const out: Record<string, number> = {};
     for (const [a, pa] of Object.entries(da)) {

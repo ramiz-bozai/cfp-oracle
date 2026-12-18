@@ -1,0 +1,347 @@
+{
+  "updatedAt": "2026-12-17T19:20:24.288Z",
+  "picks": {
+    "R1A": {
+      "lockedAt": "2026-12-17T19:20:24.259Z",
+      "a": "252",
+      "b": "84",
+      "market": {
+        "pA": 0.475,
+        "source": "Kalshi"
+      },
+      "anchored": {
+        "smart": {
+          "winner": "84",
+          "pA": 0.44
+        },
+        "luck": {
+          "winner": "84",
+          "pA": 0.449
+        },
+        "rest": {
+          "winner": "84",
+          "pA": 0.423
+        },
+        "dejavu": {
+          "winner": "84",
+          "pA": 0.487
+        },
+        "distraction": {
+          "winner": "84",
+          "pA": 0.456
+        },
+        "chaos": {
+          "winner": "84",
+          "pA": 0.325
+        },
+        "crowd": {
+          "winner": "252",
+          "pA": 0.514
+        },
+        "weather": {
+          "winner": "252",
+          "pA": 0.559
+        },
+        "style": {
+          "winner": "84",
+          "pA": 0.447
+        }
+      },
+      "free": {
+        "smart": {
+          "winner": "84",
+          "pA": 0.484
+        },
+        "luck": {
+          "winner": "84",
+          "pA": 0.493
+        },
+        "rest": {
+          "winner": "84",
+          "pA": 0.467
+        },
+        "dejavu": {
+          "winner": "252",
+          "pA": 0.565
+        },
+        "distraction": {
+          "winner": "252",
+          "pA": 0.5
+        },
+        "chaos": {
+          "winner": "84",
+          "pA": 0.365
+        },
+        "crowd": {
+          "winner": "252",
+          "pA": 0.559
+        },
+        "weather": {
+          "winner": "252",
+          "pA": 0.585
+        },
+        "style": {
+          "winner": "84",
+          "pA": 0.447
+        }
+      }
+    },
+    "R1B": {
+      "lockedAt": "2026-12-17T19:20:24.282Z",
+      "a": "2633",
+      "b": "2294",
+      "market": {
+        "pA": 0.634,
+        "source": "Kalshi"
+      },
+      "anchored": {
+        "smart": {
+          "winner": "2633",
+          "pA": 0.563
+        },
+        "luck": {
+          "winner": "2633",
+          "pA": 0.622
+        },
+        "rest": {
+          "winner": "2633",
+          "pA": 0.635
+        },
+        "dejavu": {
+          "winner": "2633",
+          "pA": 0.561
+        },
+        "distraction": {
+          "winner": "2633",
+          "pA": 0.631
+        },
+        "chaos": {
+          "winner": "2633",
+          "pA": 0.744
+        },
+        "crowd": {
+          "winner": "2633",
+          "pA": 0.521
+        },
+        "weather": {
+          "winner": "2633",
+          "pA": 0.547
+        },
+        "style": {
+          "winner": "2633",
+          "pA": 0.665
+        }
+      },
+      "free": {
+        "smart": {
+          "winner": "2294",
+          "pA": 0.431
+        },
+        "luck": {
+          "winner": "2294",
+          "pA": 0.491
+        },
+        "rest": {
+          "winner": "2633",
+          "pA": 0.505
+        },
+        "dejavu": {
+          "winner": "2633",
+          "pA": 0.538
+        },
+        "distraction": {
+          "winner": "2633",
+          "pA": 0.5
+        },
+        "chaos": {
+          "winner": "2633",
+          "pA": 0.627
+        },
+        "crowd": {
+          "winner": "2294",
+          "pA": 0.389
+        },
+        "weather": {
+          "winner": "2294",
+          "pA": 0.468
+        },
+        "style": {
+          "winner": "2633",
+          "pA": 0.665
+        }
+      }
+    },
+    "R1C": {
+      "lockedAt": "2026-12-17T19:20:24.284Z",
+      "a": "251",
+      "b": "68",
+      "market": {
+        "pA": 0.889,
+        "source": "Kalshi"
+      },
+      "anchored": {
+        "smart": {
+          "winner": "251",
+          "pA": 0.93
+        },
+        "luck": {
+          "winner": "251",
+          "pA": 0.935
+        },
+        "rest": {
+          "winner": "251",
+          "pA": 0.917
+        },
+        "dejavu": {
+          "winner": "251",
+          "pA": 0.888
+        },
+        "distraction": {
+          "winner": "251",
+          "pA": 0.915
+        },
+        "chaos": {
+          "winner": "251",
+          "pA": 0.931
+        },
+        "crowd": {
+          "winner": "251",
+          "pA": 0.863
+        },
+        "weather": {
+          "winner": "251",
+          "pA": 0.811
+        },
+        "style": {
+          "winner": "68",
+          "pA": 0.305
+        }
+      },
+      "free": {
+        "smart": {
+          "winner": "251",
+          "pA": 0.542
+        },
+        "luck": {
+          "winner": "251",
+          "pA": 0.557
+        },
+        "rest": {
+          "winner": "251",
+          "pA": 0.505
+        },
+        "dejavu": {
+          "winner": "251",
+          "pA": 0.581
+        },
+        "distraction": {
+          "winner": "251",
+          "pA": 0.5
+        },
+        "chaos": {
+          "winner": "251",
+          "pA": 0.545
+        },
+        "crowd": {
+          "winner": "68",
+          "pA": 0.391
+        },
+        "weather": {
+          "winner": "251",
+          "pA": 0.524
+        },
+        "style": {
+          "winner": "68",
+          "pA": 0.305
+        }
+      }
+    },
+    "R1D": {
+      "lockedAt": "2026-12-17T19:20:24.285Z",
+      "a": "2390",
+      "b": "2641",
+      "market": {
+        "pA": 0.735,
+        "source": "Kalshi"
+      },
+      "anchored": {
+        "smart": {
+          "winner": "2390",
+          "pA": 0.798
+        },
+        "luck": {
+          "winner": "2390",
+          "pA": 0.841
+        },
+        "rest": {
+          "winner": "2390",
+          "pA": 0.739
+        },
+        "dejavu": {
+          "winner": "2390",
+          "pA": 0.804
+        },
+        "distraction": {
+          "winner": "2390",
+          "pA": 0.809
+        },
+        "chaos": {
+          "winner": "2390",
+          "pA": 0.792
+        },
+        "crowd": {
+          "winner": "2390",
+          "pA": 0.748
+        },
+        "weather": {
+          "winner": "2390",
+          "pA": 0.637
+        },
+        "style": {
+          "winner": "2641",
+          "pA": 0.375
+        }
+      },
+      "free": {
+        "smart": {
+          "winner": "2390",
+          "pA": 0.582
+        },
+        "luck": {
+          "winner": "2390",
+          "pA": 0.645
+        },
+        "rest": {
+          "winner": "2390",
+          "pA": 0.505
+        },
+        "dejavu": {
+          "winner": "2390",
+          "pA": 0.589
+        },
+        "distraction": {
+          "winner": "2390",
+          "pA": 0.596
+        },
+        "chaos": {
+          "winner": "2390",
+          "pA": 0.572
+        },
+        "crowd": {
+          "winner": "2390",
+          "pA": 0.515
+        },
+        "weather": {
+          "winner": "2641",
+          "pA": 0.489
+        },
+        "style": {
+          "winner": "2641",
+          "pA": 0.375
+        }
+      }
+    }
+  },
+  "results": {},
+  "recaps": []
+}
