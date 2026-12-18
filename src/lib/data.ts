@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+import { after } from "next/server";
 import { SLOTS, TEAMS } from "./bracket";
 import { fetchOdds, fetchSchedule, fetchTeamStats, type GameResult, type Odds, type TeamStats } from "./sources/espn";
 import { fetchSentiment, type SentimentData } from "./sources/reddit";
@@ -23,7 +24,7 @@ export type Snapshot = {
   news: NewsData | null;
 };
 
-const DATA_DIR = process.env.CFP_DATA_DIR || path.join(os.homedir(), ".cfp-oracle");
+const DATA_DIR = process.env.CFP_DATA_DIR || (process.env.VERCEL ? "/tmp/cfp-oracle" : path.join(os.homedir(), ".cfp-oracle"));
 const CACHE = path.join(DATA_DIR, "cache.json");
 const CORE_TTL = 30 * 60 * 1000;
 const SENTIMENT_TTL = 3 * 60 * 60 * 1000;
@@ -96,9 +97,26 @@ async function load(): Promise<Snapshot> {
   try {
     current = JSON.parse(await fs.readFile(CACHE, "utf8")) as Snapshot;
   } catch {
-    current = seed as unknown as Snapshot;
+    current = await remoteSeed();
   }
   return current;
+}
+
+const SEED_URL = process.env.CFP_SEED_URL || "https://raw.githubusercontent.com/ramiz-bozai/cfp-oracle/main/src/data/seed.json";
+
+/** Cold start with no local cache (e.g. a fresh serverless instance): prefer the latest snapshot committed by the game-day autopilot. */
+async function remoteSeed(): Promise<Snapshot> {
+  const local = seed as unknown as Snapshot;
+  try {
+    const res = await fetch(SEED_URL, { cache: "no-store", signal: AbortSignal.timeout(4000) });
+    if (res.ok) {
+      const remote = (await res.json()) as Snapshot;
+      if ((remote.updatedAt ?? "") > (local.updatedAt ?? "")) return remote;
+    }
+  } catch (e) {
+    console.warn("[data] seed fetch failed:", (e as Error).message);
+  }
+  return local;
 }
 
 function kick() {
@@ -112,6 +130,7 @@ function kick() {
       })
       .catch((e) => console.warn("[data] core refresh failed", e))
       .finally(() => (coreRefresh = null));
+    after(coreRefresh);
   }
   const sAge = s.sentimentUpdatedAt ? Date.now() - new Date(s.sentimentUpdatedAt).getTime() : Infinity;
   if (sAge > SENTIMENT_TTL && !sentimentRefresh) {
@@ -122,6 +141,7 @@ function kick() {
       })
       .catch((e) => console.warn("[data] sentiment refresh failed", e))
       .finally(() => (sentimentRefresh = null));
+    after(sentimentRefresh);
   }
 }
 
