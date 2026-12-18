@@ -148,7 +148,7 @@ export default function GameDrawer({ slot, game, final, lock, teams, mode, quote
             {game.notes.map((n, i) => {
               const t = teams[n.team];
               return (
-                <a key={i} className="note" href={n.url ?? undefined} target="_blank" rel="noreferrer" style={{ ["--team" as string]: vivid(t.color, t.alt) }}>
+                <a key={i} className="note" href={n.url?.startsWith("https://") ? n.url : undefined} target="_blank" rel="noreferrer" style={{ ["--team" as string]: vivid(t.color, t.alt) }}>
                   <span className="note-cat">
                     {t.abbr} · {n.category}
                   </span>

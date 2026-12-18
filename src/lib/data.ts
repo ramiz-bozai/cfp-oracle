@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+import { after } from "next/server";
 import { SLOTS, TEAMS } from "./bracket";
 import { fetchOdds, fetchSchedule, fetchTeamStats, type GameResult, type Odds, type TeamStats } from "./sources/espn";
 import { fetchSentiment, type SentimentData } from "./sources/reddit";
@@ -23,7 +24,7 @@ export type Snapshot = {
   news: NewsData | null;
 };
 
-const DATA_DIR = process.env.CFP_DATA_DIR || path.join(os.homedir(), ".cfp-oracle");
+const DATA_DIR = process.env.CFP_DATA_DIR || (process.env.VERCEL ? "/tmp/cfp-oracle" : path.join(os.homedir(), ".cfp-oracle"));
 const CACHE = path.join(DATA_DIR, "cache.json");
 const CORE_TTL = 30 * 60 * 1000;
 const SENTIMENT_TTL = 3 * 60 * 60 * 1000;
@@ -112,6 +113,7 @@ function kick() {
       })
       .catch((e) => console.warn("[data] core refresh failed", e))
       .finally(() => (coreRefresh = null));
+    after(coreRefresh);
   }
   const sAge = s.sentimentUpdatedAt ? Date.now() - new Date(s.sentimentUpdatedAt).getTime() : Infinity;
   if (sAge > SENTIMENT_TTL && !sentimentRefresh) {
@@ -122,6 +124,7 @@ function kick() {
       })
       .catch((e) => console.warn("[data] sentiment refresh failed", e))
       .finally(() => (sentimentRefresh = null));
+    after(sentimentRefresh);
   }
 }
 
